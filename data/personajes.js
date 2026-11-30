@@ -673,5 +673,22 @@ window.PERSONAJES=[
    "Resolución de 8 de marzo de 2004 (BOE-A-2004-6216), incoación del expediente de BIC del Desierto de las Palmas."
   ],
   "estado": "con fuente"
+ },
+ {
+  "id": "antonio-de-jesus-maria",
+  "nombre": "Fray Antonio de Jesús María",
+  "fechas": "Por precisar",
+  "orden": 1890,
+  "categorias": [
+   "Vida Carmelita",
+   "Ciencia y Naturaleza"
+  ],
+  "rol": "Hermano carmelita, estudioso de las hierbas aromáticas",
+  "vinculo": "Según la guía turística del Ayuntamiento de Benicàssim, es conocido por sus estudios de hierbas aromáticas y por haber creado el Licor Carmelitano.",
+  "legado": "El licor se sigue elaborando hoy en Benicàssim.",
+  "fuentes": [
+   "Ayuntamiento de Benicàssim. Guía turística de Benicàssim 2025."
+  ],
+  "estado": "con fuente"
  }
 ];

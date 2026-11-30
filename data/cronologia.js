@@ -1,4 +1,4 @@
-// Cronología. Cada hito: anio (texto), orden (número), titulo/texto en es/va/en y fuente.
+// Cronología. anio: texto u objeto {es,va,en}; orden: número; titulo/texto en es/va/en y fuente.
 window.CRONO=[
  {
   "anio": "1691",
@@ -269,5 +269,69 @@ window.CRONO=[
    "en": "On 18 July the Italian astronomer Angelo Secchi observes the total eclipse from the Desert, where he arrives with a scientific expedition. Professor José Montserrat takes photographs of the solar corona from the Carmen hermitage."
   },
   "fuente": "INAF (Observatorio Astronómico de Roma); El Temps (2002)"
+ },
+ {
+  "anio": {
+   "es": "3000–1000 a. C.",
+   "va": "3000–1000 aC",
+   "en": "3000–1000 BC"
+  },
+  "orden": -3000,
+  "titulo": {
+   "es": "Enterramientos prehistóricos en cuevas",
+   "va": "Enterraments prehistòrics en coves",
+   "en": "Prehistoric burials in caves"
+  },
+  "texto": {
+   "es": "Las cavidades sepulcrales catalogadas en el Desierto de las Palmas se atribuyen, de forma aproximada, a este periodo.",
+   "va": "Les cavitats sepulcrals catalogades al Desert de les Palmes s'atribueixen, de manera aproximada, a aquest període.",
+   "en": "The burial caves catalogued in the Desert de les Palmes are attributed, approximately, to this period."
+  },
+  "fuente": "Diputación de Castellón (2016)"
+ },
+ {
+  "anio": "Siglo XI",
+  "orden": 1050,
+  "titulo": {
+   "es": "Castillo de Montornés",
+   "va": "Castell de Montornés",
+   "en": "Montornés Castle"
+  },
+  "texto": {
+   "es": "Se data en el siglo XI la fortaleza andalusí de Montornés, de la que dependía el feudo de Benicàssim, con población en alquerías.",
+   "va": "Es data al segle XI la fortalesa andalusina de Montornés, de la qual depenia el feu de Benicàssim, amb població en alqueries.",
+   "en": "The Andalusi fortress of Montornés, on which the Benicàssim fiefdom depended, with its population in farmsteads (alquerías), is dated to the 11th century."
+  },
+  "fuente": "Ayuntamiento de Benicàssim, Guía turística 2025"
+ },
+ {
+  "anio": "1242",
+  "orden": 1242,
+  "titulo": {
+   "es": "Montornés pasa a Pedro Sanz",
+   "va": "Montornés passa a Pere Sanz",
+   "en": "Montornés passes to Pedro Sanz"
+  },
+  "texto": {
+   "es": "El castillo pasa a ser propiedad de Pedro Sanz, escribano de Jaime I, en compensación por sus servicios en la conquista.",
+   "va": "El castell passa a ser propietat de Pere Sanz, escrivà de Jaume I, en compensació pels seus serveis en la conquesta.",
+   "en": "The castle becomes the property of Pedro Sanz, scribe to James I, in return for his services in the conquest."
+  },
+  "fuente": "Ayuntamiento de Benicàssim, Guía turística 2025"
+ },
+ {
+  "anio": "2016",
+  "orden": 2016,
+  "titulo": {
+   "es": "Catalogación de las cavidades sepulcrales",
+   "va": "Catalogació de les cavitats sepulcrals",
+   "en": "Catalogue of the burial caves"
+  },
+  "texto": {
+   "es": "La Diputación concluye la catalogación de más de 70 cavidades del Desierto de las Palmas, la mayoría con indicios de uso funerario prehistórico.",
+   "va": "La Diputació conclou la catalogació de més de 70 cavitats del Desert de les Palmes, la majoria amb indicis d'ús funerari prehistòric.",
+   "en": "The Diputación completes the cataloguing of more than 70 caves in the Desert de les Palmes, most with signs of prehistoric funerary use."
+  },
+  "fuente": "Diputación de Castellón (2016)"
  }
 ];
