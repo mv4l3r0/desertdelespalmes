@@ -25,53 +25,65 @@ h3{font-size:1.3rem;margin-bottom:.4rem}
 .lead{max-width:62ch;color:var(--mute);font-size:1.1rem}
 .note{color:var(--mute);font-size:.9rem;margin-top:1.2rem}
 
-/* Navegación superior en verde bosque */
+/* Navegación superior limpia */
 nav{position:sticky;top:0;z-index:10;background:var(--forest);border-bottom:1px solid #264d3e}
-nav .wrap{display:flex;gap:1.2rem;align-items:center;padding-top:.7rem;padding-bottom:.7rem;overflow-x:auto;white-space:nowrap}
+nav .wrap{display:flex;gap:1rem;align-items:center;padding-top:.7rem;padding-bottom:.7rem;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav .wrap::-webkit-scrollbar{display:none}
 nav .brand{font-family:"Young Serif",serif;margin-right:auto;color:#f7f4ec;font-size:1.05rem;text-decoration:none}
-nav a{text-decoration:none;color:#b8ccc2;font-size:.95rem}
+nav a{text-decoration:none;color:#b8ccc2;font-size:.92rem}
 nav a:hover{color:#fff}
 nav a[aria-current]{color:#fff;border-bottom:2px solid #e0804f}
-.lang{display:flex;gap:.35rem;margin-left:1rem}
-nav .lang a{display:inline-flex;align-items:center;border:1px solid #356351;border-radius:99px;padding:.1rem .6rem;font-size:.82rem;color:#cfe0d7}
+.lang{display:flex;gap:.3rem;margin-left:.6rem}
+nav .lang a{display:inline-flex;align-items:center;border:1px solid #356351;border-radius:99px;padding:.1rem .55rem;font-size:.8rem;color:#cfe0d7}
 nav .lang a[aria-current]{background:#6fae8a;border-color:#6fae8a;color:#12372a;font-weight:600}
-.flag{width:20px;height:13px;margin-right:.35rem;border:1px solid rgba(255,255,255,.35);border-radius:2px;flex:none}
+.flag{width:18px;height:12px;margin-right:.3rem;border:1px solid rgba(255,255,255,.35);border-radius:2px;flex:none}
 
-/* Portada panorámica ilustrada */
+/* Portada panorámica: título y subtítulo arriba a la izquierda sobre el cielo */
 .hero{
   position:relative;
   min-height:78vh;
   display:flex;
-  align-items:flex-end;
+  align-items:flex-start;
   overflow:hidden;
   background:
-    linear-gradient(to top, rgba(18,55,42,.82) 0%, rgba(18,55,42,.20) 48%, rgba(217,164,111,.15) 100%),
+    linear-gradient(to bottom, rgba(14,38,30,.58) 0%, rgba(14,38,30,.12) 38%, rgba(18,55,42,.08) 78%, rgba(18,55,42,.65) 100%),
     url(../assets/img/hero-real.jpg) center center/cover no-repeat,
     #12372a;
 }
-.hero .wrap{position:relative;z-index:2;padding-bottom:3.5rem;width:100%}
+.hero .wrap{
+  position:relative;
+  z-index:2;
+  padding-top:2.4rem;
+  padding-bottom:2rem;
+  width:100%;
+  min-height:78vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
 .hero h1{
   font-family:"Cutive Mono","Courier New",monospace;
   font-weight:400;
-  font-size:clamp(1.6rem,5.4vw,3.4rem);
+  font-size:clamp(1.65rem,5.2vw,3.35rem);
   letter-spacing:0;
   color:#fffdf8;
-  text-shadow:0 2px 20px rgba(0,0,0,.45);
+  text-shadow:0 2px 16px rgba(0,0,0,.55);
 }
 .hero .tag{
   font-family:"Reenie Beanie","Segoe Script",cursive;
   font-weight:400;
-  font-size:clamp(1.65rem,3vw,2.4rem);
-  color:#f3e3c3;
-  margin:.25rem 0 0;
-  text-shadow:0 1px 12px rgba(0,0,0,.5);
+  font-size:clamp(1.65rem,3vw,2.45rem);
+  color:#f6e7c8;
+  margin:.2rem 0 0;
+  text-shadow:0 2px 12px rgba(0,0,0,.6);
 }
 .hero .photo-credit{
-  margin:1.2rem 0 0;
+  margin:0;
   font-size:.78rem;
-  color:rgba(247,244,236,.75);
+  color:rgba(247,244,236,.85);
+  text-shadow:0 1px 6px rgba(0,0,0,.7);
 }
-.hero .photo-credit a{color:#f3e3c3}
+.hero .photo-credit a{color:#f6e7c8}
 
 /* Banda ilustrada con portada.svg */
 .comic-band{
@@ -94,7 +106,8 @@ nav .lang a[aria-current]{background:#6fae8a;border-color:#6fae8a;color:#12372a;
 }
 .comic-art img{display:block;width:100%;height:auto}
 @media(max-width:820px){
-  .hero{min-height:62vh}
+  .hero,.hero .wrap{min-height:64vh}
+  .hero .wrap{padding-top:1.5rem}
   .comic-grid{grid-template-columns:1fr}
 }
 
