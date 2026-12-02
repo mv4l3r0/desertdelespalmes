@@ -78,8 +78,6 @@ nav .lang a[aria-current]{background:#6fae8a;border-color:#6fae8a;color:#12372a;
   text-shadow:0 1px 0 rgba(255,255,255,.45);
 }
 .hero .photo-credit{display:none}
-}
-
 /* Banda editorial de introducción + cifras clave */
 .comic-band{
   background:var(--bg2);
