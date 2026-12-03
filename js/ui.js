@@ -2,7 +2,8 @@
   var tipo = window.location.hash === "#geologia" ? "Geología" : "Flora",
       tabs = document.getElementById("tabs"),
       box = document.getElementById("especies"),
-      inatCache = {};
+      inatCache = {},
+      commonsCache = {};
 
   if(!tabs || !box) return;
 
@@ -16,10 +17,9 @@
   function fetchInatPhoto(cientifico, figElement, altText){
     if(!cientifico) return;
     if(inatCache[cientifico]){
-      renderInatFigure(inatCache[cientifico], figElement, altText);
+      renderDynamicFigure(inatCache[cientifico], figElement, altText);
       return;
     }
-    // 10217 = Comunitat Valenciana; 6774 = España (respaldo mediterráneo/ibérico)
     queryInatObs(cientifico, 10217)
       .then(function(data){
         var obs = data && data.results && data.results[0];
@@ -35,16 +35,50 @@
             src: photo.url.replace("square", "medium"),
             autor: (obs.user && (obs.user.name || obs.user.login)) || photo.attribution || "iNaturalist",
             licencia: photo.license_code ? photo.license_code.toUpperCase() : "",
-            lugar: obs.place_guess || "Comunitat Valenciana"
+            fuente: "iNaturalist"
           };
           inatCache[cientifico] = info;
-          renderInatFigure(info, figElement, altText);
+          renderDynamicFigure(info, figElement, altText);
         }
       })
       .catch(function(){});
   }
 
-  function renderInatFigure(info, figElement, altText){
+  function fetchCommonsPhoto(query, figElement, altText){
+    if(!query) return;
+    if(commonsCache[query]){
+      renderDynamicFigure(commonsCache[query], figElement, altText);
+      return;
+    }
+    var url = "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=" +
+              encodeURIComponent("filetype:bitmap " + query) +
+              "&gsrnamespace=6&gsrlimit=1&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*";
+    fetch(url)
+      .then(function(r){ return r.json(); })
+      .then(function(data){
+        var pages = data && data.query && data.query.pages;
+        if(!pages) return;
+        var firstKey = Object.keys(pages)[0];
+        var ii = pages[firstKey] && pages[firstKey].imageinfo && pages[firstKey].imageinfo[0];
+        if(ii && (ii.thumburl || ii.url)){
+          var meta = ii.extmetadata || {};
+          var rawArtist = meta.Artist && meta.Artist.value ? meta.Artist.value.replace(/<[^>]+>/g, "").trim() : "Wikimedia Commons";
+          if(rawArtist.length > 42) rawArtist = rawArtist.slice(0, 40) + "…";
+          var lic = meta.LicenseShortName && meta.LicenseShortName.value ? meta.LicenseShortName.value : "CC";
+          var info = {
+            src: ii.thumburl || ii.url,
+            autor: rawArtist,
+            licencia: lic,
+            fuente: "Wikimedia Commons"
+          };
+          commonsCache[query] = info;
+          renderDynamicFigure(info, figElement, altText);
+        }
+      })
+      .catch(function(){});
+  }
+
+  function renderDynamicFigure(info, figElement, altText){
     figElement.className = "";
     figElement.innerHTML = "";
     var img = document.createElement("img");
@@ -55,7 +89,7 @@
     figElement.appendChild(img);
 
     var cap = document.createElement("figcaption");
-    cap.textContent = [info.autor, info.licencia, "iNaturalist"].filter(Boolean).join(" · ");
+    cap.textContent = [info.autor, info.licencia, info.fuente].filter(Boolean).join(" · ");
     figElement.appendChild(cap);
   }
 
@@ -103,7 +137,9 @@
         a.appendChild(s);
       }
 
-      if(!e.foto && e.cientifico && e.tipo !== "Geología"){
+      if(e.commonsQuery){
+        fetchCommonsPhoto(e.commonsQuery, fig, nombreLocal);
+      } else if(!e.foto && e.cientifico && e.tipo !== "Geología"){
         fetchInatPhoto(e.cientifico, fig, nombreLocal + " (" + e.cientifico + ")");
       }
 
