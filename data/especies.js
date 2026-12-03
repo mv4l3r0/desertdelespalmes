@@ -385,7 +385,7 @@ window.ESPECIES=[
   "foto": null,
   "estado": "verificado"
  },
-{
+ {
   "tipo": "Geología",
   "nombre": {
    "es": "rodeno y agujas de Santa Águeda",
