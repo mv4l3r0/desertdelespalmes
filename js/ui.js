@@ -51,28 +51,35 @@
       return;
     }
     var url = "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=" +
-              encodeURIComponent("filetype:bitmap " + query) +
-              "&gsrnamespace=6&gsrlimit=1&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*";
+              encodeURIComponent(query) +
+              "&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*";
     fetch(url)
       .then(function(r){ return r.json(); })
       .then(function(data){
         var pages = data && data.query && data.query.pages;
         if(!pages) return;
-        var firstKey = Object.keys(pages)[0];
-        var ii = pages[firstKey] && pages[firstKey].imageinfo && pages[firstKey].imageinfo[0];
-        if(ii && (ii.thumburl || ii.url)){
-          var meta = ii.extmetadata || {};
-          var rawArtist = meta.Artist && meta.Artist.value ? meta.Artist.value.replace(/<[^>]+>/g, "").trim() : "Wikimedia Commons";
-          if(rawArtist.length > 42) rawArtist = rawArtist.slice(0, 40) + "…";
-          var lic = meta.LicenseShortName && meta.LicenseShortName.value ? meta.LicenseShortName.value : "CC";
-          var info = {
-            src: ii.thumburl || ii.url,
-            autor: rawArtist,
-            licencia: lic,
-            fuente: "Wikimedia Commons"
-          };
-          commonsCache[query] = info;
-          renderDynamicFigure(info, figElement, altText);
+        var keys = Object.keys(pages).sort(function(a, b){
+          return (pages[a].index || 0) - (pages[b].index || 0);
+        });
+        for(var i = 0; i < keys.length; i++){
+          var p = pages[keys[i]];
+          var ii = p && p.imageinfo && p.imageinfo[0];
+          var imgUrl = ii && (ii.thumburl || ii.url);
+          if(imgUrl && /\.(jpe?g|png|webp)(\?.*)?$/i.test(imgUrl)){
+            var meta = ii.extmetadata || {};
+            var rawArtist = meta.Artist && meta.Artist.value ? meta.Artist.value.replace(/<[^>]+>/g, "").trim() : "Wikimedia Commons";
+            if(rawArtist.length > 42) rawArtist = rawArtist.slice(0, 40) + "…";
+            var lic = meta.LicenseShortName && meta.LicenseShortName.value ? meta.LicenseShortName.value : "CC";
+            var info = {
+              src: imgUrl,
+              autor: rawArtist,
+              licencia: lic,
+              fuente: "Wikimedia Commons"
+            };
+            commonsCache[query] = info;
+            renderDynamicFigure(info, figElement, altText);
+            break;
+          }
         }
       })
       .catch(function(){});
