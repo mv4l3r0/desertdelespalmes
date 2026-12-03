@@ -59,7 +59,8 @@ nav .lang a[aria-current]{background:#6fae8a;border-color:#6fae8a;color:#12372a;
   min-height:78vh;
   display:flex;
   flex-direction:column;
-  justify-content:space-between;
+  justify-content:flex-start;
+  align-items:flex-start;
 }
 .hero h1{
   font-family:"Cutive Mono","Courier New",monospace;
@@ -67,6 +68,7 @@ nav .lang a[aria-current]{background:#6fae8a;border-color:#6fae8a;color:#12372a;
   font-size:clamp(1.65rem,5.2vw,3.35rem);
   letter-spacing:0;
   color:#182b24;
+  margin-left:3.5%;
   text-shadow:0 1px 0 rgba(255,255,255,.45);
 }
 .hero .tag{
@@ -74,9 +76,9 @@ nav .lang a[aria-current]{background:#6fae8a;border-color:#6fae8a;color:#12372a;
   font-weight:400;
   font-size:clamp(1.75rem,3.1vw,2.55rem);
   color:#233b32;
-  margin:.25rem 0 0 auto;
-  max-width:68%;
-  text-align:right;
+  margin:.2rem 0 0 3.5%;
+  max-width:78%;
+  text-align:left;
   text-shadow:0 1px 0 rgba(255,255,255,.55);
 }
 .hero .photo-credit{display:none!important}
@@ -200,10 +202,14 @@ nav .lang a[aria-current]{background:#6fae8a;border-color:#6fae8a;color:#12372a;
     height:100%;
     padding:1rem 4.6rem .65rem 1.1rem;
   }
-  .hero h1{font-size:clamp(1.3rem,5.8vw,1.85rem)}
+  .hero h1{
+    font-size:clamp(1.3rem,5.8vw,1.85rem);
+    margin-left:2.5%;
+  }
   .hero .tag{
     font-size:clamp(1.25rem,4.6vw,1.65rem);
-    max-width:74%;
+    margin-left:2.5%;
+    max-width:82%;
     margin-top:.1rem;
   }
   .hero .photo-credit{display:none!important}
