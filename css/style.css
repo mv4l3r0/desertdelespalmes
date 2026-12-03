@@ -143,6 +143,7 @@ nav .lang a[aria-current]{background:#6fae8a;border-color:#6fae8a;color:#12372a;
 
 /* Vista móvil: panorámica completa e idiomas translúcidos en columna derecha */
 /* Vista móvil: panorámica completa e idiomas translúcidos agrupados a la derecha de la portada */
+/* Vista móvil: panorámica completa e idiomas translúcidos agrupados arriba a la derecha */
 @media(max-width:820px){
   nav{
     position:relative;
@@ -153,21 +154,17 @@ nav .lang a[aria-current]{background:#6fae8a;border-color:#6fae8a;color:#12372a;
   }
   nav .lang{
     position:absolute;
-    right:.6rem;
-    top:52px;
+    right:.65rem;
+    top:calc(100% + .55rem);
     display:flex;
     flex-direction:column;
-    justify-content:center;
+    justify-content:flex-start;
     align-items:flex-end;
-    gap:.35rem;
+    gap:.32rem;
     margin:0;
     padding:0;
     background:none;
     z-index:25;
-  }
-  body:has(.hero) nav .lang{
-    top:calc(44px + 28.125vw);
-    transform:translateY(-50%);
   }
   nav .lang a{
     padding:.15rem .44rem;
