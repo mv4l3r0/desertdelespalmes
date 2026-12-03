@@ -385,7 +385,7 @@ window.ESPECIES=[
   "foto": null,
   "estado": "verificado"
  },
- {
+{
   "tipo": "Geología",
   "nombre": {
    "es": "rodeno y agujas de Santa Águeda",
@@ -398,16 +398,8 @@ window.ESPECIES=[
    "va": "Gresos rojos, limolites i conglomerats silicis dipositats per grans sistemes fluvials en una plana continental àrida. La seua cimentació silícia i fracturació vertical originen les crestes ruïnoses de les Agulles de Santa Àgueda i donen lloc a sòls àcids singulars al litoral castellonenc.",
    "en": "Red sandstones, siltstones and siliceous conglomerates deposited by major river systems across an arid continental plain. Siliceous cementation and vertical jointing sculpt the jagged Santa Águeda spires and generate rare acidic soils on the Castellón coast."
   },
-  "foto": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Les_Agulles_de_Santa_%C3%80gueda%2C_Benic%C3%A0ssim.jpg/800px-Les_Agulles_de_Santa_%C3%80gueda%2C_Benic%C3%A0ssim.jpg",
-   "autor": "Wikimedia Commons",
-   "licencia": "CC BY-SA",
-   "alt": {
-    "es": "Crestas de arenisca roja (rodeno) en las Agujas de Santa Águeda, Benicàssim",
-    "va": "Crestes de gres roig (rodeno) a les Agulles de Santa Àgueda, Benicàssim",
-    "en": "Red sandstone (rodeno) spires at Les Agulles de Santa Àgueda, Benicàssim"
-   }
-  },
+  "foto": null,
+  "commonsQuery": "Agulles de Santa Àgueda Benicàssim",
   "estado": "verificado"
  },
  {
@@ -423,16 +415,8 @@ window.ESPECIES=[
    "va": "Sobre el sòcol roig continental van avançar les mars càlides i somes de l'antic Tetis, acumulant potents paquets de calcàries i dolomies grises i ocres. Afloren als flancs del massís (Miravet, coll de la Mola, Les Santes) i contrasten amb el rodeno per la seua vegetació calcícola.",
    "en": "Warm, shallow waters of the ancient Tethys Sea repeatedly transgressed over the red sandstone basement, depositing thick grey and ochre limestones and dolomites exposed along the flanks of the massif (Miravet, Coll de la Mola, Les Santes)."
   },
-  "foto": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Castillo_de_Miravet_%28Cabanes%29.jpg/800px-Castillo_de_Miravet_%28Cabanes%29.jpg",
-   "autor": "Wikimedia Commons",
-   "licencia": "CC BY-SA",
-   "alt": {
-    "es": "Afloramientos calizos en el entorno del Castillo de Miravet, vertiente norte del parque",
-    "va": "Afloraments calcaris a l'entorn del Castell de Miravet, vessant nord del parc",
-    "en": "Limestone outcrops around Miravet Castle on the northern flank of the park"
-   }
-  },
+  "foto": null,
+  "commonsQuery": "Castell de Miravet Cabanes",
   "estado": "verificado"
  },
  {
@@ -448,16 +432,8 @@ window.ESPECIES=[
    "va": "Als estrats calcaris que envolten el massís —i en blocs elevats prop dels colls i vessants del Bartolo— es conserven petxines de bivalves (com Daonella o Myophoria), braquiòpodes i crinoïdeus del Triàsic mitjà, així com eriçons de mar (equínids) i rudistes del Cretaci inferior.",
    "en": "Limestone beds flanking the massif—and uplifted blocks near the Bartolo ridges—preserve Middle Triassic bivalves (such as Daonella and Myophoria), brachiopods and crinoids, alongside Lower Cretaceous sea urchins (echinoids) and rudists."
   },
-  "foto": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Fossil_echinoid_Heteraster.jpg/800px-Fossil_echinoid_Heteraster.jpg",
-   "autor": "Wikimedia Commons",
-   "licencia": "CC BY-SA",
-   "alt": {
-    "es": "Equínido fósil (erizo de mar) característico de las calizas marinas cretácicas",
-    "va": "Equínid fòssil (eriçó de mar) característic de les calcàries marines cretàciques",
-    "en": "Fossil echinoid (sea urchin) typical of Cretaceous marine limestones"
-   }
-  },
+  "foto": null,
+  "commonsQuery": "Fossil echinoid Cretaceous limestone",
   "estado": "verificado"
  },
  {
@@ -473,15 +449,11 @@ window.ESPECIES=[
    "va": "La compressió alpina va plegar i fracturar els materials mesozoics alçant el bloc del Bartolo fins als 729 metres sobre el nivell de la mar, mentre que la posterior distensió mediterrània va afonar la fossa costanera actual, explicant per què els antics fons marins coronen hui la serra.",
    "en": "Alpine compression folded and faulted the Mesozoic strata, lifting the Bartolo block to 729 m above sea level, while subsequent Mediterranean extension down-faulted the coastal plain, explaining why ancient seafloors crown the range today."
   },
-  "foto": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Desert_de_les_Palmes_-_Bartolo.jpg/800px-Desert_de_les_Palmes_-_Bartolo.jpg",
-   "autor": "Wikimedia Commons",
-   "licencia": "CC BY-SA",
-   "alt": {
-    "es": "Relieve elevado del macizo del Bartolo sobre la plana litoral",
-    "va": "Relleu elevat del massís del Bartolo sobre la plana litoral",
-    "en": "Uplifted relief of the Bartolo massif overlooking the coastal plain"
-   }
+  "foto": null,
+  "commonsQuery": "Desert de les Palmes Bartolo",
+  "estado": "verificado"
+ }
+];
   },
   "estado": "verificado"
  }
