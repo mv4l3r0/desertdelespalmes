@@ -399,7 +399,7 @@ window.ESPECIES=[
    "en": "Red sandstones, siltstones and siliceous conglomerates deposited by major river systems across an arid continental plain. Siliceous cementation and vertical jointing sculpt the jagged Santa Águeda spires and generate rare acidic soils on the Castellón coast."
   },
   "foto": null,
-  "commonsQuery": "Agulles de Santa Àgueda Benicàssim",
+  "commonsQuery": "Agulles de Santa Agueda",
   "estado": "verificado"
  },
  {
@@ -433,7 +433,7 @@ window.ESPECIES=[
    "en": "Limestone beds flanking the massif—and uplifted blocks near the Bartolo ridges—preserve Middle Triassic bivalves (such as Daonella and Myophoria), brachiopods and crinoids, alongside Lower Cretaceous sea urchins (echinoids) and rudists."
   },
   "foto": null,
-  "commonsQuery": "Fossil echinoid Cretaceous limestone",
+  "commonsQuery": "Echinoid fossil",
   "estado": "verificado"
  },
  {
@@ -450,11 +450,7 @@ window.ESPECIES=[
    "en": "Alpine compression folded and faulted the Mesozoic strata, lifting the Bartolo block to 729 m above sea level, while subsequent Mediterranean extension down-faulted the coastal plain, explaining why ancient seafloors crown the range today."
   },
   "foto": null,
-  "commonsQuery": "Desert de les Palmes Bartolo",
-  "estado": "verificado"
- }
-];
-  },
+  "commonsQuery": "Desert de les Palmes",
   "estado": "verificado"
  }
 ];
