@@ -1036,14 +1036,15 @@ window.PERSONAJES=[
     "url": "https://dbe.rah.es/biografias/37828/jose-maria-mulet-ortiz"
    }
   ],
+  "ilustracion": true,
   "imagen": {
-   "src": "assets/img/personajes/jose-maria-mulet-ortiz.jpg",
-   "autor": "Archivo familiar Mulet Ortiz (por confirmar)",
-   "licencia": "Cedida por la familia (por confirmar)",
+   "src": "assets/img/personajes/mulet-ortiz.jpg",
+   "autor": "",
+   "licencia": "",
    "alt": {
-    "es": "Retrato de José María Mulet Ortiz",
-    "va": "Retrat de José María Mulet Ortiz",
-    "en": "Portrait of José María Mulet Ortiz"
+    "es": "Ilustración de José María Mulet Ortiz con bata blanca y la Magdalena de fondo",
+    "va": "Il·lustració de José María Mulet Ortiz amb bata blanca i la Magdalena de fons",
+    "en": "Illustration of José María Mulet Ortiz in a white coat with the Magdalena in the background"
    }
   }
  },
