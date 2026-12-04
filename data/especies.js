@@ -418,4 +418,68 @@ window.ESPECIES=[
   },
   "cientifico": "Triásico inferior · Facies Buntsandstein (ca. 250–245 Ma)",
   "texto": {
-   "es": "Areniscas rojas, limolitas y conglomerados silíceos depositados por grandes sistemas fluviales en una llanura continental árida. Su cementación silícea y fracturación vertical originan las crestas ruinosas de las Agujas de Santa Águeda y
+   "es": "Areniscas rojas, limolitas y conglomerados silíceos depositados por grandes sistemas fluviales en una llanura continental árida. Su cementación silícea y fracturación vertical originan las crestas ruinosas de las Agujas de Santa Águeda y dan lugar a suelos ácidos singulares en el litoral castellonense.",
+   "va": "Gresos rojos, limolites i conglomerats silicis dipositats per grans sistemes fluvials en una plana continental àrida. La seua cimentació silícia i fracturació vertical originen les crestes ruïnoses de les Agulles de Santa Àgueda i donen lloc a sòls àcids singulars al litoral castellonenc.",
+   "en": "Red sandstones, siltstones and siliceous conglomerates deposited by major river systems across an arid continental plain. Siliceous cementation and vertical jointing sculpt the jagged Santa Águeda spires and generate rare acidic soils on the Castellón coast."
+  },
+  "foto": null,
+  "commonsQuery": "File:Desierto_de_las_Palmas,_geología,_areniscas_rojizas.jpg",
+  "credito": {
+   "autor": "Juan Emilio Prades Bel",
+   "licencia": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Desierto_de_las_Palmas,_geolog%C3%ADa,_areniscas_rojizas.jpg"
+  },
+  "estado": "verificado"
+ },
+ {
+  "tipo": "Geología",
+  "nombre": {
+   "es": "calizas marinas del Muschelkalk y Cretácico",
+   "va": "calcàries marines del Muschelkalk i Cretaci",
+   "en": "Muschelkalk and Cretaceous marine limestones"
+  },
+  "cientifico": "Triásico medio y Cretácico (ca. 242–100 Ma)",
+  "texto": {
+   "es": "Sobre el zócalo rojo continental avanzaron los mares cálidos y someros del antiguo Tetis, acumulando potentes paquetes de calizas y dolomías grises y ocres. Afloran en los flancos del macizo (Miravet, collado de la Mola, Les Santes) y contrastan con el rodeno por su vegetación calcícola.",
+   "va": "Sobre el sòcol roig continental van avançar les mars càlides i somes de l'antic Tetis, acumulant potents paquets de calcàries i dolomies grises i ocres. Afloren als flancs del massís (Miravet, coll de la Mola, Les Santes) i contrasten amb el rodeno per la seua vegetació calcícola.",
+   "en": "Warm, shallow waters of the ancient Tethys Sea repeatedly transgressed over the red sandstone basement, depositing thick grey and ochre limestones and dolomites exposed along the flanks of the massif (Miravet, Coll de la Mola, Les Santes)."
+  },
+  "foto": null,
+  "commonsQuery": "Castell de Miravet Cabanes",
+  "estado": "verificado"
+ },
+ {
+  "tipo": "Geología",
+  "nombre": {
+   "es": "fósiles marinos en la montaña",
+   "va": "fòssils marins a la muntanya",
+   "en": "marine fossils in the mountain"
+  },
+  "cientifico": "Fauna marina mesozoica (bivalvos, equínidos y braquiópodos)",
+  "texto": {
+   "es": "En los estratos calizos que envuelven el macizo —y en bloques elevados cerca de los collados y laderas del Bartolo— se conservan conchas de bivalvos (como Daonella o Myophoria), braquiópodos y crinoideos del Triásico medio, así como erizos de mar (equínidos) y rudistas del Cretácico inferior.",
+   "va": "Als estrats calcaris que envolten el massís —i en blocs elevats prop dels colls i vessants del Bartolo— es conserven petxines de bivalves (com Daonella o Myophoria), braquiòpodes i crinoïdeus del Triàsic mitjà, així com eriçons de mar (equínids) i rudistes del Cretaci inferior.",
+   "en": "Limestone beds flanking the massif—and uplifted blocks near the Bartolo ridges—preserve Middle Triassic bivalves (such as Daonella and Myophoria), brachiopods and crinoids, alongside Lower Cretaceous sea urchins (echinoids) and rudists."
+  },
+  "foto": null,
+  "commonsQuery": "Echinoid fossil",
+  "estado": "verificado"
+ },
+ {
+  "tipo": "Geología",
+  "nombre": {
+   "es": "levantamiento alpino y relieve en bloques",
+   "va": "alçament alpí i relleu en blocs",
+   "en": "Alpine uplift and block-faulted relief"
+  },
+  "cientifico": "Orogenia alpina · Estructura de horst y graben (Mioceno, ca. 25–15 Ma)",
+  "texto": {
+   "es": "La compresión alpina plegó y fracturó los materiales mesozoicos elevando el bloque del Bartolo hasta los 729 metros sobre el nivel del mar, mientras que la posterior distensión mediterránea hundió la fosa costera actual, explicando por qué los antiguos fondos marinos coronan hoy la sierra.",
+   "va": "La compressió alpina va plegar i fracturar els materials mesozoics alçant el bloc del Bartolo fins als 729 metres sobre el nivell de la mar, mentre que la posterior distensió mediterrània va afonar la fossa costanera actual, explicant per què els antics fons marins coronen hui la serra.",
+   "en": "Alpine compression folded and faulted the Mesozoic strata, lifting the Bartolo block to 729 m above sea level, while subsequent Mediterranean extension down-faulted the coastal plain, explaining why ancient seafloors crown the range today."
+  },
+  "foto": null,
+  "commonsQuery": "Desert de les Palmes",
+  "estado": "verificado"
+ }
+];
