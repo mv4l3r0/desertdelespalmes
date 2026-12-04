@@ -207,6 +207,12 @@ window.ESPECIES=[
    "en": "Cliff-nesting raptor that uses the red-sandstone crags and rocky ridges of the massif to breed and hunt birds on the wing."
   },
   "foto": null,
+  "commonsQuery": "File:Peregrine_falcon_025.jpg",
+  "credito": {
+   "autor": "Tonynirappathu",
+   "licencia": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Peregrine_falcon_025.jpg"
+  },
   "estado": "verificado"
  },
  {
@@ -303,6 +309,12 @@ window.ESPECIES=[
    "en": "Abundant mammal throughout the massif, sheltering in dense scrub and rooting for bulbs, acorns and invertebrates."
   },
   "foto": null,
+  "commonsQuery": "File:Locha(js).jpg",
+  "credito": {
+   "autor": "Jerzy Strzelecki",
+   "licencia": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Locha(js).jpg"
+  },
   "estado": "verificado"
  },
  {
@@ -351,6 +363,12 @@ window.ESPECIES=[
    "en": "Fast diurnal Mediterranean snake common in open scrub, sunny clearings and old dryland terraces."
   },
   "foto": null,
+  "commonsQuery": "File:Montpellier_Snake_(Malpolon_monspessulanus)_male_(36270779232).jpg",
+  "credito": {
+   "autor": "Bernard DUPONT from FRANCE",
+   "licencia": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Montpellier_Snake_(Malpolon_monspessulanus)_male_(36270779232).jpg"
+  },
   "estado": "verificado"
  },
  {
@@ -383,6 +401,12 @@ window.ESPECIES=[
    "en": "Toad adapted to dry Mediterranean habitats, using ephemeral rain puddles in autumn and spring to breed."
   },
   "foto": null,
+  "commonsQuery": "File:Epidalea_calamita_CH_Bern_AMeyer_017.jpg",
+  "credito": {
+   "autor": "Andreas Meyer",
+   "licencia": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Epidalea_calamita_CH_Bern_AMeyer_017.jpg"
+  },
   "estado": "verificado"
  },
  {
