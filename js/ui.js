@@ -44,15 +44,23 @@
       .catch(function(){});
   }
 
-  function fetchCommonsPhoto(query, figElement, altText){
+  function fetchCommonsPhoto(query, figElement, altText, credito){
     if(!query) return;
-    if(commonsCache[query]){
-      renderDynamicFigure(commonsCache[query], figElement, altText);
+    var cacheKey = query + (credito && credito.autor ? "|" + credito.autor : "");
+    if(commonsCache[cacheKey]){
+      renderDynamicFigure(commonsCache[cacheKey], figElement, altText);
       return;
     }
-    var url = "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=" +
-              encodeURIComponent(query) +
-              "&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*";
+
+    var isExactFile = /^File:/i.test(query.trim());
+    var url = isExactFile
+      ? "https://commons.wikimedia.org/w/api.php?action=query&titles=" +
+        encodeURIComponent(query.trim()) +
+        "&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*"
+      : "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=" +
+        encodeURIComponent(query) +
+        "&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*";
+
     fetch(url)
       .then(function(r){ return r.json(); })
       .then(function(data){
@@ -63,20 +71,22 @@
         });
         for(var i = 0; i < keys.length; i++){
           var p = pages[keys[i]];
-          var ii = p && p.imageinfo && p.imageinfo[0];
+          if(!p || p.missing !== undefined) continue;
+          var ii = p.imageinfo && p.imageinfo[0];
           var imgUrl = ii && (ii.thumburl || ii.url);
           if(imgUrl && /\.(jpe?g|png|webp)(\?.*)?$/i.test(imgUrl)){
             var meta = ii.extmetadata || {};
             var rawArtist = meta.Artist && meta.Artist.value ? meta.Artist.value.replace(/<[^>]+>/g, "").trim() : "Wikimedia Commons";
-            if(rawArtist.length > 42) rawArtist = rawArtist.slice(0, 40) + "…";
+            if(!credito && rawArtist.length > 42) rawArtist = rawArtist.slice(0, 40) + "…";
             var lic = meta.LicenseShortName && meta.LicenseShortName.value ? meta.LicenseShortName.value : "CC";
             var info = {
               src: imgUrl,
-              autor: rawArtist,
-              licencia: lic,
-              fuente: "Wikimedia Commons"
+              autor: (credito && credito.autor) || rawArtist,
+              licencia: (credito && credito.licencia) || lic,
+              fuente: "Wikimedia Commons",
+              enlace: (credito && credito.url) || ("https://commons.wikimedia.org/wiki/" + encodeURIComponent(p.title.replace(/ /g, "_")))
             };
-            commonsCache[query] = info;
+            commonsCache[cacheKey] = info;
             renderDynamicFigure(info, figElement, altText);
             break;
           }
@@ -96,7 +106,17 @@
     figElement.appendChild(img);
 
     var cap = document.createElement("figcaption");
-    cap.textContent = [info.autor, info.licencia, info.fuente].filter(Boolean).join(" · ");
+    var textoCredito = [info.autor, info.licencia, info.fuente].filter(Boolean).join(" · ");
+    if(info.enlace){
+      var a = document.createElement("a");
+      a.href = info.enlace;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = textoCredito;
+      cap.appendChild(a);
+    } else {
+      cap.textContent = textoCredito;
+    }
     figElement.appendChild(cap);
   }
 
@@ -145,7 +165,7 @@
       }
 
       if(e.commonsQuery){
-        fetchCommonsPhoto(e.commonsQuery, fig, nombreLocal);
+        fetchCommonsPhoto(e.commonsQuery, fig, nombreLocal, e.credito);
       } else if(!e.foto && e.cientifico && e.tipo !== "Geología"){
         fetchInatPhoto(e.cientifico, fig, nombreLocal + " (" + e.cientifico + ")");
       }
