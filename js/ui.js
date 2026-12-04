@@ -48,46 +48,40 @@
       .catch(function(){});
   }
 
-  function searchCommons(queryStr){
-    var url = "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=" +
-              encodeURIComponent(queryStr) +
-              "&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*";
-    return fetch(url).then(function(r){ return r.json(); });
+  function extractFileTitle(query, credito){
+    if(credito && credito.url){
+      var m = credito.url.match(/\/wiki\/(File:[^?#]+)/i);
+      if(m && m[1]){
+        try { return decodeURIComponent(m[1]).replace(/_/g, " "); }
+        catch(e) { return m[1].replace(/_/g, " "); }
+      }
+    }
+    if(query && /^File:/i.test(query.trim())){
+      return query.trim().replace(/_/g, " ");
+    }
+    return null;
   }
 
-  function fetchCommonsPhoto(query, figElement, altText, credito, fallbackSci){
+  function fetchCommonsPhoto(query, figElement, altText, credito){
     if(!query) return;
-    var cacheKey = query + (credito && credito.autor ? "|" + credito.autor : "");
+    var exactTitle = extractFileTitle(query, credito);
+    var cacheKey = (exactTitle || query) + (credito && credito.autor ? "|" + credito.autor : "");
     if(commonsCache[cacheKey]){
       renderDynamicFigure(commonsCache[cacheKey], figElement, altText);
       return;
     }
 
-    var cleanTitle = query.replace(/^File:/i, "").replace(/_/g, " ").replace(/\.[a-z0-9]+$/i, "");
-    var isExactFile = /^File:/i.test(query.trim());
+    var apiUrl = exactTitle
+      ? "https://commons.wikimedia.org/w/api.php?action=query&titles=" +
+        encodeURIComponent(exactTitle) +
+        "&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*"
+      : "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=" +
+        encodeURIComponent(query) +
+        "&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*";
 
-    var req = isExactFile
-      ? fetch("https://commons.wikimedia.org/w/api.php?action=query&titles=" +
-          encodeURIComponent(query.trim()) +
-          "&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*")
-          .then(function(r){ return r.json(); })
-          .then(function(data){
-            var pages = data && data.query && data.query.pages;
-            var hasValid = false;
-            if(pages){
-              Object.keys(pages).forEach(function(k){
-                var p = pages[k];
-                if(p && p.missing === undefined && p.imageinfo && p.imageinfo[0] && (p.imageinfo[0].thumburl || p.imageinfo[0].url)){
-                  hasValid = true;
-                }
-              });
-            }
-            if(hasValid) return data;
-            return searchCommons(cleanTitle || fallbackSci || query);
-          })
-      : searchCommons(query);
-
-    req.then(function(data){
+    fetch(apiUrl)
+      .then(function(r){ return r.json(); })
+      .then(function(data){
         var pages = data && data.query && data.query.pages;
         if(!pages) return;
         var keys = Object.keys(pages).sort(function(a, b){
@@ -189,7 +183,7 @@
       }
 
       if(e.commonsQuery){
-        fetchCommonsPhoto(e.commonsQuery, fig, nombreLocal, e.credito, e.cientifico);
+        fetchCommonsPhoto(e.commonsQuery, fig, nombreLocal, e.credito);
       } else if(!e.foto && e.cientifico && e.tipo !== "Geología"){
         fetchInatPhoto(e.cientifico, fig, nombreLocal + " (" + e.cientifico + ")");
       }
