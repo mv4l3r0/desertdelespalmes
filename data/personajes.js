@@ -989,63 +989,70 @@ window.PERSONAJES=[
    }
   }
  },
- {
+{
   "id": "jose-maria-mulet-ortiz",
-  "nombre": "José María Mulet Ortiz",
-  "fechas": "1925–1994",
-  "categoria": "Ciencia y Naturaleza",
-  "foto": {
+  "imagen": {
    "src": "assets/img/personajes/mulet-ortiz.jpg",
+   "autor": "",
+   "licencia": "",
    "alt": {
     "es": "Ilustración de José María Mulet Ortiz",
     "va": "Il·lustració de José María Mulet Ortiz",
     "en": "Illustration of José María Mulet Ortiz"
-   },
-   "autor": "Ilustración de la web",
-   "licencia": "Uso propio"
+   }
   },
-  "quien": {
-   "es": "Farmacéutico, historiador de la farmacia y profesor de biología vegetal y fisiología vegetal.",
-   "va": "Farmacèutic, historiador de la farmàcia i professor de biologia vegetal i fisiologia vegetal.",
-   "en": "Pharmacist, historian of pharmacy and lecturer in plant biology and plant physiology."
+  "ilustracion": true,
+  "nombre": {
+   "es": "José María Mulet Ortiz",
+   "va": "José María Mulet Ortiz",
+   "en": "José María Mulet Ortiz"
+  },
+  "fechas": {
+   "es": "1925–1994",
+   "va": "1925–1994",
+   "en": "1925–1994"
+  },
+  "orden": 1982,
+  "categorias": [
+   "Ciencia y Naturaleza",
+   "Protección y Mecenazgo"
+  ],
+  "rol": {
+   "es": "Farmacéutico, botánico y profesor de biología vegetal",
+   "va": "Farmacèutic, botànic i professor de biologia vegetal",
+   "en": "Pharmacist, botanist and lecturer in plant biology"
   },
   "vinculo": {
-   "es": "Estudioso de la flora y defensor de la protección y conservación del paraje del Desert de les Palmes.",
-   "va": "Estudiós de la flora i defensor de la protecció i conservació del paratge del Desert de les Palmes.",
-   "en": "Scholar of flora and advocate for the protection and conservation of the Desert de les Palmes area."
+   "es": "Fue vicepresidente de la asociación Amics del Desert, creada para la conservación del paraje, y colaboró con la Cátedra de Botánica de la Facultad de Farmacia de Valencia y con el Jardín Botánico en la conservación de áreas naturales de la provincia de Castellón.",
+   "va": "Va ser vicepresident de l'associació Amics del Desert, creada per a la conservació del paratge, i va col·laborar amb la Càtedra de Botànica de la Facultat de Farmàcia de València i amb el Jardí Botànic en la conservació d'àrees naturals de la província de Castelló.",
+   "en": "He was vice-president of the Amics del Desert association, created to conserve the area, and collaborated with the Chair of Botany at the Faculty of Pharmacy in Valencia and with the Botanical Garden on conserving natural areas in the province of Castellón."
   },
   "legado": {
-   "es": "Presidió el Colegio de Farmacéuticos de Castellón, impulsó el museo de farmacia que lleva su nombre, participó como profesor fundador en el Colegio Universitario de Castellón y asesoró en la repoblación con especies autóctonas. La especie botánica Teucrium muletii, descrita en 2013 a partir de material del Desert de les Palmes, recibe su nombre en su honor.",
-   "va": "Va presidir el Col·legi de Farmacèutics de Castelló, va impulsar el museu de farmàcia que du el seu nom, va participar com a professor fundador al Col·legi Universitari de Castelló i va assessorar en la repoblació amb espècies autòctones. L'espècie botànica Teucrium muletii, descrita el 2013 a partir de material del Desert de les Palmes, rep el seu nom en el seu honor.",
-   "en": "He presided over the Castellón Pharmacists' Association, promoted the pharmacy museum named after him, served as a founding lecturer at the Colegio Universitario de Castellón and advised on reforestation with native species. The plant species Teucrium muletii, described in 2013 from material from the Desert de les Palmes, is named in his honour."
+   "es": "Presidió el Colegio de Farmacéuticos de Castellón (1982–1994), creó el museo de farmacia que lleva su nombre e impulsó la plantación de especies autóctonas en la ciudad. La especie botánica Teucrium muletii, descrita en 2013 a partir de material del Desert de les Palmes, lleva su nombre en su honor.",
+   "va": "Va presidir el Col·legi de Farmacèutics de Castelló (1982–1994), va crear el museu de farmàcia que du el seu nom i va impulsar la plantació d'espècies autòctones a la ciutat. L'espècie botànica Teucrium muletii, descrita el 2013 a partir de material del Desert de les Palmes, du el seu nom en el seu honor.",
+   "en": "He presided over the Castellón Pharmacists' Association (1982–1994), created the pharmacy museum that bears his name and promoted planting native species in the city. The plant species Teucrium muletii, described in 2013 from material from the Desert de les Palmes, is named in his honour."
   },
   "fuentes": [
-   "Roselló, R. et al. (2013). «Teucrium muletii sp. nov. (sect. Polium, Lamiaceae), nueva planta para la flora valenciana». Flora Montiberica, 54: 136–143.",
-   "Colegio Oficial de Farmacéuticos de la Provincia de Castellón (boletín histórico y Museo de Farmacia Dr. José María Mulet Ortiz).",
-   "Castellón Plaza (2023). «Farmacia Dr. Mulet: 100 años de confianza...»."
+   "Colegio Oficial de Farmacéuticos de Castellón. Biografía de José María Mulet Ortiz.",
+   "Bellés, S. «Hermanos Mulet Ortiz, José María y Miguel», en Hombres y Mujeres de Castellón (Universitat Jaume I).",
+   "Roselló, R. et al. (2013). «Teucrium muletii sp. nov. (sect. Polium, Lamiaceae), nueva planta para la flora valenciana». Flora Montiberica, 54: 136–143."
   ],
+  "estado": "con fuente",
   "enlaces": [
    {
-    "label": {
-     "es": "Teucrium muletii sp. nov. en Flora Montiberica (Dialnet)",
-     "va": "Teucrium muletii sp. nov. a Flora Montiberica (Dialnet)",
-     "en": "Teucrium muletii sp. nov. in Flora Montiberica (Dialnet)"
-    },
-    "url": "https://dialnet.unirioja.es/descarga/articulo/4244025.pdf"
+    "titulo": "Biografía en el Colegio de Farmacéuticos",
+    "url": "https://www.farmaceuticos.com/el-consejo-general/patrimonio-historico/farmaceuticos-ilustres/jose-maria-mulet-ortiz/"
    },
    {
-    "label": {
-     "es": "Consejo General de Colegios Farmacéuticos — José María Mulet Ortiz",
-     "va": "Consell General de Col·legis Farmacèutics — José María Mulet Ortiz",
-     "en": "General Council of Pharmacists' Associations — José María Mulet Ortiz"
-    },
-    "url": "https://www.farmaceuticos.com/el-consejo-general/patrimonio-historico/farmaceuticos-ilustres/jose-maria-mulet-ortiz/"
+    "titulo": "Diccionario Biográfico (Real Academia de la Historia)",
+    "url": "https://dbe.rah.es/biografias/57428/jose-maria-mulet-ortiz"
+   },
+   {
+    "titulo": "Teucrium muletii sp. nov. en Flora Montiberica (Dialnet)",
+    "url": "https://dialnet.unirioja.es/descarga/articulo/4244025.pdf"
    }
-  ],
-  "estado": "verificado"
+  ]
  }
-  }
- },
  {
   "id": "angelo-secchi",
   "nombre": {
