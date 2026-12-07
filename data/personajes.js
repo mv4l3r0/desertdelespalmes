@@ -1017,9 +1017,9 @@ window.PERSONAJES=[
    "en": "He was vice-president of the association Amics del Desert, created to conserve the area, and worked with the Chair of Botany of the Faculty of Pharmacy in Valencia and the Botanical Garden on conserving natural areas in the province of Castellón."
   },
   "legado": {
-   "es": "Presidió el Colegio de Farmacéuticos de Castellón (1982–1994), creó el museo de farmacia que lleva su nombre e impulsó la plantación de especies autóctonas en la ciudad. Su familia aportará fotografías y escritos.",
-   "va": "Va presidir el Col·legi de Farmacèutics de Castelló (1982–1994), va crear el museu de farmàcia que du el seu nom i va impulsar la plantació d'espècies autòctones a la ciutat. La seua família aportarà fotografies i escrits.",
-   "en": "He presided over the Castellón Pharmacists' Association (1982–1994), created the pharmacy museum that bears his name and promoted planting native species in the city. His family will contribute photographs and writings."
+   "es": "Presidió el Colegio de Farmacéuticos de Castellón (1982–1994), creó el museo de farmacia que lleva su nombre e impulsó la plantación de especies autóctonas en la ciudad.",
+   "va": "Va presidir el Col·legi de Farmacèutics de Castelló (1982–1994), va crear el museu de farmàcia que du el seu nom i va impulsar la plantació d'espècies autòctones a la ciutat.",
+   "en": "He presided over the Castellón Pharmacists' Association (1982–1994), created the pharmacy museum that bears his name and promoted planting native species in the city."
   },
   "fuentes": [
    "Colegio Oficial de Farmacéuticos de Castellón. Biografía de José María Mulet Ortiz.",
