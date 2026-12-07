@@ -1154,9 +1154,9 @@ window.PERSONAJES=[
    "en": "He was vice-president of the Amics del Desert association, created to conserve the area, and collaborated with the Chair of Botany at the Faculty of Pharmacy in Valencia and with the Botanical Garden on conserving natural areas in the province of Castellón."
   },
   "legado": {
-   "es": "Presidió el Colegio de Farmacéuticos de Castellón (1982–1994), creó el museo de farmacia que lleva su nombre e impulsó la plantación de especies autóctonas en la ciudad. La especie botánica Teucrium muletii, descrita en 2013 a partir de material del Desert de les Palmes, lleva su nombre en su honor.",
-   "va": "Va presidir el Col·legi de Farmacèutics de Castelló (1982–1994), va crear el museu de farmàcia que du el seu nom i va impulsar la plantació d'espècies autòctones a la ciutat. L'espècie botànica Teucrium muletii, descrita el 2013 a partir de material del Desert de les Palmes, du el seu nom en el seu honor.",
-   "en": "He presided over the Castellón Pharmacists' Association (1982–1994), created the pharmacy museum that bears his name and promoted planting native species in the city. The plant species Teucrium muletii, described in 2013 from material from the Desert de les Palmes, is named in his honour."
+   "es": "Presidió el Colegio de Farmacéuticos de Castellón (1982–1994), creó el museo de farmacia que lleva su nombre e impulsó la plantación de especies autóctonas en la ciudad. La especie botánica *Teucrium muletii*, descrita en 2013 a partir de material del Desert de les Palmes, lleva su nombre en su honor.",
+   "va": "Va presidir el Col·legi de Farmacèutics de Castelló (1982–1994), va crear el museu de farmàcia que du el seu nom i va impulsar la plantació d'espècies autòctones a la ciutat. L'espècie botànica *Teucrium muletii*, descrita el 2013 a partir de material del Desert de les Palmes, du el seu nom en el seu honor.",
+   "en": "He presided over the Castellón Pharmacists' Association (1982–1994), created the pharmacy museum that bears his name and promoted planting native species in the city. The plant species *Teucrium muletii*, described in 2013 from material from the Desert de les Palmes, is named in his honour."
   },
   "fuentes": [
    "Colegio Oficial de Farmacéuticos de Castellón. Biografía de José María Mulet Ortiz.",
