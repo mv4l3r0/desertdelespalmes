@@ -88,7 +88,7 @@
     { cat: "fauna", nombre: "collalba rubia", cientifico: "Oenanthe hispanica", texto: "Ave estival ligada a laderas pedregosas, claros abiertos y afloramientos rocosos soleados del macizo." },
     { cat: "fauna", nombre: "torcecuello euroasi\u00e1tico", cientifico: "Jynx torquilla", texto: "P\u00e1jaro carpintero de plumaje cr\u00edptico que busca hormigas en el suelo de claros forestales y antiguos cultivos." },
     { cat: "fauna", nombre: "ardilla roja", cientifico: "Sciurus vulgaris", texto: "Roedor arbor\u00edcola muy vinculado a los pinares de rodeno y pino carrasco, detectable por las pi\u00f1as ro\u00eddas al pie de los \u00e1rboles." },
-    { cat: "fauna", nombre: "gardu\u00f1a", cientifico: "Martes foina", texto: "Carn\u00edvoro nocturno y \u00e1gil trepador que aprovecha roquedos, muros de piedra seca y ruinas del interior del parque.", inatPhoto: "161528563" },,
+    { cat: "fauna", nombre: "gardu\u00f1a", cientifico: "Martes foina", texto: "Carn\u00edvoro nocturno y \u00e1gil trepador que aprovecha roquedos, muros de piedra seca y ruinas del interior del parque.", inatPhoto: "161528563" },
     { cat: "fauna", nombre: "lagartija ib\u00e9rica", cientifico: "Podarcis hispanicus", texto: "Muy abundante sobre bloques de rodeno, muros de piedra seca y ermitas, donde se solea desde primeras horas de la ma\u00f1ana." },
     { cat: "fauna", nombre: "culebra de escalera", cientifico: "Zamenis scalaris", texto: "Serpiente mediterr\u00e1nea no venenosa habitual en matorrales, linderos de pinar y bancales antiguos." },
     { cat: "fauna", nombre: "culebra de herradura", cientifico: "Hemorrhois hippocrepis", texto: "Ofidio de marcado car\u00e1cter term\u00f3filo y gran agilidad, presente en laderas rocosas soleadas y muros de piedra seca." },
@@ -152,6 +152,13 @@
     img.src = info.src;
     img.alt = alt;
     img.loading = "lazy";
+    if(info.fallbackSrc){
+      img.onerror = function(){
+        if(img.dataset.fbApplied) return;
+        img.dataset.fbApplied = "1";
+        img.src = info.fallbackSrc;
+      };
+    }
     fig.appendChild(img);
     var cap = document.createElement("figcaption");
     var txt = [info.autor, info.lic, info.fuente].filter(Boolean).join(" \u00b7 ");
@@ -203,6 +210,19 @@
     }).catch(function(){});
   }
 
+  function resolverFotoDirecta(tarea){
+    var id = encodeURIComponent(tarea.photoId);
+    var info = {
+      src: "https://inaturalist-open-data.s3.amazonaws.com/photos/" + id + "/medium.jpg",
+      fallbackSrc: "https://static.inaturalist.org/photos/" + id + "/medium.jpg",
+      autor: "iNaturalist",
+      fuente: "iNaturalist",
+      url: "https://www.inaturalist.org/photos/" + id
+    };
+    cache[tarea.key] = info;
+    if(tarea.gen === generacion) pintarFoto(tarea.fig, tarea.alt, info);
+  }
+
   function procesarColaInat(){
     if(procesandoCola || !colaInat.length) return;
     procesandoCola = true;
@@ -218,9 +238,11 @@
       procesarColaInat();
       return;
     }
-    var u = tarea.obsId
-      ? "https://api.inaturalist.org/v1/observations/" + encodeURIComponent(tarea.obsId)
-      : "https://api.inaturalist.org/v1/observations?taxon_name=" + encodeURIComponent(tarea.cientifico) + "&quality_grade=research&photos=true&order_by=votes&per_page=1";
+    var u = tarea.photoId
+      ? "https://api.inaturalist.org/v1/observations?photo_id=" + encodeURIComponent(tarea.photoId) + "&per_page=1"
+      : tarea.obsId
+        ? "https://api.inaturalist.org/v1/observations/" + encodeURIComponent(tarea.obsId)
+        : "https://api.inaturalist.org/v1/observations?taxon_name=" + encodeURIComponent(tarea.cientifico) + "&quality_grade=research&photos=true&order_by=votes&per_page=1";
     fetch(u).then(function(r){
       if(r.status === 429){
         if(tarea.gen === generacion) colaInat.unshift(tarea);
@@ -229,24 +251,48 @@
       }
       return r.json();
     }).then(function(d){
-      if(!d) return;
+      if(!d){
+        if(tarea.photoId) resolverFotoDirecta(tarea);
+        return;
+      }
       var obs = d && d.results && d.results[0];
-      var ph = obs && obs.photos && obs.photos[0];
+      var photos = (obs && obs.photos) || [];
+      var ph = photos[0];
+      if(tarea.photoId && photos.length){
+        for(var i = 0; i < photos.length; i++){
+          if(String(photos[i].id) === String(tarea.photoId)){
+            ph = photos[i];
+            break;
+          }
+        }
+      }
       if(ph && ph.url){
         var info = {
           src: ph.url.replace("square", "medium"),
           autor: (obs.user && (obs.user.name || obs.user.login)) || ph.attribution || "iNaturalist",
           lic: ph.license_code ? ph.license_code.toUpperCase() : "",
           fuente: "iNaturalist",
-          url: "https://www.inaturalist.org/observations/" + (tarea.obsId || obs.id)
+          url: tarea.photoId
+            ? "https://www.inaturalist.org/photos/" + tarea.photoId
+            : "https://www.inaturalist.org/observations/" + (tarea.obsId || obs.id)
         };
         cache[tarea.key] = info;
         if(tarea.gen === generacion) pintarFoto(tarea.fig, tarea.alt, info);
+      } else if(tarea.photoId){
+        resolverFotoDirecta(tarea);
       }
       setTimeout(function(){ procesandoCola = false; procesarColaInat(); }, 280);
     }).catch(function(){
+      if(tarea.photoId) resolverFotoDirecta(tarea);
       setTimeout(function(){ procesandoCola = false; procesarColaInat(); }, 280);
     });
+  }
+
+  function cargarInatByPhoto(photoId, fig, alt){
+    var key = "photo:" + photoId;
+    if(cache[key]){ pintarFoto(fig, alt, cache[key]); return; }
+    colaInat.push({ key: key, photoId: photoId, fig: fig, alt: alt, gen: generacion });
+    procesarColaInat();
   }
 
   function cargarInatById(obsId, fig, alt){
@@ -301,6 +347,7 @@
       art.appendChild(desc);
 
       if(e.commons || e.search) cargarCommons(e, fig, e.nombre);
+      else if(e.inatPhoto) cargarInatByPhoto(e.inatPhoto, fig, e.nombre + " (" + e.cientifico + ")");
       else if(e.inatObs) cargarInatById(e.inatObs, fig, e.nombre + " (" + e.cientifico + ")");
       else if(e.cat !== "geologia") cargarInat(e.cientifico, fig, e.nombre + " (" + e.cientifico + ")");
 
