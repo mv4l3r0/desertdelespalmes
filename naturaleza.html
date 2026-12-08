@@ -225,46 +225,91 @@
     fig.textContent = texto || "Foto pendiente";
   }
 
+  function construirVariantesFoto(photoId, urlBase){
+    var id = String(photoId || "").trim();
+    var lista = [];
+    function add(u){
+      if(u && lista.indexOf(u) === -1) lista.push(u);
+    }
+    if(urlBase){
+      add(urlBase);
+      add(urlBase.replace("/square.", "/medium.").replace("square.", "medium."));
+      add(urlBase.replace("/square.", "/large.").replace("square.", "large."));
+      add(urlBase.replace("/square.", "/original.").replace("square.", "original."));
+      add(urlBase.replace("/medium.", "/large.").replace("medium.", "large."));
+      add(urlBase.replace("/medium.", "/original.").replace("medium.", "original."));
+    }
+    if(id){
+      var sizes = ["medium", "large", "original"];
+      var exts = ["jpg", "jpeg", "png"];
+      var hosts = [
+        "https://inaturalist-open-data.s3.amazonaws.com/photos/",
+        "https://static.inaturalist.org/photos/"
+      ];
+      for(var s = 0; s < sizes.length; s++){
+        for(var e = 0; e < exts.length; e++){
+          for(var h = 0; h < hosts.length; h++){
+            add(hosts[h] + encodeURIComponent(id) + "/" + sizes[s] + "." + exts[e]);
+          }
+        }
+      }
+    }
+    return lista;
+  }
+
   function pintarFoto(fig, alt, info, item, genTarea){
-    if(!fig || !info || !info.src) return;
+    if(!fig || !info) return;
     if(genTarea !== undefined && genTarea !== generacion) return;
+    var candidatos = [];
+    if(Array.isArray(info.candidatos) && info.candidatos.length){
+      candidatos = info.candidatos.slice();
+    } else if(info.src){
+      candidatos.push(info.src);
+      if(info.fallbackSrc && candidatos.indexOf(info.fallbackSrc) === -1){
+        candidatos.push(info.fallbackSrc);
+      }
+    }
+    if(!candidatos.length) return;
+
     fig.className = "";
     fig.innerHTML = "";
     var img = document.createElement("img");
-    img.src = info.src;
+    var idx = 0;
     img.alt = alt;
     img.loading = "lazy";
-    img.onerror = function(){
-      if(img.dataset.fbApplied === "1" && info.fallbackSrc){
-        img.dataset.fbApplied = "2";
-        img.src = info.fallbackSrc;
+
+    function probarSiguiente(){
+      if(genTarea !== undefined && genTarea !== generacion) return;
+      if(idx >= candidatos.length){
+        /* Si tiene inatPhoto fijado, nunca caer en búsquedas por taxón ni otras fotos */
+        if(!item || !item.inatPhoto){
+          if(!img.dataset.apiFallback && item && (item.inatObs || item.cientifico)){
+            img.dataset.apiFallback = "1";
+            var keySpec = "spec:" + (item.inatObs || item.cientifico);
+            delete cache[keySpec];
+            colaInat.unshift({
+              key: keySpec,
+              obsId: item.inatObs,
+              cientifico: item.cientifico,
+              fig: fig,
+              alt: alt,
+              item: item,
+              gen: generacion
+            });
+            procesarColaInat();
+            return;
+          }
+        }
+        restaurarPendiente(fig, "Foto pendiente");
         return;
       }
-      /* Si hay inatPhoto fijado, nunca caer en búsquedas por taxón ni otras fotos */
-      if(!item || !item.inatPhoto){
-        if(!img.dataset.apiFallback && item && (item.inatObs || item.cientifico)){
-          img.dataset.apiFallback = "1";
-          var keySpec = "spec:" + (item.inatObs || item.cientifico);
-          delete cache[keySpec];
-          colaInat.unshift({
-            key: keySpec,
-            obsId: item.inatObs,
-            cientifico: item.cientifico,
-            fig: fig,
-            alt: alt,
-            item: item,
-            gen: generacion
-          });
-          procesarColaInat();
-          return;
-        }
-      }
-      restaurarPendiente(fig, "Foto pendiente");
-    };
-    if(info.fallbackSrc){
-      img.dataset.fbApplied = "1";
+      var siguienteUrl = candidatos[idx++];
+      img.src = siguienteUrl;
     }
+
+    img.onerror = probarSiguiente;
     fig.appendChild(img);
+
     var cap = document.createElement("figcaption");
     var autor = (item && item.autor) || info.autor;
     var lic = (item && item.lic) || info.lic;
@@ -280,6 +325,8 @@
       cap.textContent = txt;
     }
     fig.appendChild(cap);
+
+    probarSiguiente();
   }
 
   function cargarCommons(item, fig, alt, genTarea){
@@ -304,6 +351,7 @@
           var lic = meta.LicenseShortName && meta.LicenseShortName.value ? meta.LicenseShortName.value : "CC";
           var info = {
             src: src,
+            candidatos: [src],
             autor: item.autor || artist,
             lic: item.lic || lic,
             fuente: "Wikimedia Commons",
@@ -317,19 +365,60 @@
     }).catch(function(){});
   }
 
-  function resolverFotoDirecta(tarea){
-    if(!tarea.photoId) return;
-    var id = encodeURIComponent(tarea.photoId);
-    var info = {
-      src: "https://inaturalist-open-data.s3.amazonaws.com/photos/" + id + "/medium.jpg",
-      fallbackSrc: "https://static.inaturalist.org/photos/" + id + "/medium.jpg",
-      autor: (tarea.item && tarea.item.autor) || "iNaturalist",
-      lic: (tarea.item && tarea.item.lic) || "",
-      fuente: "iNaturalist",
-      url: "https://www.inaturalist.org/photos/" + id
-    };
-    cache[tarea.key] = info;
-    pintarFoto(tarea.fig, tarea.alt, info, tarea.item, tarea.gen);
+  function resolverFotoDirecta(tarea, callback){
+    if(!tarea.photoId){ if(callback) callback(); return; }
+    var id = String(tarea.photoId).trim();
+    var encId = encodeURIComponent(id);
+    var endpoint = "https://api.inaturalist.org/v1/observations?photo_id=" + encId + "&per_page=1";
+
+    fetch(endpoint).then(function(r){
+      if(r.status === 429) return null;
+      return r.ok ? r.json() : null;
+    }).then(function(d){
+      var urlApi = "";
+      var autorApi = "";
+      var licApi = "";
+      var obsList = (d && d.results) || [];
+      for(var o = 0; o < obsList.length; o++){
+        var obs = obsList[o];
+        var photos = (obs && obs.photos) || [];
+        for(var p = 0; p < photos.length; p++){
+          if(String(photos[p].id) === id && photos[p].url){
+            urlApi = photos[p].url;
+            autorApi = (obs.user && (obs.user.name || obs.user.login)) || photos[p].attribution || "";
+            licApi = photos[p].license_code ? photos[p].license_code.toUpperCase() : "";
+            break;
+          }
+        }
+        if(urlApi) break;
+      }
+
+      var candidatos = construirVariantesFoto(id, urlApi);
+      var info = {
+        src: candidatos[0],
+        candidatos: candidatos,
+        autor: (tarea.item && tarea.item.autor) || autorApi || "iNaturalist",
+        lic: (tarea.item && tarea.item.lic) || licApi || "",
+        fuente: "iNaturalist",
+        url: "https://www.inaturalist.org/photos/" + encId
+      };
+      cache[tarea.key] = info;
+      pintarFoto(tarea.fig, tarea.alt, info, tarea.item, tarea.gen);
+      if(callback) callback();
+    }).catch(function(){
+      var candidatos = construirVariantesFoto(id, "");
+      var info = {
+        src: candidatos[0],
+        candidatos: candidatos,
+        autor: (tarea.item && tarea.item.autor) || "iNaturalist",
+        lic: (tarea.item && tarea.item.lic) || "",
+        fuente: "iNaturalist",
+        url: "https://www.inaturalist.org/photos/" + encId
+      };
+      cache[tarea.key] = info;
+      pintarFoto(tarea.fig, tarea.alt, info, tarea.item, tarea.gen);
+      if(callback) callback();
+    });
   }
 
   function extraerInfoDeRespuesta(d, tarea){
@@ -339,9 +428,10 @@
       for(var i = 0; i < photos.length; i++){
         if(String(photos[i].id) === String(tarea.photoId) && photos[i].url){
           var phExact = photos[i];
+          var candidatosExact = construirVariantesFoto(tarea.photoId, phExact.url);
           return {
-            src: phExact.url.replace("/square.", "/medium.").replace("square.", "medium."),
-            fallbackSrc: phExact.url.replace("/square.", "/large.").replace("square.", "large."),
+            src: candidatosExact[0],
+            candidatos: candidatosExact,
             autor: (tarea.item && tarea.item.autor) || (obs.user && (obs.user.name || obs.user.login)) || phExact.attribution || "iNaturalist",
             lic: (tarea.item && tarea.item.lic) || (phExact.license_code ? phExact.license_code.toUpperCase() : ""),
             fuente: "iNaturalist",
@@ -353,9 +443,10 @@
     }
     var ph = photos[0];
     if(ph && ph.url){
+      var candidatos = construirVariantesFoto("", ph.url);
       return {
-        src: ph.url.replace("/square.", "/medium.").replace("square.", "medium."),
-        fallbackSrc: ph.url.replace("/square.", "/large.").replace("square.", "large."),
+        src: candidatos[0],
+        candidatos: candidatos,
         autor: (tarea.item && tarea.item.autor) || (obs.user && (obs.user.name || obs.user.login)) || ph.attribution || "iNaturalist",
         lic: (tarea.item && tarea.item.lic) || (ph.license_code ? ph.license_code.toUpperCase() : ""),
         fuente: "iNaturalist",
@@ -381,10 +472,11 @@
       return;
     }
 
-    /* Si tiene photoId fijado, resolvemos directamente ese photoId exacto y no buscamos por taxón */
+    /* Si tiene photoId fijado, resolvemos mediante photo_id y variantes directas, sin buscar por taxón */
     if(tarea.photoId){
-      resolverFotoDirecta(tarea);
-      setTimeout(function(){ procesandoCola = false; procesarColaInat(); }, 60);
+      resolverFotoDirecta(tarea, function(){
+        setTimeout(function(){ procesandoCola = false; procesarColaInat(); }, 100);
+      });
       return;
     }
 
