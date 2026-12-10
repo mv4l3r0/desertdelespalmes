@@ -232,15 +232,13 @@
       if(u && lista.indexOf(u) === -1) lista.push(u);
     }
     if(urlBase){
+      add(urlBase.replace(/\/(square|thumb|small|medium)\./, "/large."));
+      add(urlBase.replace(/\/(square|thumb|small|medium)\./, "/original."));
+      add(urlBase.replace(/\/(square|thumb|small)\./, "/medium."));
       add(urlBase);
-      add(urlBase.replace("/square.", "/medium.").replace("square.", "medium."));
-      add(urlBase.replace("/square.", "/large.").replace("square.", "large."));
-      add(urlBase.replace("/square.", "/original.").replace("square.", "original."));
-      add(urlBase.replace("/medium.", "/large.").replace("medium.", "large."));
-      add(urlBase.replace("/medium.", "/original.").replace("medium.", "original."));
     }
     if(id){
-      var sizes = ["medium", "large", "original"];
+      var sizes = ["large", "original", "medium"];
       var exts = ["jpg", "jpeg", "png"];
       var hosts = [
         "https://inaturalist-open-data.s3.amazonaws.com/photos/",
