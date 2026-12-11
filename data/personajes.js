@@ -1053,9 +1053,9 @@ window.PERSONAJES=[
    "en": "Pharmacist and botanist"
   },
   "vinculo": {
-   "es": "Fue vicepresidente de la asociación Amics del Desert, creada para la conservación del paraje, y colaboró con la Cátedra de Botánica de la Facultad de Farmacia de Valencia y con el Jardín Botánico en la conservación de áreas naturales de la provincia de Castellón. En su honor se ha catalogado la especie Teucrium muletii.",
-   "va": "Va ser vicepresident de l'associació Amics del Desert, creada per a la conservació del paratge, i va col·laborar amb la Càtedra de Botànica de la Facultat de Farmàcia de València i amb el Jardí Botànic en la conservació d'àrees naturals de la província de Castelló. En el seu honor s'ha catalogat l'espècie Teucrium muletii.",
-   "en": "He was vice-president of the association Amics del Desert, created to conserve the area, and worked with the Chair of Botany of the Faculty of Pharmacy in Valencia and the Botanical Garden on conserving natural areas in the province of Castellón. The species Teucrium muletii has been named in his honour."
+   "es": "Fue vicepresidente de la asociación Amics del Desert, creada para la conservación del paraje, y colaboró con la Cátedra de Botánica de la Facultad de Farmacia de Valencia y con el Jardín Botánico en la conservación de áreas naturales de la provincia de Castellón. En su honor se ha catalogado la especie *Teucrium muletii*.",
+   "va": "Va ser vicepresident de l'associació Amics del Desert, creada per a la conservació del paratge, i va col·laborar amb la Càtedra de Botànica de la Facultat de Farmàcia de València i amb el Jardí Botànic en la conservació d'àrees naturals de la província de Castelló. En el seu honor s'ha catalogat l'espècie *Teucrium muletii*.",
+   "en": "He was vice-president of the association Amics del Desert, created to conserve the area, and worked with the Chair of Botany of the Faculty of Pharmacy in Valencia and the Botanical Garden on conserving natural areas in the province of Castellón. The species *Teucrium muletii* has been named in his honour."
   },
   "legado": {
    "es": "Presidió el Colegio de Farmacéuticos de Castellón (1982–1994), creó el museo de farmacia que lleva su nombre e impulsó la plantación de especies autóctonas en la ciudad. Su familia aportará fotografías y escritos.",
