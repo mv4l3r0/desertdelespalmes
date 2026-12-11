@@ -1,6 +1,55 @@
 // Cronología. anio: texto u objeto {es,va,en}; orden: número; titulo/texto en es/va/en y fuente.
 window.CRONO=[
  {
+  "anio": {
+   "es": "3000–1000 a. C.",
+   "va": "3000–1000 aC",
+   "en": "3000–1000 BC"
+  },
+  "orden": -3000,
+  "titulo": {
+   "es": "Enterramientos prehistóricos en cuevas",
+   "va": "Enterraments prehistòrics en coves",
+   "en": "Prehistoric burials in caves"
+  },
+  "texto": {
+   "es": "Las cavidades sepulcrales catalogadas en el Desierto de las Palmas se atribuyen, de forma aproximada, a este periodo.",
+   "va": "Les cavitats sepulcrals catalogades al Desert de les Palmes s'atribueixen, de manera aproximada, a aquest període.",
+   "en": "The burial caves catalogued in the Desert de les Palmes are attributed, approximately, to this period."
+  },
+  "fuente": "Diputación de Castellón (2016)"
+ },
+ {
+  "anio": "Siglo XI",
+  "orden": 1050,
+  "titulo": {
+   "es": "Castillo de Montornés",
+   "va": "Castell de Montornés",
+   "en": "Montornés Castle"
+  },
+  "texto": {
+   "es": "Se data en el siglo XI la fortaleza andalusí de Montornés, de la que dependía el feudo de Benicàssim, con población en alquerías.",
+   "va": "Es data al segle XI la fortalesa andalusina de Montornés, de la qual depenia el feu de Benicàssim, amb població en alqueries.",
+   "en": "The Andalusi fortress of Montornés, on which the Benicàssim fiefdom depended, with its population in farmsteads (alquerías), is dated to the 11th century."
+  },
+  "fuente": "Ayuntamiento de Benicàssim, Guía turística 2025"
+ },
+ {
+  "anio": "1242",
+  "orden": 1242,
+  "titulo": {
+   "es": "Montornés pasa a Pedro Sanz",
+   "va": "Montornés passa a Pere Sanz",
+   "en": "Montornés passes to Pedro Sanz"
+  },
+  "texto": {
+   "es": "El castillo pasa a ser propiedad de Pedro Sanz, escribano de Jaime I, en compensación por sus servicios en la conquista.",
+   "va": "El castell passa a ser propietat de Pere Sanz, escrivà de Jaume I, en compensació pels seus serveis en la conquesta.",
+   "en": "The castle becomes the property of Pedro Sanz, scribe to James I, in return for his services in the conquest."
+  },
+  "fuente": "Ayuntamiento de Benicàssim, Guía turística 2025"
+ },
+ {
   "anio": "1691",
   "orden": 1691,
   "titulo": {
@@ -181,6 +230,21 @@ window.CRONO=[
   "fuente": "Husillos (2019), pp. 219–220, 225"
  },
  {
+  "anio": "1860",
+  "orden": 1860,
+  "titulo": {
+   "es": "Eclipse total de Sol de 1860",
+   "va": "Eclipsi total de Sol de 1860",
+   "en": "Total solar eclipse of 1860"
+  },
+  "texto": {
+   "es": "El 18 de julio el astrónomo italiano Angelo Secchi observa el eclipse total desde el Desierto, adonde llega con una expedición científica. El catedrático José Montserrat toma fotografías de la corona solar desde la ermita del Carmen.",
+   "va": "El 18 de juliol l'astrònom italià Angelo Secchi observa l'eclipsi total des del Desert, on arriba amb una expedició científica. El catedràtic Josep Montserrat pren fotografies de la corona solar des de l'ermita del Carme.",
+   "en": "On 18 July the Italian astronomer Angelo Secchi observes the total eclipse from the Desert, where he arrives with a scientific expedition. Professor José Montserrat takes photographs of the solar corona from the Carmen hermitage."
+  },
+  "fuente": "INAF (Observatorio Astronómico de Roma); El Temps (2002)"
+ },
+ {
   "anio": "1862",
   "orden": 1862,
   "titulo": {
@@ -226,6 +290,81 @@ window.CRONO=[
   "fuente": "Husillos (2019), p. 216"
  },
  {
+  "anio": "Septiembre de 1901",
+  "orden": 1901.9,
+  "titulo": {
+   "es": "Pedestal de la primera Cruz del Bartolo",
+   "va": "Pedestal de la primera Creu del Bartolo",
+   "en": "Pedestal of the first Bartolo Cross"
+  },
+  "texto": {
+   "es": "Comienzan los trabajos del pedestal de piedra labrada para la cruz de la cumbre del Bartolo tras acondicionar el acceso para subir los materiales.",
+   "va": "Comencen els treballs del pedestal de pedra llaurada per a la creu del cim del Bartolo després d'acondicionar l'accés per a pujar els materials.",
+   "en": "Work begins on the dressed-stone pedestal for the cross on the Bartolo summit after improving access to bring up the materials."
+  },
+  "fuente": "Wikipedia, «Cruz de Bartolo»"
+ },
+ {
+  "anio": "26 de octubre de 1902",
+  "orden": 1902.82,
+  "titulo": {
+   "es": "Inauguración de la primera Cruz del Bartolo",
+   "va": "Inauguració de la primera Creu del Bartolo",
+   "en": "Inauguration of the first Bartolo Cross"
+  },
+  "texto": {
+   "es": "El obispo de Tortosa, Mons. Rocamora, bendice e inaugura la primera cruz del Bartolo (18 m de altura total: 3 m de pedestal y 15 m metálicos), origen de la celebración anual del último domingo de octubre.",
+   "va": "El bisbe de Tortosa, mons. Rocamora, beneeix i inaugura la primera creu del Bartolo (18 m d'alçària total: 3 m de pedestal i 15 m metàl·lics), origen de la celebració anual de l'últim diumenge d'octubre.",
+   "en": "The Bishop of Tortosa, Mons. Rocamora, blesses and inaugurates the first Bartolo cross (18 m total height: 3 m pedestal and 15 m metal), starting the annual celebration on the last Sunday of October."
+  },
+  "fuente": "Wikipedia, «Cruz de Bartolo»"
+ },
+ {
+  "anio": "17 de agosto de 1936",
+  "orden": 1936.63,
+  "titulo": {
+   "es": "Voladura de la primera Cruz del Bartolo",
+   "va": "Voladura de la primera Creu del Bartolo",
+   "en": "Demolition of the first Bartolo Cross"
+  },
+  "texto": {
+   "es": "Durante los primeros compases de la Guerra Civil se vuela con dinamita la primera cruz del Bartolo; sus restos se conservan junto a la cima y la ermita de San Miguel Arcángel.",
+   "va": "Durant els primers compassos de la Guerra Civil es vola amb dinamita la primera creu del Bartolo; les seues restes es conserven prop del cim i de l'ermita de Sant Miquel Arcàngel.",
+   "en": "Early in the Civil War the first Bartolo cross is blown up with dynamite; its remains are preserved near the summit and the hermitage of Saint Michael the Archangel."
+  },
+  "fuente": "Wikipedia, «Cruz de Bartolo»"
+ },
+ {
+  "anio": "13 de mayo de 1984",
+  "orden": 1984.36,
+  "titulo": {
+   "es": "Primera piedra de la nueva Cruz del Bartolo",
+   "va": "Primera pedra de la nova Creu del Bartolo",
+   "en": "Foundation stone of the new Bartolo Cross"
+  },
+  "texto": {
+   "es": "Se coloca y bendice la primera piedra de la reconstrucción de la cruz en la cumbre del Bartolo, proyectada por el arquitecto Juan Carlos Barrigo.",
+   "va": "Es col·loca i beneeix la primera pedra de la reconstrucció de la creu al cim del Bartolo, projectada per l'arquitecte Juan Carlos Barrigo.",
+   "en": "The foundation stone is laid and blessed for rebuilding the cross on the Bartolo summit, designed by architect Juan Carlos Barrigo."
+  },
+  "fuente": "Wikipedia, «Cruz de Bartolo»"
+ },
+ {
+  "anio": "12 de mayo de 1985",
+  "orden": 1985.36,
+  "titulo": {
+   "es": "Inauguración de la actual Cruz del Bartolo",
+   "va": "Inauguració de l'actual Creu del Bartolo",
+   "en": "Inauguration of the current Bartolo Cross"
+  },
+  "texto": {
+   "es": "El obispo Mons. José María Cases Deordal bendice e inaugura la cruz actual (unos 24 m de altura y cerca de 90 toneladas, subida por módulos en camión) en la cumbre del Bartolo.",
+   "va": "El bisbe mons. José María Cases Deordal beneeix i inaugura la creu actual (uns 24 m d'alçària i prop de 90 tones, pujada per mòduls en camió) al cim del Bartolo.",
+   "en": "Bishop Mons. José María Cases Deordal blesses and inaugurates the current cross (around 24 m high and nearly 90 tonnes, brought up in sections by lorry) on the Bartolo summit."
+  },
+  "fuente": "Wikipedia, «Cruz de Bartolo»"
+ },
+ {
   "anio": "1989",
   "orden": 1989,
   "titulo": {
@@ -254,70 +393,6 @@ window.CRONO=[
    "en": "Proceedings begin to declare the Desert an Asset of Cultural Interest, category historic site (resolution of 8 March)."
   },
   "fuente": "BOE-A-2004-6216"
- },
- {
-  "anio": "1860",
-  "orden": 1860,
-  "titulo": {
-   "es": "Eclipse total de Sol de 1860",
-   "va": "Eclipsi total de Sol de 1860",
-   "en": "Total solar eclipse of 1860"
-  },
-  "texto": {
-   "es": "El 18 de julio el astrónomo italiano Angelo Secchi observa el eclipse total desde el Desierto, adonde llega con una expedición científica. El catedrático José Montserrat toma fotografías de la corona solar desde la ermita del Carmen.",
-   "va": "El 18 de juliol l'astrònom italià Angelo Secchi observa l'eclipsi total des del Desert, on arriba amb una expedició científica. El catedràtic Josep Montserrat pren fotografies de la corona solar des de l'ermita del Carme.",
-   "en": "On 18 July the Italian astronomer Angelo Secchi observes the total eclipse from the Desert, where he arrives with a scientific expedition. Professor José Montserrat takes photographs of the solar corona from the Carmen hermitage."
-  },
-  "fuente": "INAF (Observatorio Astronómico de Roma); El Temps (2002)"
- },
- {
-  "anio": {
-   "es": "3000–1000 a. C.",
-   "va": "3000–1000 aC",
-   "en": "3000–1000 BC"
-  },
-  "orden": -3000,
-  "titulo": {
-   "es": "Enterramientos prehistóricos en cuevas",
-   "va": "Enterraments prehistòrics en coves",
-   "en": "Prehistoric burials in caves"
-  },
-  "texto": {
-   "es": "Las cavidades sepulcrales catalogadas en el Desierto de las Palmas se atribuyen, de forma aproximada, a este periodo.",
-   "va": "Les cavitats sepulcrals catalogades al Desert de les Palmes s'atribueixen, de manera aproximada, a aquest període.",
-   "en": "The burial caves catalogued in the Desert de les Palmes are attributed, approximately, to this period."
-  },
-  "fuente": "Diputación de Castellón (2016)"
- },
- {
-  "anio": "Siglo XI",
-  "orden": 1050,
-  "titulo": {
-   "es": "Castillo de Montornés",
-   "va": "Castell de Montornés",
-   "en": "Montornés Castle"
-  },
-  "texto": {
-   "es": "Se data en el siglo XI la fortaleza andalusí de Montornés, de la que dependía el feudo de Benicàssim, con población en alquerías.",
-   "va": "Es data al segle XI la fortalesa andalusina de Montornés, de la qual depenia el feu de Benicàssim, amb població en alqueries.",
-   "en": "The Andalusi fortress of Montornés, on which the Benicàssim fiefdom depended, with its population in farmsteads (alquerías), is dated to the 11th century."
-  },
-  "fuente": "Ayuntamiento de Benicàssim, Guía turística 2025"
- },
- {
-  "anio": "1242",
-  "orden": 1242,
-  "titulo": {
-   "es": "Montornés pasa a Pedro Sanz",
-   "va": "Montornés passa a Pere Sanz",
-   "en": "Montornés passes to Pedro Sanz"
-  },
-  "texto": {
-   "es": "El castillo pasa a ser propiedad de Pedro Sanz, escribano de Jaime I, en compensación por sus servicios en la conquista.",
-   "va": "El castell passa a ser propietat de Pere Sanz, escrivà de Jaume I, en compensació pels seus serveis en la conquesta.",
-   "en": "The castle becomes the property of Pedro Sanz, scribe to James I, in return for his services in the conquest."
-  },
-  "fuente": "Ayuntamiento de Benicàssim, Guía turística 2025"
  },
  {
   "anio": "2016",
