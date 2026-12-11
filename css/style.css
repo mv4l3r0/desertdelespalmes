@@ -1,767 +1,735 @@
-<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Naturaleza del Desierto de las Palmas: flora, fauna y geolog&#237;a</title><meta name="description" content="Flora, fauna y geolog&#237;a del Parque Natural del Desierto de las Palmas: fichas de especies mediterr&#225;neas, rodeno y f&#243;siles marinos."><meta name="theme-color" content="#12372a"><link rel="canonical" href="https://desertdelespalmes.org/naturaleza"><link rel="alternate" hreflang="es" href="https://desertdelespalmes.org/naturaleza"><link rel="alternate" hreflang="ca" href="https://desertdelespalmes.org/va/natura"><link rel="alternate" hreflang="en" href="https://desertdelespalmes.org/en/nature"><link rel="alternate" hreflang="x-default" href="https://desertdelespalmes.org/naturaleza"><meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Desierto de las Palmas"><meta property="og:title" content="Naturaleza del Desierto de las Palmas: flora, fauna y geolog&#237;a"><meta property="og:description" content="Flora, fauna y geolog&#237;a del Parque Natural del Desierto de las Palmas: fichas de especies mediterr&#225;neas, rodeno y f&#243;siles marinos."><meta property="og:url" content="https://desertdelespalmes.org/naturaleza"><meta property="og:image" content="https://desertdelespalmes.org/assets/img/compartir.jpg"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌲</text></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;600&family=Cutive+Mono&family=Reenie+Beanie&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261226">
-<style>
-  .search-box{margin-bottom:1rem;display:flex;gap:.5rem;align-items:center}
-  .search-box input{width:100%;max-width:440px;padding:.55rem .8rem;border:1px solid rgba(18,55,42,.25);border-radius:8px;font:inherit;background:#fff;color:inherit}
-  .search-box input:focus{outline:2px solid #12372a;outline-offset:1px}
-  .search-clear{padding:.5rem .75rem;border:1px solid rgba(18,55,42,.25);border-radius:8px;background:#fff;color:inherit;font:inherit;cursor:pointer}
-  .badge-cat{display:inline-block;margin-left:.45rem;padding:.1rem .45rem;font-size:.75rem;border-radius:999px;background:rgba(18,55,42,.1);color:#12372a;vertical-align:middle}
-  .subfilters{display:flex;flex-wrap:wrap;gap:.4rem;margin:.75rem 0 1rem}
-  .subfilters button{padding:.35rem .7rem;border:1px solid rgba(18,55,42,.22);border-radius:999px;background:#fff;color:#12372a;font:inherit;font-size:.85rem;cursor:pointer}
-  .subfilters button[aria-pressed="true"]{background:#12372a;color:#fff;border-color:#12372a}
-  .grupo-heading{grid-column:1 / -1;margin:1.25rem 0 .25rem;padding-bottom:.35rem;border-bottom:1px solid rgba(18,55,42,.18);font-family:'Young Serif',serif;font-size:1.25rem;color:#12372a}
-</style>
-</head><body class="theme-nature">
-<nav><div class="wrap"><a class="brand" href="index.html">Desierto de las Palmas</a><a href="historia.html">Historia</a><a href="rutas.html">Rutas</a><a href="naturaleza.html" aria-current="page">Naturaleza</a><a href="personajes.html">Personajes</a><a href="cronologia.html">Cronolog&#237;a</a><a href="puntos-de-interes.html">Puntos de inter&#233;s</a><a href="contacto.html">Contacto</a><span class="lang" role="group" aria-label="Idioma"><a href="naturaleza.html" lang="es" hreflang="es" title="Castellano" aria-current="true"><svg class="flag" viewBox="0 0 30 20" width="20" height="13" aria-hidden="true" focusable="false"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg>CAS</a><a href="va/natura.html" lang="ca-valencia" hreflang="ca" title="Valenci&#224;"><svg class="flag" viewBox="0 0 30 20" width="20" height="13" aria-hidden="true" focusable="false"><rect width="30" height="20" fill="#FCDD09"/><rect y="2.222" width="30" height="2.222" fill="#DA121A"/><rect y="6.667" width="30" height="2.222" fill="#DA121A"/><rect y="11.111" width="30" height="2.222" fill="#DA121A"/><rect y="15.556" width="30" height="2.222" fill="#DA121A"/></svg>VAL</a><a href="en/nature.html" lang="en" hreflang="en" title="English"><svg class="flag" viewBox="0 0 60 30" width="20" height="13" preserveAspectRatio="none" aria-hidden="true" focusable="false"><clipPath id="gbs"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="gbt"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#gbs)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#gbt)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>ENG</a></span></div></nav>
-<header class="pagehead"><div class="wrap"><h1>Naturaleza</h1><p class="lead">Flora mediterr&#225;nea sobre rodeno, fauna rup&#237;cola y forestal, y geolog&#237;a de los antiguos fondos marinos del macizo.</p></div></header>
-<section><div class="wrap">
-  <div class="search-box" role="search">
-    <input type="search" id="buscador" placeholder="Buscar ficha por nombre, nombre cient&#237;fico o texto..." aria-label="Buscar ficha">
-    <button type="button" class="search-clear" id="limpiarBusqueda" hidden>Limpiar</button>
-  </div>
-  <div class="tabs" id="tabs" role="group" aria-label="Tipo de ficha"></div>
-  <div class="subfilters" id="subfiltros" role="group" aria-label="Subgrupo"></div>
-  <div class="cols" id="especies"></div>
-</div></section>
-<footer><div class="wrap"><p>Proyecto independiente, sin relaci&#243;n con las administraciones p&#250;blicas ni con la asociaci&#243;n de amigos del monasterio. Los textos y datos son provisionales hasta su verificaci&#243;n y cita de fuentes.</p></div></footer>
-<script>
-(function(){
-  var GRUPOS_FLORA = [
-    { id: "todos", label: "Toda la flora" },
-    { id: "plantas", label: "Plantas" },
-    { id: "hongos", label: "Setas / Reino Fungi" }
-  ];
+:root{
 
-  var GRUPOS_FAUNA = [
-    { id: "todos", label: "Toda la fauna" },
-    { id: "aves", label: "Aves" },
-    { id: "mamiferos", label: "Mamíferos" },
-    { id: "reptiles_anfibios", label: "Reptiles y anfibios" },
-    { id: "insectos", label: "Insectos" },
-    { id: "aracnidos_miriapodos", label: "Arácnidos y miriápodos" }
-  ];
+--bg:#f7f4ec;
 
-  var DATOS = [
-    /* FLORA - PLANTAS (ORDEN ALFABÉTICO) */
-    { cat: "flora", grupo: "plantas", nombre: "adelfa", cientifico: "Nerium oleander", texto: "Arbusto de flores rosadas o blancas ligado a los cauces pedregosos y barrancos con humedad freática estacional del entorno." },
-    { cat: "flora", grupo: "plantas", nombre: "ajedrea", cientifico: "Satureja intricata", texto: "Pequeña mata aromática leñosa de roquedos, pedregales y matorrales secos mediterráneos." },
-    { cat: "flora", grupo: "plantas", nombre: "ajedrea de monte / saboreja", cientifico: "Satureja innota", texto: "Mata aromática de flores blancas y hojas estrechas propias de matorrales mediterráneos secos y pedregales del entorno litoral.", inatPhoto: "169298348", autor: "David Carrera", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "aladierna / sanguino", cientifico: "Rhamnus alaternus", texto: "Arbusto perennifolio de hojas lustrosas y frutos globosos rojizos que ennegrecen al madurar, frecuente en matorrales densos y barrancos.", inatPhoto: "464025101", autor: "jirau", lic: "CC BY-SA" },
-    { cat: "flora", grupo: "plantas", nombre: "albaida", cientifico: "Anthyllis cytisoides", texto: "Arbusto mediterráneo de follaje grisáceo y espigas de flores amarillas propio de laderas secas, soleadas y suelos pedregosos.", inatPhoto: "123703161", autor: "Santiago Martín-Bravo", lic: "CC BY" },
-    { cat: "flora", grupo: "plantas", nombre: "alcornoque", cientifico: "Quercus suber", texto: "Árbol de corteza suberosa gruesa y agrietada característico de los suelos silíceos y areniscas de rodeno, con manchas forestales singulares en el parque.", inatPhoto: "83020886", autor: "Felipe Castilla Lattke", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "algarrobo", cientifico: "Ceratonia siliqua", texto: "Arbolado mediterráneo perennifolio de las cotas bajas y laderas abrigadas cercanas a la costa y antiguos bancales.", inatPhoto: "160995781", autor: "wormsy", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "aliaga", cientifico: "Ulex parviflorus", texto: "Mata espinosa de flores amarillas muy frecuente en matorrales degradados, claros de pinar y laderas soleadas del parque.", inatPhoto: "265581587", autor: "Josué Orfão", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "almendro", cientifico: "Prunus dulcis", texto: "Árbol frutal muy vinculado al paisaje agrícola histórico de bancales del macizo, con floración temprana a finales de invierno.", inatPhoto: "178216225", autor: "arkim", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "almez", cientifico: "Celtis australis", texto: "Árbol caducifolio de copa amplia asociado a barrancos, fondos de valle y entornos de fuentes y antiguas huertas.", inatPhoto: "13454413", autor: "Tig", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "argán / plata", cientifico: "Argyrolobium zanonii", texto: "Subarbusto leguminoso de tallos plateados y flores amarillas en roquedos y laderas mediterráneas del entorno de Castellón.", inatPhoto: "7440211", autor: "Thomas Koffel", lic: "CC BY" },
-    { cat: "flora", grupo: "plantas", nombre: "barba de cabrón", cientifico: "Urospermum dalechampii", texto: "Planta herbácea perenne con capítulos amarillos pálidos en prados secos, bordes de camino y laderas mediterráneas.", inatPhoto: "484865365", autor: "Nico", lic: "Public Domain" },
-    { cat: "flora", grupo: "plantas", nombre: "boca de dragón / conejitos", cientifico: "Antirrhinum barrelieri", texto: "Planta vivaz de tallos erguidos y flores rosadas bilabiadas habitual en roquedos, taludes pedregosos y matorrales secos.", inatPhoto: "119535458", autor: "faluke", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "brezo", cientifico: "Erica arborea", texto: "Indicador fiel de los suelos ácidos desarrollados sobre areniscas de rodeno. Florece a finales de invierno cubriendo las laderas de blanco.", inatPhoto: "111120624", autor: "fotis-samaritakis", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "brezo de invierno", cientifico: "Erica multiflora", texto: "Brezo de flores rosadas otoño-invernales habitual en matorrales calcícolas y suelos básicos o menos ácidos del entorno.", inatPhoto: "769877254", autor: "tukairurzun", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "bupleuro rígido", cientifico: "Bupleurum rigidum", texto: "Planta perenne de hojas basales coriáceas y alargadas, habitual en matorrales abiertos, claros y laderas del macizo.", inatPhoto: "198889200", autor: "Jorge Calvo Yuste", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "candilera / gordolobo", cientifico: "Verbascum sinuatum", texto: "Bienal de hojas sinuadas y vara floral ramificada con flores amarillas, frecuente en bordes de senda, claros y suelos removidos." },
-    { cat: "flora", grupo: "plantas", nombre: "candilera amarilla", cientifico: "Phlomis lychnitis", texto: "Mata tomentosa de hojas estrechas y flores amarillas dispuestas en verticilos densos, típica de matorrales secos y claros.", inatPhoto: "5984639", autor: "José María Escolano", lic: "CC BY-NC-SA" },
-    { cat: "flora", grupo: "plantas", nombre: "cantueso / lavanda de cabeza", cientifico: "Lavandula stoechas", texto: "Mata aromática mediterránea reconocible por sus espigas densas coronadas por brácteas moradas en laderas soleadas y matorrales del entorno.", inatPhoto: "367128535", autor: "Mery Riba", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "caña común", cientifico: "Arundo donax", texto: "Gramínea de gran porte en cañaverales ligados a ramblas, barrancos y fondos con humedad freática.", inatPhoto: "106238751", autor: "j_pav", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "carrasca / chaparro", cientifico: "Quercus rotundifolia", texto: "Encina de hoja redondeada y coriácea adaptada a ambientes mediterráneos más secos y soleados que la encina de umbría.", inatPhoto: "111977293", autor: "faluke", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "carraspique / hierba de las siete sangrías", cientifico: "Lithodora fruticosa", texto: "Mata leñosa muy ramificada de hojas estrechas ásperas y flores azul intenso en primavera sobre matorrales secos y pedregales.", inatPhoto: "188734567", autor: "Tim Johnson", lic: "CC BY" },
-    { cat: "flora", grupo: "plantas", nombre: "cebolla albarrana", cientifico: "Drimia maritima", texto: "Planta bulbosa de gran bulbo superficial y larga vara floral blanca que emerge a finales de verano en laderas secas y pedregales.", inatPhoto: "241306527", autor: "João Silva", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "coronilla fina", cientifico: "Coronilla minima ssp. lotoides", texto: "Mata o subarbusto de flores amarillas en umbelas presente en laderas soleadas, pedregales y matorrales mediterráneos.", inatPhoto: "478678195", autor: "Francisco Valverde", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "coronilla de fraile / globularia", cientifico: "Globularia alypum", texto: "Arbusto perennifolio de capítulos florales azul-violáceos habituales en matorrales secos, laderas soleadas y suelos pedregosos.", inatPhoto: "2623386", autor: ".Bambo.", lic: "CC BY-NC-SA" },
-    { cat: "flora", grupo: "plantas", nombre: "coscoja", cientifico: "Quercus coccifera", texto: "Arbusto perenne de hojas coriáceas y espinosas muy extendido en matorrales mediterráneos secos y laderas soleadas del macizo.", inatPhoto: "113483275", autor: "Konstantinos Kalaentzis", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "culantrillo de pozo", cientifico: "Adiantum capillus-veneris", texto: "Helecho delicado de frondes verde claro ligado a paredes rezumantes, fuentes y oquedades húmedas de barrancos." },
-    { cat: "flora", grupo: "plantas", nombre: "doradilla", cientifico: "Asplenium ceterach", texto: "Pequeño helecho rupícola con el envés cubierto de escamas pardas, adaptadísimo a fisuras de roca, muros y paredes sombrías." },
-    { cat: "flora", grupo: "plantas", nombre: "durillo", cientifico: "Viburnum tinus", texto: "Arbusto característico de los bosques frescos y laderas orientadas al norte, reconocible por sus ramilletes de flores blancas invernales y frutos azul metálico.", inatPhoto: "476690949", autor: "Francisco Valverde", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "encina", cientifico: "Quercus ilex", texto: "Arbolado esclerófilo perennifolio clave en las umbrías y barrancos del macizo, formando bosques densos o formaciones arbustivas en laderas frescas.", inatPhoto: "156448528", autor: "Konstantinos Barsakis", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "enebro de la miera", cientifico: "Juniperus oxycedrus", texto: "Conífera arbustiva resistente a la sequía y los suelos pedregosos, identificable por las dos bandas blancas en el haz de sus acículas punzantes y sus gálbulos rojizos.", inatPhoto: "465728774", autor: "jl__cc", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "esparto", cientifico: "Macrochloa tenacissima", texto: "Gramínea perenne de macollos densos propia de laderas secas, soleadas y pedregosas de los flancos mediterráneos.", inatPhoto: "60607890", autor: "Joao Tiago Tavares", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "esparraguera blanca / espinosa", cientifico: "Asparagus horridus", texto: "Mata intrincada y muy espinosa de tallos grisáceos adaptada a laderas secas, roquedos y matorrales mediterráneos litorales.", inatPhoto: "200017470", autor: "Wolfgang Bettighofer", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "espino negro", cientifico: "Rhamnus lycioides", texto: "Arbusto espinoso de hojas lineares muy estrechas propio de matorrales secos, crestas rocosas y laderas soleadas.", inatPhoto: "37515", autor: "José María Escolano", lic: "CC BY-NC-SA" },
-    { cat: "flora", grupo: "plantas", nombre: "espliego", cientifico: "Lavandula latifolia", texto: "Mata aromática de tallos florales alargados y hojas estrechas grisáceas, habitual en claros pedregosos y matorrales secos." },
-    { cat: "flora", grupo: "plantas", nombre: "germandrina", cientifico: "Teucrium muletii", texto: "Germandrina catalogada en honor a Mulet Ortiz por sus aportaciones botánicas y al conocimiento del Desierto de las Palmas.", localImg: "assets/img/especies/teucrium-muletii.jpg", autor: "Foto propia", lic: "" },
-    { cat: "flora", grupo: "plantas", nombre: "helecho común", cientifico: "Pteridium aquilinum", texto: "Helecho de gran porte presente en suelos ácidos frescos y umbrías silíceas del macizo, donde forma rodales densos.", inatPhoto: "64559686", autor: "c michael hogan", lic: "CC BY-NC-SA" },
-    { cat: "flora", grupo: "plantas", nombre: "hiedra", cientifico: "Hedera helix", texto: "Trepadora perenne de umbría que cubre troncos, paredes rocosas y taludes frescos en los barrancos más sombríos del macizo.", inatPhoto: "38428455", autor: "Marianna Boi", lic: "CC BY" },
-    { cat: "flora", grupo: "plantas", nombre: "higuera", cientifico: "Ficus carica", texto: "Árbol o arbusto leñoso naturalizado y cultivado en bancales, barrancos y proximidades de fuentes y masías.", inatPhoto: "184478295", autor: "Jorge Hernández López", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "hinojo", cientifico: "Foeniculum vulgare", texto: "Planta herbácea perenne de porte alto y olor anisado, muy común en bordes de camino, barrancos y bancales." },
-    { cat: "flora", grupo: "plantas", nombre: "jara blanca", cientifico: "Cistus albidus", texto: "Jara de hojas aterciopeladas grisáceas y grandes flores rosadas, habitual en matorrales soleados y zonas en regeneración.", inatPhoto: "6989168", autor: "Isabel Rubio", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "jara estepa", cientifico: "Cistus salvifolius", texto: "Jara de hojas ovaladas arrugadas y flores blancas con centro amarillo, frecuente en claros de pinar y matorrales mediterráneos." },
-    { cat: "flora", grupo: "plantas", nombre: "jara negra", cientifico: "Cistus monspeliensis", texto: "Jara de hojas estrechas, pegajosas y muy aromáticas con flores blancas, abundante sobre suelos silíceos de rodeno.", inatPhoto: "773071874", autor: "Nemo di Punta Grossa", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "jara rizada", cientifico: "Cistus crispus", texto: "Jara de hojas rizadas y flores rosado-purpúreas presente en matorrales abiertos y suelos mediterráneos." },
-    { cat: "flora", grupo: "plantas", nombre: "jarilla / perdiguera amarilla", cientifico: "Helianthemum marifolium ssp. origanifolium", texto: "Pequeña mata de flores amarillas que tapiza claros pedregosos, roquedos y matorrales mediterráneos soleados.", inatPhoto: "281966", autor: "Tig", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "junco", cientifico: "Juncus acutus", texto: "Planta herbácea de hojas punzantes asociada a rezumes, fuentes y suelos húmedos o temporalmente encharcados." },
-    { cat: "flora", grupo: "plantas", nombre: "junquillo azul / aphyllanthes", cientifico: "Aphyllanthes monspeliensis", texto: "Planta vivaz de tallos junciformes verdes y vistosas flores azul-violáceas en primavera sobre claros secos y matorrales.", inatPhoto: "129676418", autor: "cabengo", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "ladierno", cientifico: "Phillyrea latifolia", texto: "Arbusto o arbolillo de hoja ancha y lustrosa presente en umbrías, barrancos frescos y bordes de bosque mediterráneo." },
-    { cat: "flora", grupo: "plantas", nombre: "lastón", cientifico: "Brachypodium retusum", texto: "Gramínea rizomatosa muy abundante en el sotobosque abierto y matorrales mediterráneos secos del parque.", inatPhoto: "610657279", autor: "Simon", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "lavanda dentada", cientifico: "Lavandula dentata", texto: "Subarbusto aromático de hojas aserradas y espigas moradas, característico de matorrales termomediterráneos y laderas soleadas cercanas al litoral." },
-    { cat: "flora", grupo: "plantas", nombre: "lechuga de monte / lechetrezna serrada", cientifico: "Euphorbia serrata", texto: "Planta herbácea perenne con hojas de margen aserrado y sumas florales amarillo-verdosas en matorrales y laderas del entorno.", inatPhoto: "478993439", autor: "Francisco Valverde", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "lentisco", cientifico: "Pistacia lentiscus", texto: "Arbusto perennifolio de hojas compuestas aromáticas y frutos rojizos oscuros, habitual en matorrales mediterráneos y solanas abrigadas.", inatPhoto: "6546216", autor: "anonymous", lic: "CC BY-SA" },
-    { cat: "flora", grupo: "plantas", nombre: "liquen de mapa / costroso", cientifico: "Rhizocarpon geographicum", texto: "Liquen crustáceo de tonalidades amarillo-verdosas que coloniza superficies rocosas silíceas y areniscas expuestas." },
-    { cat: "flora", grupo: "plantas", nombre: "lirio enano / lirio de monte", cientifico: "Iris lutescens", texto: "Lirio silvestre de porte bajo y flores intensamente moradas o amarillentas en roquedos, claros y pedregales mediterráneos.", inatPhoto: "1088800", autor: "bathyporeia", lic: "CC BY-NC-ND" },
-    { cat: "flora", grupo: "plantas", nombre: "madreselva mediterránea", cientifico: "Lonicera implexa", texto: "Trepadora leñosa perennifolia de hojas coriáceas y frutos anaranjados o rojizos en matorrales y barrancos mediterráneos.", inatPhoto: "476690747", autor: "Francisco Valverde", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "madroño", cientifico: "Arbutus unedo", texto: "Arbusto perennifolio muy abundante en las umbrías y barrancos silíceos del parque, donde forma parte del maquis mediterráneo junto al brezo y el durillo.", inatObs: "418443787", inatPhoto: "587076789", autor: "Jacques HALLOT", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "malva de roca / malva marítima", cientifico: "Malva subovata", texto: "Arbusto mediterráneo de hojas aterciopeladas y grandes flores rosado-liláceas con centro púrpura en roquedos y laderas litorales.", inatPhoto: "1542658", autor: "James Gaither", lic: "CC BY-NC-ND" },
-    { cat: "flora", grupo: "plantas", nombre: "manzanilla bastarda", cientifico: "Helichrysum stoechas", texto: "Planta aromática de porte bajo y capítulos amarillos dorados, muy frecuente en arenas, pedregales y claros de matorral.", inatPhoto: "476022020", autor: "Abdulnaser Abdulkarim", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "mirto", cientifico: "Myrtus communis", texto: "Arbusto aromático de hojas brillantes y flores blancas en verano, vinculado a barrancos frescos y enclaves con mayor humedad.", inatPhoto: "593982382", autor: "bertogcliment", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "narciso de roca / junquillo amarillo", cientifico: "Narcissus assoanus", texto: "Pequeño narciso silvestre de hojas finas y flores amarillas fragantes en fisuras de roca, claros y prados secos.", inatPhoto: "156979423", autor: "François-Xavier Taxil", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "olivarda viscosa / té de roca", cientifico: "Chiliadenus glutinosus", texto: "Mata aromática y pegajosa propia de fisuras de roca caliza y escarpes soleados del macizo.", inatPhoto: "247615139", autor: "José María", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "olivo", cientifico: "Olea europaea", texto: "Presente tanto en su forma cultivada en bancales tradicionales como en su variante silvestre (acebuche) en matorrales mediterráneos.", inatPhoto: "144287344", autor: "Anton Gjeldum", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "ombligo de Venus", cientifico: "Umbilicus rupestris", texto: "Planta crasa de hojas redondeadas y carnosas que coloniza grietas sombrías, muros de piedra seca y rocas húmedas.", inatPhoto: "195594792", autor: "Laura Jennings", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "palmito", cientifico: "Chamaerops humilis", texto: "Única palmera autóctona de la Europa continental y especie emblemática que da nombre al paraje; muy común en solanas y matorrales litorales.", inatObs: "204526000" },
-    { cat: "flora", grupo: "plantas", nombre: "pino carrasco", cientifico: "Pinus halepensis", texto: "Conífera dominante en las cotas bajas y vertientes calizas más secas del entorno del parque.", inatPhoto: "96463120", autor: "dbmhartley", lic: "CC0" },
-    { cat: "flora", grupo: "plantas", nombre: "pino rodeno", cientifico: "Pinus pinaster", texto: "Pino de corteza gruesa y rojiza adaptado a los suelos silíceos ácidos del corazón del macizo y a la influencia húmeda de las brisas marinas.", inatPhoto: "96462421", autor: "dbmhartley", lic: "CC0" },
-    { cat: "flora", grupo: "plantas", nombre: "plumbago azul / jazmín azul", cientifico: "Plumbago auriculata", texto: "Arbusto trepador o de mata de flores azul celeste registrado en el entorno de Las Palmas y Castellón.", inatPhoto: "769339289", autor: "tukairurzun", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "polipodio", cientifico: "Polypodium cambricum", texto: "Helecho perenne de frondes pinnadas que tapiza rocas, taludes frescos y bases de árboles en umbrías del parque." },
-    { cat: "flora", grupo: "plantas", nombre: "quejigo", cientifico: "Quercus faginea", texto: "Frondosa submediterránea de hoja marcescente que aparece en barrancos frescos y suelos más profundos del macizo.", inatPhoto: "461869897", autor: "Duarte Frade", lic: "CC BY" },
-    { cat: "flora", grupo: "plantas", nombre: "retama de olor", cientifico: "Spartium junceum", texto: "Arbusto de tallos verdes junciformes y flores amarillas muy aromáticas en taludes, bordes de camino y claros soleados.", inatPhoto: "79942240", autor: "Aaron Sizer", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "roble valenciano", cientifico: "Quercus valentina", texto: "Roble de porte arbustivo o arbolillo propio de matorrales y laderas mediterráneas del este peninsular.", inatObs: "383309211" },
-    { cat: "flora", grupo: "plantas", nombre: "romero", cientifico: "Salvia rosmarinus", texto: "Mata aromática omnipresente en los matorrales heliófilos del parque, con floración casi continua durante los meses templados.", inatPhoto: "173074347", autor: "Konstantinos Barsakis", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "romero macho / romerina", cientifico: "Cistus clusii", texto: "Jara de hojas lineares semejantes a las del romero y flores blancas, habitual en romerales y matorrales secos soleados.", inatPhoto: "111513115", autor: "faluke", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "ruda", cientifico: "Ruta angustifolia", texto: "Planta perenne de olor intenso y flores amarillas en panícula, habitual en pedregales, laderas secas y matorrales." },
-    { cat: "flora", grupo: "plantas", nombre: "sabina", cientifico: "Juniperus phoenicea", texto: "Presente especialmente en los afloramientos calizos y espolones rocosos más secos y soleados del macizo.", inatPhoto: "200014245", autor: "Oria Verde", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "siempreviva de roca", cientifico: "Sedum sediforme", texto: "Planta crasa de hojas cilíndricas y flores amarillas, adaptada a roquedos, losas de arenisca y muros secos expuestos al sol." },
-    { cat: "flora", grupo: "plantas", nombre: "tomillo", cientifico: "Thymus vulgaris", texto: "Pequeño arbusto aromático de los claros pedregosos y bordes de senda, clave para los polinizadores mediterráneos en primavera.", inatPhoto: "467596346", autor: "cris_mc", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "trébol hediondo / higueruela", cientifico: "Bituminaria bituminosa", texto: "Leguminosa vivaz de capítulos violáceos y olor resinoso característico en bordes de camino, claros y laderas soleadas.", inatPhoto: "190622961", autor: "Antti Henttonen", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "plantas", nombre: "zarragatillo", cientifico: "Phillyrea angustifolia", texto: "Arbusto esclerófilo de hojas estrechas y opuestas propio del maquis y los matorrales mediterráneos de suelos silíceos y calizos.", inatPhoto: "22284007", autor: "Francisco Barros", lic: "All rights reserved" },
-    { cat: "flora", grupo: "plantas", nombre: "zarzaparrilla", cientifico: "Smilax aspera", texto: "Liana leñosa trepadora con hojas acorazonadas o sagitadas, tallos espinosos y racimos de bayas rojizas en barrancos y matorrales densos.", inatPhoto: "12993835", autor: "Valter Jacinto", lic: "All rights reserved" },
+--bg2:#efeae0;
 
-    /* FLORA - SETAS / REINO FUNGI (ORDEN ALFABÉTICO) */
-    { cat: "flora", grupo: "hongos", nombre: "basidiomiceto / seta de suelo", cientifico: "Basidiomycete Fungi", texto: "Hongo basidiomiceto registrado en el entorno de Cabanes y Castellón sobre suelo con hojarasca y restos vegetales.", inatPhoto: "768833515", autor: "r4g1", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "hongos", nombre: "colibia sórdida / pie azul sórdido", cientifico: "Collybia sordida", texto: "Seta de sombrero pardo-grisáceo higrófano y láminas violáceas o lilas, observada en el entorno de Vilafamés y Castellón en otoño.", inatPhoto: "770018187", autor: "byangeldavid", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "hongos", nombre: "copita de los frutos / hymenoscyphus", cientifico: "Hymenoscyphus fructigenus", texto: "Pequeño hongo ascomiceto con diminutos apotecios blanquecinos pedicelados que fructifican sobre restos de bellotas y frutos caídos.", inatPhoto: "769103485", autor: "Tomas Milan", lic: "All rights reserved" },
-    { cat: "flora", grupo: "hongos", nombre: "entoloma de Llimona", cientifico: "Entoloma llimonae", texto: "Seta de sombrero pardo oscuro estriado y láminas rosado-grisáceas propia de suelos herbosos y claros mediterráneos.", inatPhoto: "585939957", autor: "Vasco Fachada", lic: "All rights reserved" },
-    { cat: "flora", grupo: "hongos", nombre: "escleroderma verrugoso / falsa trufa", cientifico: "Scleroderma verrucosum", texto: "Hongo gasteroide globoso de cubierta pardo-ocrácea escamosa e interior violáceo oscuro al madurar, observado en Castellón.", inatPhoto: "766356878", autor: "Cándido Sos", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "hongos", nombre: "hongo yesquero de tamarix", cientifico: "Inocutis tamaricis", texto: "Hongo de consistencia coriácea o leñosa con superficie superior afelpada y ocrácea, registrado en Castellón.", inatPhoto: "767801611", autor: "Miguel", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "hongos", nombre: "lactario atlántico / ríscalo de encinar", cientifico: "Lactarius atlanticus", texto: "Seta de tonos anaranjado-rojizos y látex acuoso asociada a encinares y bosques mediterráneos de frondosas.", inatPhoto: "111337415", autor: "Federico Calledda", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "hongos", nombre: "roya de los enebros / lenguas de fuego", cientifico: "Gymnosporangium clavariiforme", texto: "Hongo basidiomiceto que forma vistosas proyecciones gelatinosas anaranjadas sobre enebros y sabinas en el Desierto de las Palmas.", inatPhoto: "116756277", autor: "mariadorce", lic: "CC BY-NC" },
-    { cat: "flora", grupo: "hongos", nombre: "tubaria de las jaras", cientifico: "Tubaria cistophila", texto: "Pequeña seta ocre-parduzca vinculada a jarales y suelos arenosos mediterráneos.", inatPhoto: "344714050", autor: "Davide Puddu", lic: "CC BY" },
+--card:#fffdf8;
 
-    /* FAUNA - AVES (ORDEN ALFABÉTICO) */
-    { cat: "fauna", grupo: "aves", nombre: "abejaruco europeo", cientifico: "Merops apiaster", texto: "Ave migradora de plumaje muy vistoso que sobrevuela los matorrales soleados del parque entre primavera y finales de verano cazando insectos en vuelo." },
-    { cat: "fauna", grupo: "aves", nombre: "abubilla", cientifico: "Upupa epops", texto: "Ave inconfundible por su cresta eréctil y pico largo y curvado, habitual en claros de matorral, bordes de senda y bancales." },
-    { cat: "fauna", grupo: "aves", nombre: "águila perdicera", cientifico: "Aquila fasciata", texto: "Gran rapaz mediterránea protegida ligada a las sierras litorales y prelitorales de Castellón, donde campea sobre matorrales abiertos." },
-    { cat: "fauna", grupo: "aves", nombre: "aguililla calzada", cientifico: "Hieraaetus pennatus", texto: "Rapaz estival de tamaño medio con fases de plumaje claras y oscuras, presente en zonas arboladas y laderas mediterráneas.", inatPhoto: "232821016", autor: "Nikolay V Dorofeev", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aves", nombre: "alcaudón real", cientifico: "Lanius meridionalis", texto: "Paseriforme depredador propio de matorrales mediterráneos abiertos y soleados, donde vigila desde lo alto de arbustos y aliagas." },
-    { cat: "fauna", grupo: "aves", nombre: "arrendajo euroasiático", cientifico: "Garrulus glandarius", texto: "Córvido forestal habitual en alcornocales, encinares y barrancos umbríos, clave en la dispersión de bellotas.", inatPhoto: "168146456", autor: "Luc Viatour", lic: "CC BY-SA" },
-    { cat: "fauna", grupo: "aves", nombre: "autillo europeo", cientifico: "Otus scops", texto: "La rapaz nocturna más pequeña de la península, estival en el parque y fácil de detectar en las noches templadas por su reclamo aflautado.", inatPhoto: "32019292", autor: "naturpel", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aves", nombre: "búho chico", cientifico: "Asio otus", texto: "Rapaz nocturna estrictamente forestal que ocupa pinares densos del macizo para descansar durante el día." },
-    { cat: "fauna", grupo: "aves", nombre: "búho real", cientifico: "Bubo bubo", texto: "La mayor rapaz nocturna del parque; cría en repisas de rodeno y barrancos tranquilos, desde donde se escucha su canto grave al anochecer.", inatObs: "414356155" },
-    { cat: "fauna", grupo: "aves", nombre: "carbonero común", cientifico: "Parus major", texto: "Párido forestal activo en encinares, pinares y alcornocales, fácil de reconocer por su cabeza negra con mejillas blancas y corbata ventral.", inatPhoto: "340613122", autor: "Oscar Valencoso - Salomé Planas", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aves", nombre: "carbonero garrapinos", cientifico: "Periparus ater", texto: "Pequeño párido forestal de mancha nucal blanca y dorso grisáceo, habitual en pinares y zonas arboladas.", inatPhoto: "436734934", autor: "Luiz Lapa", lic: "CC BY" },
-    { cat: "fauna", grupo: "aves", nombre: "cernícalo vulgar", cientifico: "Falco tinnunculus", texto: "Pequeño halcón frecuente en zonas abiertas, bancales antiguos y crestas, fácil de reconocer cuando se cierne inmóvil contra el viento." },
-    { cat: "fauna", grupo: "aves", nombre: "chotacabras cuellirrojo", cientifico: "Caprimulgus ruficollis", texto: "Ave crepuscular y nocturna de plumaje críptico que ocupa claros de matorral, pinares y laderas pedregosas durante los meses cálidos.", inatPhoto: "47101287", autor: "naturpel", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aves", nombre: "collalba rubia", cientifico: "Oenanthe hispanica", texto: "Ave estival ligada a laderas pedregosas, claros abiertos y afloramientos rocosos soleados del macizo.", inatPhoto: "1867257", autor: "Paul Cools", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aves", nombre: "cuervo grande", cientifico: "Corvus corax", texto: "El mayor de los córvidos, habitual en cortados rocosos, crestas y zonas agrestes del macizo.", inatPhoto: "54389687", autor: "arbyreed", lic: "CC BY-NC-SA" },
-    { cat: "fauna", grupo: "aves", nombre: "culebrera europea", cientifico: "Circaetus gallicus", texto: "Rapaz especializada en la captura de reptiles, habitual en matorrales abiertos, pedregales y solanas mediterráneas." },
-    { cat: "fauna", grupo: "aves", nombre: "curruca cabecinegra", cientifico: "Curruca melanocephala", texto: "Paseriforme residente muy activo entre coscojares, palmitos y romerales, reconocible por su capirote negro y anillo ocular rojo.", inatPhoto: "556159344", autor: "Agustín Povedano", lic: "CC BY-NC-SA" },
-    { cat: "fauna", grupo: "aves", nombre: "curruca rabilarga", cientifico: "Curruca undata", texto: "Pequeña ave ligada a los matorrales densos de brezo, aliaga y jara en laderas silíceas." },
-    { cat: "fauna", grupo: "aves", nombre: "gavilán común", cientifico: "Accipiter nisus", texto: "Pequeña rapaz forestal de vuelo ágil entre el arbolado, ligada a los pinares maduros y barrancos boscosos del parque.", inatPhoto: "102282877", autor: "Sriram Reddy", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "aves", nombre: "halcón peregrino", cientifico: "Falco peregrinus", texto: "Rapaz rupícola que aprovecha los cortados de rodeno y las crestas rocosas del macizo para nidificar y cazar aves en vuelo.", commons: "File:Peregrine_falcon_025.jpg", autor: "Tonynirappathu", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Peregrine_falcon_025.jpg" },
-    { cat: "fauna", grupo: "aves", nombre: "herrerillo capuchino", cientifico: "Lophophanes cristatus", texto: "Pequeño párido con cresta moteada en blanco y negro ligado a pinares y bosques frescos del macizo." },
-    { cat: "fauna", grupo: "aves", nombre: "jilguero europeo", cientifico: "Carduelis carduelis", texto: "Pequeño fringílido de careta roja y franja alar amarilla, frecuente en claros, bordes de caminos y bancales con herbáceas.", inatPhoto: "61457230", autor: "Paul", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "aves", nombre: "lechuza común", cientifico: "Tyto alba", texto: "Rapaz nocturna de silueta blanca que campea sobre claros y laderas abiertas, aprovechando oquedades rocosas y construcciones rurales.", inatPhoto: "165796951", autor: "Jon Nelson", lic: "CC BY-NC-SA" },
-    { cat: "fauna", grupo: "aves", nombre: "mirlo común", cientifico: "Turdus merula", texto: "Paseriforme muy extendido en barrancos, bosquetes y matorrales densos del parque, donde se alimenta de frutos silvestres e invertebrados.", inatPhoto: "356885346", autor: "Luiz Lapa", lic: "CC BY" },
-    { cat: "fauna", grupo: "aves", nombre: "mochuelo europeo", cientifico: "Athene noctua", texto: "Pequeña rapaz de ojos amarillos asociada a zonas abiertas, antiguos bancales de olivos y muros de piedra seca.", inatPhoto: "6362525", autor: "Paul Cools", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aves", nombre: "papamoscas gris", cientifico: "Muscicapa striata", texto: "Pequeño paseriforme insectívoro de paso y cría que caza al vuelo desde perchas expuestas en arbolado, barrancos y laderas.", inatPhoto: "302918905", autor: "Antti Henttonen", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aves", nombre: "perdiz roja", cientifico: "Alectoris rufa", texto: "Gallinácea mediterránea ligada a mosaicos de matorral, claros, laderas pedregosas y antiguos bancales del parque.", inatPhoto: "200447159", autor: "Jerry Lanfear", lic: "CC BY" },
-    { cat: "fauna", grupo: "aves", nombre: "petirrojo europeo", cientifico: "Erithacus rubecula", texto: "Pequeño paseriforme de pecho anaranjado muy frecuente en sotobosques frescos, barrancos y zonas arboladas, especialmente en otoño e invierno.", inatPhoto: "94987526", autor: "ì¡°í ¥ìƒ ", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "aves", nombre: "pinzón vulgar", cientifico: "Fringilla coelebs", texto: "Fringílido de dorso pardo-rojizo, cabeza grisácea o azulada en el macho y doble banda blanca en el ala, habitual en bosques y matorrales.", inatPhoto: "151143058", autor: "Jonny Andrews", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aves", nombre: "piquituerto común", cientifico: "Loxia curvirostra", texto: "Fringílido especialista de los pinares maduros, con mandíbulas cruzadas adaptadas para extraer piñones de las piñas.", inatPhoto: "743694712", autor: "Tom_Reichner", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "aves", nombre: "ratonero común", cientifico: "Buteo buteo", texto: "Rapaz diurna de alas anchas y cola redondeada que planea sobre bosques, barrancos y laderas abiertas del macizo.", inatPhoto: "457121231", autor: "Manuel Raab", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aves", nombre: "reyezuelo listado", cientifico: "Regulus ignicapillus", texto: "Una de las aves más pequeñas de Europa, fácil de observar entre las copas de pinos y encinas buscando pequeños invertebrados." },
-    { cat: "fauna", grupo: "aves", nombre: "torcecuello euroasiático", cientifico: "Jynx torquilla", texto: "Pájaro carpintero de plumaje críptico que busca hormigas en el suelo de claros forestales y antiguos cultivos.", inatPhoto: "28924761", autor: "Геннадий Колотин", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aves", nombre: "verdecillo", cientifico: "Serinus serinus", texto: "Pequeño fringílido de tonos amarillo-verdosos y canto vibrante muy ligado a pinares abiertos, bordes de bosque y zonas soleadas.", inatPhoto: "568293176", autor: "Giuseppe Citino", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "aves", nombre: "verderón común", cientifico: "Chloris chloris", texto: "Fringílido de tonos verdosos y amarillos en las alas, habitual en bordes de bosque, matorrales y zonas de arbolado disperso.", inatPhoto: "61258110", autor: "Martin Kunz", lic: "CC BY 4.0" },
+--ink:#163026;
 
-    /* FAUNA - MAMÍFEROS (ORDEN ALFABÉTICO) */
-    { cat: "fauna", grupo: "mamiferos", nombre: "ardilla roja", cientifico: "Sciurus vulgaris", texto: "Roedor arborícola muy vinculado a los pinares de rodeno y pino carrasco, detectable por las piñas roídas al pie de los árboles.", inatPhoto: "486282429", autor: "Marc Fàbregas Vila-Puig", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "mamiferos", nombre: "comadreja común", cientifico: "Mustela nivalis", texto: "El mustélido más pequeño y ágil del entorno, presente entre matorrales, pedregales y márgenes de piedra seca.", inatPhoto: "26264455", autor: "Robert Briggs", lic: "CC BY-SA" },
-    { cat: "fauna", grupo: "mamiferos", nombre: "erizo europeo", cientifico: "Erinaceus europaeus", texto: "Mamífero insectívoro nocturno presente en bosques frescos, matorrales y bancales con muros de piedra seca.", inatPhoto: "132296376", autor: "Michael Gäbler", lic: "CC BY-SA" },
-    { cat: "fauna", grupo: "mamiferos", nombre: "garduña", cientifico: "Martes foina", texto: "Carnívoro nocturno y ágil trepador que aprovecha roquedos, muros de piedra seca y ruinas del interior del parque.", inatPhoto: "161528563", autor: "janconl", lic: "CC BY-NC-SA" },
-    { cat: "fauna", grupo: "mamiferos", nombre: "gineta", cientifico: "Genetta genetta", texto: "Carnívoro nocturno y ágil trepador ligado a las manchas densas de madroño, encina y pino en los barrancos húmedos.", inatObs: "395052106" },
-    { cat: "fauna", grupo: "mamiferos", nombre: "jabalí", cientifico: "Sus scrofa", texto: "Mamífero muy abundante en todo el macizo, que encuentra refugio en el matorral denso y hoza en busca de raíces, bellotas e invertebrados.", commons: "File:Locha(js).jpg", autor: "Jerzy Strzelecki", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Locha(js).jpg" },
-    { cat: "fauna", grupo: "mamiferos", nombre: "murciélago grande de herradura", cientifico: "Rhinolophus ferrumequinum", texto: "Quiróptero protegido que utiliza oquedades y cavidades del macizo como refugio y caza insectos en claros forestales.", inatPhoto: "128304706", autor: "jeanmarcmeuse55", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "mamiferos", nombre: "tejón", cientifico: "Meles meles", texto: "Mustélido crepuscular y nocturno que excava sus tejoneras en taludes terrosos de barrancos y antiguos bancales forestales.", inatPhoto: "53653140", autor: "Paul Bowyer", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "mamiferos", nombre: "zorro", cientifico: "Vulpes vulpes", texto: "Carnívoro generalista presente desde las cumbres del Bartolo hasta el piedemonte, de dieta muy variada que incluye frutos silvestres como el madroño.", inatObs: "418378913" },
+--mute:#4d6359;
 
-    /* FAUNA - REPTILES Y ANFIBIOS (ORDEN ALFABÉTICO) */
-    { cat: "fauna", grupo: "reptiles_anfibios", nombre: "culebra bastarda", cientifico: "Malpolon monspessulanus", texto: "Ofidio mediterráneo diurno y veloz, habitual en matorrales abiertos, claros soleados y antiguos bancales de secano.", commons: "File:Montpellier_Snake_(Malpolon_monspessulanus)_male_(36270779232).jpg", autor: "Bernard DUPONT from FRANCE", lic: "CC BY-SA 2.0", url: "https://commons.wikimedia.org/wiki/File:Montpellier_Snake_(Malpolon_monspessulanus)_male_(36270779232).jpg" },
-    { cat: "fauna", grupo: "reptiles_anfibios", nombre: "culebra de escalera", cientifico: "Zamenis scalaris", texto: "Serpiente mediterránea no venenosa habitual en matorrales, linderos de pinar y bancales antiguos." },
-    { cat: "fauna", grupo: "reptiles_anfibios", nombre: "culebra de herradura", cientifico: "Hemorrhois hippocrepis", texto: "Ofidio de marcado carácter termófilo y gran agilidad, presente en laderas rocosas soleadas y muros de piedra seca." },
-    { cat: "fauna", grupo: "reptiles_anfibios", nombre: "lagartija colilarga", cientifico: "Psammodromus algirus", texto: "Lacértido de cola muy larga ligado a matorrales mediterráneos, jarales, romerales y laderas con cobertura arbustiva.", inatPhoto: "412720919", autor: "Louis TON", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "reptiles_anfibios", nombre: "lagartija ibérica", cientifico: "Podarcis hispanicus", texto: "Muy abundante sobre bloques de rodeno, muros de piedra seca y ermitas, donde se solea desde primeras horas de la mañana." },
-    { cat: "fauna", grupo: "reptiles_anfibios", nombre: "lagarto ocelado", cientifico: "Timon lepidus", texto: "El mayor saurio de la península ibérica, reconocible por los ocelos azules en sus costados; frecuente en muros de piedra seca y roquedos soleados." },
-    { cat: "fauna", grupo: "reptiles_anfibios", nombre: "rana común", cientifico: "Pelophylax perezi", texto: "Anfibio ligado a las balsas de riego antiguas, fuentes monásticas y pozas temporales de los barrancos del parque.", inatObs: "208906899" },
-    { cat: "fauna", grupo: "reptiles_anfibios", nombre: "salamanquesa común", cientifico: "Tarentola mauritanica", texto: "Geco nocturno de piel tuberculada y dedos laminados, habitual en paredes rocosas, muros de piedra seca y construcciones del entorno.", inatPhoto: "347496702", autor: "Marek R. Swadzba", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "reptiles_anfibios", nombre: "sapo corredor", cientifico: "Epidalea calamita", texto: "Anfibio adaptado a ambientes mediterráneos secos que aprovecha charcos efímeros tras las lluvias otoñales y primaverales para reproducirse.", commons: "File:Epidalea_calamita_CH_Bern_AMeyer_017.jpg", autor: "Andreas Meyer", lic: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Epidalea_calamita_CH_Bern_AMeyer_017.jpg" },
-    { cat: "fauna", grupo: "reptiles_anfibios", nombre: "sapo partero común", cientifico: "Alytes obstetricans", texto: "Pequeño anfibio ligado a fuentes y barrancos frescos del macizo; el macho transporta la puesta enrollada en sus patas traseras." },
+--pine:#1f5e43;
 
-    /* FAUNA - INSECTOS (ORDEN ALFABÉTICO) */
-    { cat: "fauna", grupo: "insectos", nombre: "abejorro común / de tierra", cientifico: "Bombus terrestris", texto: "Abejorro polinizador robusto de bandas amarillas y extremo claro, muy activo sobre flores silvestres y aromáticas del macizo.", inatPhoto: "350226322", autor: "Dani Rth", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "insectos", nombre: "acontia lúcida / polilla hombro pálido", cientifico: "Acontia lucida", texto: "Noctuido de contraste blanco y pardo oscuro en las alas, habitual en claros soleados y matorrales mediterráneos.", inatPhoto: "440362329", autor: "Joey Bom", lic: "CC BY" },
-    { cat: "fauna", grupo: "insectos", nombre: "avispa aterciopelada", cientifico: "Ronisia barbarula", texto: "Himenóptero mutílido de marcado contraste cromático en suelos pedregosos y matorrales mediterráneos secos.", inatPhoto: "1995667", autor: "Valter Jacinto", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "insectos", nombre: "blanquita verdosa", cientifico: "Pontia daplidice", texto: "Mariposa piérida diurna de alas blancas con manchas oscuras apicales y reverso verdoso reticulado en zonas abiertas y soleadas.", inatPhoto: "1458884", autor: "Ferran Turmo Gort", lic: "CC BY-NC-SA" },
-    { cat: "fauna", grupo: "insectos", nombre: "caballito del diablo azul", cientifico: "Calopteryx haemorrhoidalis", texto: "Odonato de reflejos metálicos ligado a fuentes, balsas y cursos de agua con vegetación de ribera en los barrancos.", inatPhoto: "737524152", autor: "Raniero Panfili", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "insectos", nombre: "canastera / mariposa canastera", cientifico: "Lampides boeticus", texto: "Pequeña mariposa licénida de vuelo rápido con colas finas y diseño estriado en el reverso, ligada a leguminosas mediterráneas.", inatPhoto: "47345225", autor: "chengailim", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "chupaleche / podalirio ibérico", cientifico: "Iphiclides feisthamelii", texto: "Gran mariposa papiliónida de alas crema con bandas oscuras y colas largas, habitual en laderas soleadas y matorrales.", inatPhoto: "60444694", autor: "Agustín Povedano", lic: "CC BY-NC-SA" },
-    { cat: "fauna", grupo: "insectos", nombre: "cleopatra", cientifico: "Gonepteryx cleopatra", texto: "Mariposa diurna cuyos machos muestran un intenso color amarillo con el centro de las alas anteriores anaranjado, ligada a matorrales mediterráneos." },
-    { cat: "fauna", grupo: "insectos", nombre: "cochinilla china de la cera", cientifico: "Ceroplastes sinensis", texto: "Insecto hemíptero cóccido cubierto por un escudo céreo blanquecino-amarillento con manchas oscuras.", inatPhoto: "155929721", autor: "Cricket Raspet", lic: "CC BY" },
-    { cat: "fauna", grupo: "insectos", nombre: "escarabajo rinoceronte europeo", cientifico: "Oryctes nasicornis", texto: "Gran coleóptero lamelicornio cuyas larvas se desarrollan en madera en descomposición y restos vegetales acumulados en bosques y tocones." },
-    { cat: "fauna", grupo: "insectos", nombre: "esmeralda del romero / phaiogramma", cientifico: "Phaiogramma faustinata", texto: "Pequeño geométrido verde intenso con margen costal claro ligado a matorrales mediterráneos de romero y jaras.", inatPhoto: "3607796", autor: "Valter Jacinto", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "insectos", nombre: "forma helice de la colias azafranada", cientifico: "Colias crocea helice", texto: "Variante cromática pálida o blanquecina de hembra de Colias crocea observada en prados y matorrales mediterráneos de Castellón.", inatPhoto: "581602487", autor: "Jesús María Moro Deordal", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "insectos", nombre: "geométrido de los muros / scopula", cientifico: "Scopula marginepunctata", texto: "Polilla geométrida blanquecina finamente salpicada de escamas oscuras, frecuente en roquedos y muros secos.", inatPhoto: "4820676", autor: "Ben Sale", lic: "CC BY" },
-    { cat: "fauna", grupo: "insectos", nombre: "geométrido ondulado / menophra", cientifico: "Menophra japygiaria", texto: "Geométrido mediterráneo de alas pardas con líneas oscuras sinuosas y banda clara submarginal.", inatPhoto: "2621422", autor: "Valter Jacinto", lic: "CC BY-NC-SA" },
-    { cat: "fauna", grupo: "insectos", nombre: "geométrido pardo / rhoptria", cientifico: "Rhoptria asperaria", texto: "Polilla geométrida pardo-grisácea con bandas transversales oscuras propia de matorrales y bosques mediterráneos.", inatPhoto: "378862767", autor: "JUAN LOPEZ GARCIA", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "geométrido rosado / rhodometra", cientifico: "Rhodometra sacraria", texto: "Pequeña polilla migradora de alas crema atravesadas por una banda diagonal rosada o carmesí.", inatPhoto: "2580861", autor: "Hectonichus", lic: "CC BY-SA" },
-    { cat: "fauna", grupo: "insectos", nombre: "heliotis / polilla del algodón", cientifico: "Helicoverpa armigera", texto: "Noctuido mediterráneo de tonos ocres o pardo-oliváceos presente en claros, prados y matorrales abiertos.", inatPhoto: "12166109", autor: "Nikolai Vladimirov", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "idaea degeneraria / onda cintada", cientifico: "Idaea degeneraria", texto: "Geométrido de alas crema con banda central pardo-rojiza característica en claros y laderas mediterráneas.", inatPhoto: "24890352", autor: "romuloarrais", lic: "CC BY-NC-ND" },
-    { cat: "fauna", grupo: "insectos", nombre: "macaón", cientifico: "Papilio machaon", texto: "Gran mariposa diurna de alas amarillas con ocelos y colas, presente en laderas soleadas, claros y prados mediterráneos.", inatPhoto: "84864834", autor: "Martin Grimm", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "mariposa del madroño", cientifico: "Charaxes jasius", texto: "Gran mariposa diurna de vuelo potente cuyas orugas se alimentan exclusivamente de hojas de madroño en los barrancos del parque.", inatPhoto: "765115220", autor: "juliagonpay", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "medioluto ibérica / festón blanco", cientifico: "Hipparchia fidia", texto: "Mariposa satúrida de alas pardas con bandas claras y ocelos oscuros, habitual en laderas pedregosas y roquedos.", inatPhoto: "1088891", autor: "Ramón", lic: "CC BY-NC-ND" },
-    { cat: "fauna", grupo: "insectos", nombre: "peribatodes / geométrido de corteza", cientifico: "Peribatodes rhomboidaria", texto: "Geométrido de diseño críptico pardo-grisáceo que se camufla sobre cortezas de pinos, encinas y muros.", inatPhoto: "360932", autor: "Marcello Consolo", lic: "CC BY-NC-SA" },
-    { cat: "fauna", grupo: "insectos", nombre: "peridroma / rosquilla jaspeada", cientifico: "Peridroma saucia", texto: "Polilla noctuida de alas anteriores pardo-grisáceas jaspeadas y vuelo nocturno en claros y bordes forestales.", inatPhoto: "302971879", autor: "Keshava S R Mysore", lic: "CC BY-NC-SA" },
-    { cat: "fauna", grupo: "insectos", nombre: "polilla / oruga enrolladora del césped", cientifico: "Herpetogramma licarsisalis", texto: "Lepidóptero crámbido de alas pardas con brillo sedoso y líneas transversales sutiles.", inatPhoto: "43410007", autor: "budak", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "polilla de la cera / lamoria", cientifico: "Lamoria anella", texto: "Pirálido de alas estrechas pardo-grisáceas habitual en entornos mediterráneos cálidos.", inatPhoto: "67778718", autor: "Paolo Mazzei", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "polilla nómada anaranjada / achyra", cientifico: "Achyra nudalis", texto: "Pequeño crámbido ocre-anaranjado con puntos oscuros alineados en el ala anterior, propio de herbazales y claros secos.", inatPhoto: "30282203", autor: "Paolo Mazzei", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "proxenus hospes / noctuido pardo", cientifico: "Proxenus hospes", texto: "Pequeño noctuido mediterráneo de alas pardas estriadas presente en claros y zonas abiertas.", inatPhoto: "111046350", autor: "Raniero Panfili", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "insectos", nombre: "recoropha canteneri / noctuido mediterráneo", cientifico: "Recoropha canteneri", texto: "Noctuido pardo-rojizo con marcas oscuras bien definidas ligado a matorrales mediterráneos secos.", inatPhoto: "451440", autor: "103917170835602529469", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "rosquilla verde / spodoptera exigua", cientifico: "Spodoptera exigua", texto: "Noctuido migrador de alas pardo-grisáceas con mancha orbicular ocre muy extendido en ambientes mediterráneos.", inatPhoto: "34080001", autor: "bobasil", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "scopula minorata / geométrido menor", cientifico: "Scopula minorata", texto: "Pequeño geométrido ocre-arenoso con finas líneas onduladas en las alas.", inatPhoto: "41721849", autor: "CORDENOS Thierry", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "scopula submutata / geométrido calizo", cientifico: "Scopula submutata", texto: "Geométrido blanquecino con bandas grisáceas y puntos marginales habitual en roquedos y laderas mediterráneas.", inatPhoto: "753210636", autor: "Manuel Raab", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "spodoptera cilium / noctuido jaspeado", cientifico: "Spodoptera cilium", texto: "Noctuido pardo-grisáceo de diseño críptico propio de zonas abiertas y prados mediterráneos.", inatPhoto: "12695862", autor: "Valter Jacinto", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "insectos", nombre: "vanesa de los cardos / píntamo", cientifico: "Vanessa cardui", texto: "Mariposa ninfálida migradora de alas anaranjadas con manchas negras y puntas blancas en las anteriores, muy frecuente en zonas abiertas y floridas.", inatPhoto: "9506438", autor: "roy pilcher", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "insectos", nombre: "zygaena de la lavanda", cientifico: "Zygaena lavandulae", texto: "Polilla diurna de alas azul oscuro o verdoso con manchas rojas perfiladas de claro, frecuente en prados y matorrales mediterráneos.", inatPhoto: "5270480", autor: "Rafael Diez Corcuera", lic: "CC BY-NC-SA" },
+--forest:#12372a;
 
-    /* FAUNA - ARÁCNIDOS Y MIRIÁPODOS (ORDEN ALFABÉTICO) */
-    { cat: "fauna", grupo: "aracnidos_miriapodos", nombre: "araña angular", cientifico: "Araneus angulatus", texto: "Araña tejedora de tela geométrica observable en roquedos, matorrales y entornos forestales.", inatPhoto: "182697243", autor: "Martin Galli", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aracnidos_miriapodos", nombre: "araña saltarina de Adanson", cientifico: "Hasarius adansoni", texto: "Araña saltarina de vista aguda y patas robustas, de tonos oscuros con marcas claras en el abdomen y cefalotórax.", inatPhoto: "255968737", autor: "Benjamin Fabian", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "aracnidos_miriapodos", nombre: "arañas tejedoras / araneidos", cientifico: "Araneidae", texto: "Familia de arañas orbitelares presentes en matorrales y zonas boscosas del Parque Natural del Desierto de las Palmas.", inatPhoto: "642425197", autor: "Eduardo Salvador Cabrera", lic: "All rights reserved" },
-    { cat: "fauna", grupo: "aracnidos_miriapodos", nombre: "cochinilla de humedad / isópodo", cientifico: "Porcellio silvestrii", texto: "Crustáceo isópodo terrestre registrado en Castellón, ligado a microambientes húmedos bajo piedras, madera o hojarasca.", inatPhoto: "768861607", autor: "Finlay F. K. Thorpe", lic: "CC BY-NC" },
-    { cat: "fauna", grupo: "aracnidos_miriapodos", nombre: "escolopendra mediterránea", cientifico: "Scolopendra cingulata", texto: "Quilópodo depredador de cuerpo alargado y segmentado con bandas oscuras y patas amarillentas, frecuente bajo piedras y hojarasca.", inatPhoto: "432365866", autor: "Juan Rodríguez", lic: "CC BY" },
+--rock:#b8522a;
 
-    /* GEOLOGÍA (ORDEN ALFABÉTICO) */
-    { cat: "geologia", nombre: "barrancos y redes de drenaje del macizo", cientifico: "Geomorfología fluvial y torrencial · Cuaternario", texto: "Los barrancos encajados del macizo articulan el drenaje entre las cumbres y el litoral, excavando sobre areniscas, calizas y materiales detríticos bajo un régimen mediterráneo con episodios de escorrentía torrencial.", localImg: "assets/img/geologia/barrancos-y-redes-de-drenaje.jpg", autor: "Ilustración del proyecto", lic: "" },
-    { cat: "geologia", nombre: "calizas marinas del Muschelkalk y Cretácico", cientifico: "Triásico medio y Cretácico (ca. 242–100 Ma)", texto: "Sobre el zócalo rojo continental avanzaron los mares cálidos y someros del antiguo Tetis, acumulando potentes paquetes de calizas y dolomías grises y ocres. Afloran en los flancos del macizo (Miravet, collado de la Mola, Les Santes) y contrastan con el rodeno por su vegetación calcícola.", search: "Castell de Miravet Cabanes" },
-    { cat: "geologia", nombre: "coluviones y canchales de ladera", cientifico: "Formaciones superficiales gravitacionales · Cuaternario", texto: "Acumulaciones de cantos y bloques angulosos o subangulosos al pie de escarpes y laderas fracturadas, generadas por gelifracción, gravedad y arroyada en el macizo.", localImg: "assets/img/geologia/coluviones-y-canchales-de-ladera.jpg", autor: "Ilustración del proyecto", lic: "" },
-    { cat: "geologia", nombre: "diaclasado y formas ruiniformes en arenisca", cientifico: "Meteorización física y química en rodeno", texto: "La red de fracturas y planos de estratificación del rodeno, unida a la alternancia de humedad y insolación, modela bloques redondeados, cornisas y siluetas ruiniformes características del interior de la sierra.", localImg: "assets/img/geologia/diaclasado-y-formas-ruiniformes-en-arenisca.jpg", autor: "Ilustración del proyecto", lic: "" },
-    { cat: "geologia", nombre: "facies Keuper: arcillas, margas y yesos triásicos", cientifico: "Triásico superior · Facies Keuper (ca. 237–201 Ma)", texto: "Nivel arcilloso y margoso de colores abigarrados (rojos, grises y verdosos) con intercalaciones evaporíticas que actúa como nivel de despegue tectónico y condiciona laderas más blandas y deslizamientos frente a las areniscas y calizas competentes.", localImg: "assets/img/geologia/facies-keuper-arcillas-margas-y-yesos-triasicos.jpg", autor: "Ilustración del proyecto", lic: "" },
-    { cat: "geologia", nombre: "fallas y fracturación del macizo del Bartolo", cientifico: "Tectónica extensional y compresiva · Cenozoico", texto: "Sistema de fallas normales y de desgarre que compartimenta el macizo en bloques elevados y hundidos, orientando valles, collados y contactos entre materiales paleozoicos/triásicos y coberteras más modernas.", localImg: "assets/img/geologia/fallas-y-fracturacion-del-macizo-del-bartolo.jpg", autor: "Ilustración del proyecto", lic: "" },
-    { cat: "geologia", nombre: "fósiles marinos en la montaña", cientifico: "Fauna marina mesozoica (bivalvos, equínidos y braquiópodos)", texto: "En los estratos calizos que envuelven el macizo —y en bloques elevados cerca de los collados y laderas del Bartolo— se conservan conchas de bivalvos (como Daonella o Myophoria), braquiópodos y crinoideos del Triásico medio, así como erizos de mar (equínidos) y rudistas del Cretácico inferior.", search: "Echinoid fossil" },
-    { cat: "geologia", nombre: "fuentes y surgencias en el contacto litológico", cientifico: "Hidrogeología de acuíferos fisurados y kársticos", texto: "La infiltración del agua de lluvia por fracturas y niveles permeables favorece la aparición de fuentes y puntos de agua en barrancos y laderas, fundamentales para la vegetación fresca y la fauna del parque.", localImg: "assets/img/geologia/fuentes-y-surgencias-en-el-contacto-litologico.jpg", autor: "Ilustración del proyecto", lic: "" },
-    { cat: "geologia", nombre: "levantamiento alpino y relieve en bloques", cientifico: "Orogenia alpina · Estructura de horst y graben (Mioceno, ca. 25–15 Ma)", texto: "La compresión alpina plegó y fracturó los materiales mesozoicos elevando el bloque del Bartolo hasta los 729 metros sobre el nivel del mar, mientras que la posterior distensión mediterránea hundió la fosa costera actual, explicando por qué los antiguos fondos marinos coronan hoy la sierra.", search: "Desert de les Palmes" },
-    { cat: "geologia", nombre: "piedemonte y abanicos aluviales litorales", cientifico: "Depósitos detríticos · Plioceno–Cuaternario", texto: "En el contacto entre el relieve montañoso y la llanura costera se acumulan cantos, gravas y arenas erosionadas del macizo, configurando suelos más profundos en las zonas bajas y bancales.", localImg: "assets/img/geologia/piedemonte-y-abanicos-aluviales-litorales.jpg", autor: "Ilustración del proyecto", lic: "" },
-    { cat: "geologia", nombre: "rodeno y agujas de Santa Águeda", cientifico: "Triásico inferior · Facies Buntsandstein (ca. 250–245 Ma)", texto: "Areniscas rojas, limolitas y conglomerados silíceos depositados por grandes sistemas fluviales en una llanura continental árida. Su cementación silícea y fracturación vertical originan las crestas ruinosas de las Agujas de Santa Águeda y dan lugar a suelos ácidos singulares en el litoral castellonense.", commons: "File:Desierto_de_las_Palmas,_geología,_areniscas_rojizas.jpg", autor: "Juan Emilio Prades Bel", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Desierto_de_las_Palmas,_geolog%C3%ADa,_areniscas_rojizas.jpg" },
-    { cat: "geologia", nombre: "suelos ranker y pardos sobre rodeno", cientifico: "Edafología sobre sustrato silíceo · Suelos ácidos", texto: "Suelos arenosos o franco-arenosos de pH ácido o ligeramente ácido formados a partir de areniscas del Buntsandstein, con menor fertilidad natural que los calizos pero esenciales para alcornocales, brezos y pinares de rodeno.", localImg: "assets/img/geologia/suelos-ranker-y-pardos-sobre-rodeno.jpg", autor: "Ilustración del proyecto", lic: "" }
-  ];
+--line:#d6cfc0;
 
-  var actual = window.location.hash === "#geologia" ? "geologia" : "flora";
-  var grupoFloraActual = "todos";
-  var grupoFaunaActual = "todos";
-  var busqueda = "";
-  var tabs = document.getElementById("tabs");
-  var subfiltros = document.getElementById("subfiltros");
-  var box = document.getElementById("especies");
-  var buscador = document.getElementById("buscador");
-  var limpiarBtn = document.getElementById("limpiarBusqueda");
-  var cache = {};
-  var colaInat = [];
-  var procesandoCola = false;
-  var generacion = 0;
+color-scheme:light;
 
-  function normalizar(str){
-    return String(str || "")
-      .toLowerCase()
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "");
-  }
+}
 
-  function restaurarPendiente(fig, texto){
-    if(!fig) return;
-    fig.className = "ph";
-    fig.innerHTML = "";
-    fig.textContent = texto || "Foto pendiente";
-  }
+*{box-sizing:border-box}
 
-  function construirVariantesFoto(photoId, urlBase){
-    var id = String(photoId || "").trim();
-    var lista = [];
-    function add(u){
-      if(u && lista.indexOf(u) === -1) lista.push(u);
-    }
-    if(urlBase){
-      add(urlBase.replace(/\/(square|thumb|small|medium)\./, "/large."));
-      add(urlBase.replace(/\/(square|thumb|small|medium)\./, "/original."));
-      add(urlBase.replace(/\/(square|thumb|small)\./, "/medium."));
-      add(urlBase);
-    }
-    if(id){
-      var sizes = ["large", "original", "medium"];
-      var exts = ["jpg", "jpeg", "png"];
-      var hosts = [
-        "https://inaturalist-open-data.s3.amazonaws.com/photos/",
-        "https://static.inaturalist.org/photos/"
-      ];
-      for(var s = 0; s < sizes.length; s++){
-        for(var e = 0; e < exts.length; e++){
-          for(var h = 0; h < hosts.length; h++){
-            add(hosts[h] + encodeURIComponent(id) + "/" + sizes[s] + "." + exts[e]);
-          }
-        }
-      }
-    }
-    return lista;
-  }
+html{scroll-behavior:smooth;scroll-padding-top:56px}
 
-  function pintarFoto(fig, alt, info, item, genTarea){
-    if(!fig || !info) return;
-    if(genTarea !== undefined && genTarea !== generacion) return;
-    var candidatos = [];
-    if(Array.isArray(info.candidatos) && info.candidatos.length){
-      candidatos = info.candidatos.slice();
-    } else if(info.src){
-      candidatos.push(info.src);
-      if(info.fallbackSrc && candidatos.indexOf(info.fallbackSrc) === -1){
-        candidatos.push(info.fallbackSrc);
-      }
-    }
-    if(!candidatos.length) return;
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.68 "Instrument Sans",system-ui,sans-serif}
 
-    fig.className = "";
-    fig.innerHTML = "";
-    var img = document.createElement("img");
-    var idx = 0;
-    img.alt = alt;
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0;color:var(--ink)}
 
-    function probarSiguiente(){
-      if(genTarea !== undefined && genTarea !== generacion) return;
-      if(idx >= candidatos.length){
-        if(!item || (!item.inatPhoto && !item.localImg)){
-          if(!img.dataset.apiFallback && item && (item.inatObs || item.cientifico)){
-            img.dataset.apiFallback = "1";
-            var keySpec = "spec:" + (item.inatObs || item.cientifico);
-            delete cache[keySpec];
-            colaInat.unshift({
-              key: keySpec,
-              obsId: item.inatObs,
-              cientifico: item.cientifico,
-              fig: fig,
-              alt: alt,
-              item: item,
-              gen: generacion
-            });
-            procesarColaInat();
-            return;
-          }
-        }
-        restaurarPendiente(fig, "Foto pendiente");
-        return;
-      }
-      var siguienteUrl = candidatos[idx++];
-      img.src = siguienteUrl;
-    }
+a{color:var(--pine);text-underline-offset:3px}
 
-    img.onerror = probarSiguiente;
-    fig.appendChild(img);
+a:hover{color:var(--rock)}
 
-    var cap = document.createElement("figcaption");
-    var autor = (item && item.autor) || info.autor;
-    var lic = (item && item.lic) || info.lic;
-    var txt = [autor, lic, info.fuente].filter(Boolean).join(" · ");
-    if(txt){
-      if(info.url){
-        var a = document.createElement("a");
-        a.href = info.url;
-        a.target = "_blank";
-        a.rel = "noopener";
-        a.textContent = txt;
-        cap.appendChild(a);
-      } else {
-        cap.textContent = txt;
-      }
-      fig.appendChild(cap);
-    }
+:focus-visible{outline:3px solid var(--rock);outline-offset:2px}
 
-    probarSiguiente();
-  }
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
 
-  function cargarCommons(item, fig, alt, genTarea){
-    var key = item.commons || item.search;
-    if(cache[key]){ pintarFoto(fig, alt, cache[key], item, genTarea); return; }
-    var api = item.commons
-      ? "https://commons.wikimedia.org/w/api.php?action=query&titles=" + encodeURIComponent(item.commons) + "&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*"
-      : "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=" + encodeURIComponent(item.search) + "&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&format=json&origin=*";
-    fetch(api).then(function(r){ return r.json(); }).then(function(d){
-      var pages = d && d.query && d.query.pages;
-      if(!pages) return;
-      var keys = Object.keys(pages);
-      for(var i = 0; i < keys.length; i++){
-        var p = pages[keys[i]];
-        if(!p || p.missing !== undefined) continue;
-        var ii = p.imageinfo && p.imageinfo[0];
-        var src = ii && (ii.thumburl || ii.url);
-        if(src && /\.(jpe?g|png|webp)(\?.*)?$/i.test(src)){
-          var meta = ii.extmetadata || {};
-          var artist = meta.Artist && meta.Artist.value ? meta.Artist.value.replace(/<[^>]+>/g, "").trim() : "Wikimedia Commons";
-          if(!item.autor && artist.length > 42) artist = artist.slice(0, 40) + "…";
-          var lic = meta.LicenseShortName && meta.LicenseShortName.value ? meta.LicenseShortName.value : "CC";
-          var info = {
-            src: src,
-            candidatos: [src],
-            autor: item.autor || artist,
-            lic: item.lic || lic,
-            fuente: "Wikimedia Commons",
-            url: item.url || ("https://commons.wikimedia.org/wiki/" + encodeURIComponent(p.title.replace(/ /g, "_")))
-          };
-          cache[key] = info;
-          pintarFoto(fig, alt, info, item, genTarea);
-          break;
-        }
-      }
-    }).catch(function(){});
-  }
+section{padding:4rem 0}
 
-  function resolverFotoDirecta(tarea, callback){
-    if(!tarea.photoId){ if(callback) callback(); return; }
-    var id = String(tarea.photoId).trim();
-    var encId = encodeURIComponent(id);
-    var endpoint = "https://api.inaturalist.org/v1/observations?photo_id=" + encId + "&per_page=1";
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 
-    fetch(endpoint).then(function(r){
-      if(r.status === 429) return null;
-      return r.ok ? r.json() : null;
-    }).then(function(d){
-      var urlApi = "";
-      var autorApi = "";
-      var licApi = "";
-      var obsList = (d && d.results) || [];
-      for(var o = 0; o < obsList.length; o++){
-        var obs = obsList[o];
-        var photos = (obs && obs.photos) || [];
-        for(var p = 0; p < photos.length; p++){
-          if(String(photos[p].id) === id && photos[p].url){
-            urlApi = photos[p].url;
-            autorApi = (obs.user && (obs.user.name || obs.user.login)) || photos[p].attribution || "";
-            licApi = photos[p].license_code ? photos[p].license_code.toUpperCase() : "";
-            break;
-          }
-        }
-        if(urlApi) break;
-      }
+h2{font-size:clamp(1.85rem,4.5vw,2.75rem);margin-bottom:.8rem}
 
-      var candidatos = construirVariantesFoto(id, urlApi);
-      var info = {
-        src: candidatos[0],
-        candidatos: candidatos,
-        autor: (tarea.item && tarea.item.autor) || autorApi || "iNaturalist",
-        lic: (tarea.item && tarea.item.lic) || licApi || "",
-        fuente: "iNaturalist",
-        url: "https://www.inaturalist.org/photos/" + encId
-      };
-      cache[tarea.key] = info;
-      pintarFoto(tarea.fig, tarea.alt, info, tarea.item, tarea.gen);
-      if(callback) callback();
-    }).catch(function(){
-      var candidatos = construirVariantesFoto(id, "");
-      var info = {
-        src: candidatos[0],
-        candidatos: candidatos,
-        autor: (tarea.item && tarea.item.autor) || "iNaturalist",
-        lic: (tarea.item && tarea.item.lic) || "",
-        fuente: "iNaturalist",
-        url: "https://www.inaturalist.org/photos/" + encId
-      };
-      cache[tarea.key] = info;
-      pintarFoto(tarea.fig, tarea.alt, info, tarea.item, tarea.gen);
-      if(callback) callback();
-    });
-  }
+h3{font-size:1.3rem;margin-bottom:.4rem}
 
-  function extraerInfoDeRespuesta(d, tarea){
-    var obs = d && d.results && d.results[0];
-    var photos = (obs && obs.photos) || [];
-    if(tarea.photoId){
-      for(var i = 0; i < photos.length; i++){
-        if(String(photos[i].id) === String(tarea.photoId) && photos[i].url){
-          var phExact = photos[i];
-          var candidatosExact = construirVariantesFoto(tarea.photoId, phExact.url);
-          return {
-            src: candidatosExact[0],
-            candidatos: candidatosExact,
-            autor: (tarea.item && tarea.item.autor) || (obs.user && (obs.user.name || obs.user.login)) || phExact.attribution || "iNaturalist",
-            lic: (tarea.item && tarea.item.lic) || (phExact.license_code ? phExact.license_code.toUpperCase() : ""),
-            fuente: "iNaturalist",
-            url: "https://www.inaturalist.org/photos/" + tarea.photoId
-          };
-        }
-      }
-      return null;
-    }
-    var ph = photos[0];
-    if(ph && ph.url){
-      var candidatos = construirVariantesFoto("", ph.url);
-      return {
-        src: candidatos[0],
-        candidatos: candidatos,
-        autor: (tarea.item && tarea.item.autor) || (obs.user && (obs.user.name || obs.user.login)) || ph.attribution || "iNaturalist",
-        lic: (tarea.item && tarea.item.lic) || (ph.license_code ? ph.license_code.toUpperCase() : ""),
-        fuente: "iNaturalist",
-        url: "https://www.inaturalist.org/observations/" + (tarea.obsId || obs.id)
-      };
-    }
-    return null;
-  }
+.lead{max-width:62ch;color:var(--mute);font-size:1.1rem}
 
-  function procesarColaInat(){
-    if(procesandoCola || !colaInat.length) return;
-    procesandoCola = true;
-    var tarea = colaInat.shift();
-    if(tarea.gen !== generacion){
-      procesandoCola = false;
-      procesarColaInat();
-      return;
-    }
-    if(cache[tarea.key]){
-      pintarFoto(tarea.fig, tarea.alt, cache[tarea.key], tarea.item, tarea.gen);
-      procesandoCola = false;
-      procesarColaInat();
-      return;
-    }
+.note{color:var(--mute);font-size:.9rem;margin-top:1.2rem}
 
-    if(tarea.photoId){
-      resolverFotoDirecta(tarea, function(){
-        setTimeout(function(){ procesandoCola = false; procesarColaInat(); }, 100);
-      });
-      return;
-    }
 
-    var primaryUrl = tarea.obsId
-      ? "https://api.inaturalist.org/v1/observations/" + encodeURIComponent(tarea.obsId)
-      : "https://api.inaturalist.org/v1/observations?taxon_name=" + encodeURIComponent(tarea.cientifico) + "&quality_grade=research&photos=true&order_by=votes&per_page=1";
 
-    fetch(primaryUrl).then(function(r){
-      if(r.status === 429){
-        if(tarea.gen === generacion) colaInat.unshift(tarea);
-        setTimeout(function(){ procesandoCola = false; procesarColaInat(); }, 1800);
-        return null;
-      }
-      return r.json();
-    }).then(function(d){
-      if(d){
-        var info = extraerInfoDeRespuesta(d, tarea);
-        if(info){
-          cache[tarea.key] = info;
-          pintarFoto(tarea.fig, tarea.alt, info, tarea.item, tarea.gen);
-          setTimeout(function(){ procesandoCola = false; procesarColaInat(); }, 120);
-          return;
-        }
-      }
-      if(!tarea.obsId && tarea.cientifico){
-        var fallbackTaxonUrl = "https://api.inaturalist.org/v1/observations?taxon_name=" + encodeURIComponent(tarea.cientifico) + "&photos=true&per_page=1";
-        fetch(fallbackTaxonUrl).then(function(r2){ return r2.ok ? r2.json() : null; }).then(function(d2){
-          var info2 = extraerInfoDeRespuesta(d2, { cientifico: tarea.cientifico, item: tarea.item });
-          if(info2){
-            cache[tarea.key] = info2;
-            pintarFoto(tarea.fig, tarea.alt, info2, tarea.item, tarea.gen);
-          }
-          setTimeout(function(){ procesandoCola = false; procesarColaInat(); }, 120);
-        }).catch(function(){
-          setTimeout(function(){ procesandoCola = false; procesarColaInat(); }, 120);
-        });
-        return;
-      }
-      setTimeout(function(){ procesandoCola = false; procesarColaInat(); }, 120);
-    }).catch(function(){
-      setTimeout(function(){ procesandoCola = false; procesarColaInat(); }, 120);
-    });
-  }
+/* Navegación superior limpia */
 
-  function encolarInat(tarea){
-    if(cache[tarea.key]){
-      pintarFoto(tarea.fig, tarea.alt, cache[tarea.key], tarea.item, tarea.gen);
-      return;
-    }
-    colaInat.push(tarea);
-    procesarColaInat();
-  }
+nav{position:sticky;top:0;z-index:10;background:var(--forest);border-bottom:1px solid #264d3e}
 
-  function etiquetaCat(cat){
-    if(cat === "flora") return "Flora";
-    if(cat === "fauna") return "Fauna";
-    return "Geología";
-  }
+nav .wrap{display:flex;gap:1rem;align-items:center;padding-top:.7rem;padding-bottom:.7rem;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
 
-  function etiquetaGrupo(g){
-    for(var i = 0; i < GRUPOS_FLORA.length; i++){
-      if(GRUPOS_FLORA[i].id === g && g !== "todos") return GRUPOS_FLORA[i].label;
-    }
-    for(var j = 0; j < GRUPOS_FAUNA.length; j++){
-      if(GRUPOS_FAUNA[j].id === g && g !== "todos") return GRUPOS_FAUNA[j].label;
-    }
-    return "";
-  }
+nav .wrap::-webkit-scrollbar{display:none}
 
-  function renderSubfiltros(q){
-    if(!subfiltros) return;
-    subfiltros.innerHTML = "";
-    if(q || (actual !== "flora" && actual !== "fauna")){
-      subfiltros.hidden = true;
-      return;
-    }
-    subfiltros.hidden = false;
-    var grupos = actual === "flora" ? GRUPOS_FLORA : GRUPOS_FAUNA;
-    var grupoActual = actual === "flora" ? grupoFloraActual : grupoFaunaActual;
-    subfiltros.setAttribute("aria-label", actual === "flora" ? "Subgrupo de flora" : "Subgrupo de fauna");
+nav .brand{font-family:"Young Serif",serif;margin-right:auto;color:#f7f4ec;font-size:1.05rem;text-decoration:none}
 
-    grupos.forEach(function(g){
-      var btn = document.createElement("button");
-      btn.type = "button";
-      btn.textContent = g.label;
-      btn.setAttribute("aria-pressed", grupoActual === g.id);
-      btn.onclick = function(){
-        if(actual === "flora") grupoFloraActual = g.id;
-        else grupoFaunaActual = g.id;
-        dibujar();
-      };
-      subfiltros.appendChild(btn);
-    });
-  }
+nav a{text-decoration:none;color:#b8ccc2;font-size:.92rem}
 
-  function dibujar(){
-    try {
-      var genActual = ++generacion;
-      colaInat = [];
-      var q = normalizar(busqueda.trim());
-      if(limpiarBtn) limpiarBtn.hidden = !busqueda.length;
+nav a:hover{color:#fff}
 
-      if(tabs){
-        tabs.innerHTML = "";
-        [{ id: "flora", label: "Flora" }, { id: "fauna", label: "Fauna" }, { id: "geologia", label: "Geología" }].forEach(function(t){
-          var b = document.createElement("button");
-          b.type = "button";
-          b.textContent = t.label;
-          b.setAttribute("aria-pressed", !q && t.id === actual);
-          b.onclick = function(){
-            actual = t.id;
-            if(q){
-              busqueda = "";
-              if(buscador) buscador.value = "";
-              if(limpiarBtn) limpiarBtn.hidden = true;
-            }
-            if(t.id === "geologia") history.replaceState(null, "", "#geologia");
-            else if(window.location.hash === "#geologia") history.replaceState(null, "", window.location.pathname);
-            dibujar();
-          };
-          tabs.appendChild(b);
-        });
-      }
+nav a[aria-current]{color:#fff;border-bottom:2px solid #e0804f}
 
-      renderSubfiltros(q);
+.lang{display:flex;gap:.3rem;margin-left:.6rem}
 
-      if(!box) return;
-      box.innerHTML = "";
-      var lista = DATOS.filter(function(e){
-        if(!q){
-          if(e.cat !== actual) return false;
-          if(actual === "flora" && grupoFloraActual !== "todos") return e.grupo === grupoFloraActual;
-          if(actual === "fauna" && grupoFaunaActual !== "todos") return e.grupo === grupoFaunaActual;
-          return true;
-        }
-        return (
-          normalizar(e.nombre).indexOf(q) !== -1 ||
-          normalizar(e.cientifico).indexOf(q) !== -1 ||
-          normalizar(e.texto).indexOf(q) !== -1 ||
-          normalizar(etiquetaGrupo(e.grupo)).indexOf(q) !== -1
-        );
-      });
+nav .lang a{display:inline-flex;align-items:center;border:1px solid #356351;border-radius:99px;padding:.1rem .55rem;font-size:.8rem;color:#cfe0d7}
 
-      if(!lista.length){
-        var vacio = document.createElement("p");
-        vacio.textContent = "No se han encontrado fichas que coincidan con «" + busqueda + "».";
-        box.appendChild(vacio);
-        return;
-      }
+nav .lang a[aria-current]{background:#6fae8a;border-color:#6fae8a;color:#12372a;font-weight:600}
 
-      var mostrarEncabezados = !q && (
-        (actual === "flora" && grupoFloraActual === "todos") ||
-        (actual === "fauna" && grupoFaunaActual === "todos")
-      );
-      var ultimoGrupo = null;
-      lista.forEach(function(e){
-        if(mostrarEncabezados && e.grupo && e.grupo !== ultimoGrupo){
-          ultimoGrupo = e.grupo;
-          var gh = document.createElement("h2");
-          gh.className = "grupo-heading";
-          gh.textContent = etiquetaGrupo(e.grupo);
-          box.appendChild(gh);
-        }
+.flag{width:18px;height:12px;margin-right:.3rem;border:1px solid rgba(255,255,255,.35);border-radius:2px;flex:none}
 
-        var art = document.createElement("article");
-        var fig = document.createElement("figure");
-        fig.className = "ph";
-        fig.textContent = "Foto pendiente";
-        art.appendChild(fig);
 
-        var h2 = document.createElement("h2");
-        h2.textContent = e.nombre.charAt(0).toUpperCase() + e.nombre.slice(1);
-        if(q){
-          var spanCat = document.createElement("span");
-          spanCat.className = "badge-cat";
-          spanCat.textContent = etiquetaCat(e.cat) + (e.grupo ? " · " + etiquetaGrupo(e.grupo) : "");
-          h2.appendChild(spanCat);
-        }
-        art.appendChild(h2);
 
-        var sci = document.createElement("p");
-        sci.className = "sci";
-        sci.textContent = e.cientifico;
-        art.appendChild(sci);
+/* Portada panorámica: título en una línea y subtítulo sobre el cielo claro */
 
-        var desc = document.createElement("p");
-        desc.textContent = e.texto;
-        art.appendChild(desc);
+.hero{
 
-        var altTxt = e.nombre + " (" + e.cientifico + ")";
-        if(e.localImg){
-          pintarFoto(fig, altTxt, { src: e.localImg, candidatos: [e.localImg] }, e, genActual);
-        } else if(e.commons || e.search){
-          cargarCommons(e, fig, e.nombre, genActual);
-        } else if(e.inatPhoto){
-          encolarInat({ key: "photo:" + e.inatPhoto, photoId: e.inatPhoto, cientifico: e.cientifico, fig: fig, alt: altTxt, item: e, gen: genActual });
-        } else if(e.inatObs){
-          encolarInat({ key: "obs:" + e.inatObs, obsId: e.inatObs, cientifico: e.cientifico, fig: fig, alt: altTxt, item: e, gen: genActual });
-        } else if(e.cat !== "geologia"){
-          encolarInat({ key: "sci:" + e.cientifico, cientifico: e.cientifico, fig: fig, alt: altTxt, item: e, gen: genActual });
-        }
+position:relative;
 
-        box.appendChild(art);
-      });
-    } catch(err) {
-      if(box) box.textContent = "Error al cargar las fichas: " + err.message;
-    }
-  }
+min-height:78vh;
 
-  if(buscador){
-    buscador.addEventListener("input", function(){
-      busqueda = buscador.value;
-      dibujar();
-    });
-  }
+display:flex;
 
-  if(limpiarBtn){
-    limpiarBtn.addEventListener("click", function(){
-      busqueda = "";
-      if(buscador){
-        buscador.value = "";
-        buscador.focus();
-      }
-      dibujar();
-    });
-  }
+align-items:flex-start;
 
-  dibujar();
-})();
-</script>
-</body></html>
+overflow:hidden;
+
+background:
+
+linear-gradient(to bottom, rgba(247,244,236,.15) 0%, transparent 35%),
+
+url(../assets/img/hero-real.jpg) center center/cover no-repeat,
+
+#12372a;
+
+}
+
+.hero .wrap{
+
+position:relative;
+
+z-index:2;
+
+padding-top:1.8rem;
+
+padding-bottom:1.8rem;
+
+width:100%;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:flex-start;
+
+align-items:flex-start;
+
+}
+
+.hero h1{
+
+font-family:"Cutive Mono","Courier New",monospace;
+
+font-weight:400;
+
+font-size:clamp(1.6rem,4.6vw,3.2rem);
+
+line-height:1.1;
+
+white-space:nowrap;
+
+letter-spacing:0;
+
+color:#182b24;
+
+margin-left:3.5%;
+
+text-shadow:0 1px 0 rgba(255,255,255,.55);
+
+}
+
+.hero .tag{
+
+font-family:"Reenie Beanie","Segoe Script",cursive;
+
+font-weight:400;
+
+font-size:clamp(1.55rem,2.7vw,2.35rem);
+
+line-height:1.1;
+
+white-space:nowrap;
+
+color:#233b32;
+
+margin:-.35rem 0 0 3.5%;
+
+text-align:left;
+
+text-shadow:0 1px 0 rgba(255,255,255,.65);
+
+}
+
+.hero .photo-credit{display:none!important}
+
+
+
+/* Banda editorial de introducción + cifras clave */
+
+.comic-band{
+
+background:var(--bg2);
+
+border-bottom:1px solid var(--line);
+
+padding:3.8rem 0;
+
+}
+
+.comic-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1.05fr;
+
+gap:2.5rem;
+
+align-items:center;
+
+}
+
+.facts-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:1rem;
+
+}
+
+.fact-box{
+
+background:var(--card);
+
+border:1px solid var(--line);
+
+border-top:3px solid var(--rock);
+
+border-radius:8px;
+
+padding:1.1rem 1.15rem;
+
+box-shadow:0 2px 10px rgba(22,48,38,.04);
+
+}
+
+.fact-box b{
+
+display:flex;
+
+align-items:center;
+
+gap:.45rem;
+
+font-family:"Young Serif",Georgia,serif;
+
+font-weight:400;
+
+font-size:1.35rem;
+
+line-height:1.2;
+
+color:var(--ink);
+
+margin-bottom:.4rem;
+
+}
+
+.fact-box .sep{display:none}
+
+.fact-box span{
+
+display:block;
+
+font-size:.9rem;
+
+line-height:1.45;
+
+color:var(--mute);
+
+}
+
+
+
+/* Mapa centrado y ancho bajo las tres tarjetas de acceso */
+
+.map-wide{
+
+width:100%;
+
+height:380px;
+
+margin:1.6rem auto 0;
+
+border-radius:10px;
+
+overflow:hidden;
+
+border:1px solid var(--line);
+
+background:var(--card);
+
+box-shadow:0 4px 18px rgba(22,48,38,.06);
+
+}
+
+.map-wide iframe{
+
+display:block;
+
+width:100%!important;
+
+height:100%!important;
+
+border:0;
+
+}
+
+
+
+/* Vista móvil: panorámica completa e idiomas translúcidos agrupados arriba a la derecha */
+
+@media(max-width:820px){
+
+nav{
+
+position:relative;
+
+overflow:visible;
+
+}
+
+nav .wrap{
+
+padding-right:1.25rem;
+
+}
+
+nav .lang{
+
+position:absolute;
+
+right:.65rem;
+
+top:calc(100% + .55rem);
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:flex-start;
+
+align-items:flex-end;
+
+gap:.32rem;
+
+margin:0;
+
+padding:0;
+
+background:none;
+
+z-index:25;
+
+}
+
+nav .lang a{
+
+padding:.15rem .44rem;
+
+font-size:.67rem;
+
+font-weight:600;
+
+color:#163026;
+
+background:rgba(247,244,236,.46);
+
+backdrop-filter:blur(4px);
+
+-webkit-backdrop-filter:blur(4px);
+
+border:1px solid rgba(22,48,38,.18);
+
+box-shadow:0 1px 5px rgba(0,0,0,.1);
+
+}
+
+nav .lang a .flag{
+
+width:15px;
+
+height:10px;
+
+margin-right:.24rem;
+
+}
+
+nav .lang a[aria-current]{
+
+background:rgba(18,55,42,.62);
+
+border-color:rgba(247,244,236,.45);
+
+color:#f7f4ec;
+
+}
+
+.hero{
+
+min-height:0!important;
+
+aspect-ratio:16/9;
+
+background:
+
+linear-gradient(to bottom, rgba(247,244,236,.75) 0%, rgba(247,244,236,.20) 45%, transparent 80%, rgba(18,55,42,.35) 100%),
+
+url(../assets/img/hero-real.jpg) center bottom/100% auto no-repeat,
+
+#e9c79a!important;
+
+}
+
+.hero .wrap{
+
+min-height:0!important;
+
+height:100%;
+
+padding:.7rem 4.3rem .65rem 1rem;
+
+}
+
+.hero h1{
+
+font-size:clamp(1.05rem,4.5vw,1.55rem);
+
+margin-left:2.5%;
+
+}
+
+.hero .tag{
+
+font-size:clamp(.98rem,3.4vw,1.35rem);
+
+margin:-.2rem 0 0 2.5%;
+
+}
+
+.hero .photo-credit{display:none!important}
+
+.comic-grid{grid-template-columns:1fr}
+
+.facts-grid{grid-template-columns:1fr}
+
+.map-wide{height:300px}
+
+}
+
+
+
+/* Cabecera de páginas interiores */
+
+.pagehead{
+
+padding:3rem 0 1.8rem;
+
+background:var(--bg2);
+
+border-bottom:1px solid var(--line);
+
+}
+
+.pagehead h1{font-size:clamp(2.2rem,6vw,3.5rem)}
+
+.pagehead .lead{margin-top:.5rem}
+
+
+
+/* Ambiente verde específico para Naturaleza */
+
+body.theme-nature{
+
+--bg:#12372a;
+
+--bg2:#184535;
+
+--card:#184535;
+
+--ink:#ece6d6;
+
+--mute:#a9c0b2;
+
+--pine:#6fae8a;
+
+--rock:#e0804f;
+
+--line:#2f5a47;
+
+color-scheme:dark;
+
+}
+
+body.theme-nature .pagehead{background:#0e2c21}
+
+
+
+/* Rejillas, tarjetas y columnas */
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:1.5rem}
+
+.cols article{
+
+background:var(--card);
+
+border:1px solid var(--line);
+
+border-top:3px solid var(--pine);
+
+border-radius:8px;
+
+padding:1.2rem;
+
+}
+
+.cols p{margin:0;color:var(--mute);font-size:.98rem}
+
+.cols article p{margin-top:.45rem}
+
+.cols article strong{color:var(--ink)}
+
+.cols h2,.timeline h2{font-size:1.35rem;margin:0 0 .4rem}
+
+
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:1.5rem}
+
+.card{
+
+display:block;
+
+text-decoration:none;
+
+color:var(--ink);
+
+background:var(--card);
+
+border:1px solid var(--line);
+
+border-radius:8px;
+
+padding:1.2rem;
+
+transition:border-color .15s, transform .15s;
+
+}
+
+.card:hover{border-color:var(--rock);transform:translateY(-2px)}
+
+.card p{margin:.35rem 0 0;color:var(--mute);font-size:.95rem}
+
+
+
+/* Botones, filtros y buscador */
+
+button{
+
+font:inherit;
+
+cursor:pointer;
+
+color:var(--ink);
+
+background:var(--card);
+
+border:1px solid var(--line);
+
+border-radius:99px;
+
+padding:.35rem .95rem;
+
+}
+
+button:hover{border-color:var(--pine)}
+
+button[aria-pressed="true"]{background:var(--pine);border-color:var(--pine);color:#fffdf8}
+
+#filters,.tabs{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:1rem}
+
+#toolbar{display:grid;gap:.8rem}
+
+.search{max-width:360px}
+
+
+
+/* Etiquetas y fichas de especies / personajes */
+
+.sci{font-style:italic;margin-bottom:.35rem!important;color:var(--pine)!important}
+
+.estado{display:inline-block;font-size:.75rem;border:1px solid var(--rock);color:var(--rock);border-radius:99px;padding:.05rem .65rem;margin:.5rem 0 .2rem}
+
+.cat{color:var(--rock)!important;font-size:.86rem!important;font-weight:600;margin-bottom:.25rem!important}
+
+.cols figure{margin:0 0 .85rem}
+
+.cols figure img,.cols .ph{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+
+.cols .ph{display:grid;place-items:center;background:var(--bg2);color:var(--mute);font-size:.85rem}
+
+.cols figcaption{font-size:.76rem;color:var(--mute);margin-top:.3rem;line-height:1.35}
+
+#lista figure img,#lista .ph{aspect-ratio:3/4}
+
+#lista figure img{background:var(--bg2)}
+
+.src{font-size:.8rem;opacity:.85}
+
+
+
+/* Cronología */
+
+.timeline{list-style:none;margin:1.5rem 0 0;padding:0 0 0 1.4rem;border-left:2px solid var(--pine)}
+
+.timeline li{margin-bottom:1.8rem;position:relative}
+
+.timeline li:before{content:"";position:absolute;left:-1.82rem;top:.45rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--rock);border:2px solid var(--bg)}
+
+.timeline b{color:var(--rock);font-size:.95rem}
+
+.timeline p{margin:.25rem 0 0;color:var(--mute)}
+
+
+
+/* Prosa editorial (Historia y artículos) */
+
+.prose{max-width:72ch}
+
+.prose h2{font-size:1.65rem;margin:2.6rem 0 .7rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+
+.prose p{margin:0 0 1.05rem}
+
+.toc{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:1rem 1.25rem;margin:0 0 2rem;position:static!important}
+
+.toc summary{cursor:pointer;font-weight:600;list-style-position:inside}
+
+.toc[open] summary{margin-bottom:.5rem}
+
+.toc ol{margin:.4rem 0 0;padding-left:1.3rem}
+
+.toc a{color:var(--ink)}
+
+.resumen{background:var(--bg2);border-left:4px solid var(--rock);border-radius:0 8px 8px 0;padding:.9rem 1.2rem;margin:0 0 2rem}
+
+.resumen p{margin:0}
+
+sup.ref a{text-decoration:none;font-size:.75em;color:var(--rock);font-weight:600;margin-left:.1em}
+
+.fuentes li{margin:.55rem 0;font-size:.94rem;color:var(--mute)}
+
+.top{font-size:.85rem;text-align:right;margin:-.3rem 0 0}
+
+
+
+/* Mapas y rutas */
+
+.layout{display:grid;grid-template-columns:320px 1fr;gap:1.5rem;margin-top:1.5rem}
+
+@media(max-width:800px){.layout{grid-template-columns:1fr}.mapbox{order:-1}}
+
+.mapbox{position:relative;height:540px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+
+#map{position:absolute;inset:0}
+
+#btn3d{position:absolute;top:10px;left:10px;z-index:2;background:var(--card)}
+
+#list{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+
+#list button{width:100%;text-align:left;border-radius:6px;padding:.6rem .8rem}
+
+#list small{display:block;opacity:.85}
+
+#detail{margin-top:1rem;border-top:1px solid var(--line);padding-top:1rem}
+
+#detail svg{width:100%;height:auto}
+
+
+
+.prose.wide{max-width:900px}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:0 0 1.6rem}
+
+.stat{border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem;background:var(--card)}
+
+.stat b{display:block;font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:1.45rem;line-height:1.2;color:var(--rock)}
+
+.stat span{color:var(--mute);font-size:.85rem}
+
+.perfil{margin:0;border:1px solid var(--line);border-radius:8px;padding:.6rem;background:var(--card)}
+
+.perfil-svg{display:block;width:100%;height:auto}
+
+.rmap{height:440px;margin-bottom:.5rem}
+
+.kp{columns:2;column-gap:2rem;padding-left:1.3rem}
+
+.kp li{margin:0 0 .35rem;break-inside:avoid}
+
+@media(max-width:700px){.kp{columns:1}.rmap{height:340px}}
+
+.datos,.otras{padding-left:1.2rem}
+
+.datos li,.otras li{margin:.4rem 0}
+
+.datos b{color:var(--ink)}
+
+
+
+.rcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;margin-bottom:1.2rem}
+
+.rcard{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);transition:border-color .15s}
+
+.rcard:hover{border-color:var(--rock)}
+
+.rcard img{display:block;width:100%;height:auto;background:var(--forest)}
+
+.rcard div{padding:1rem 1.15rem 1.2rem}
+
+.rcard h2{font-size:1.25rem;margin:0 0 .35rem}
+
+.rcard p{margin:.25rem 0;color:var(--mute);font-size:.95rem}
+
+.rcard .st{color:var(--pine);font-weight:600}
+
+
+
+/* Formularios y pie de página */
+
+form{display:grid;gap:1rem;max-width:560px;margin-top:1.5rem}
+
+label{display:grid;gap:.3rem;font-size:.95rem;color:var(--mute)}
+
+input,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.6rem .8rem;width:100%}
+
+.chk{display:flex;gap:.6rem;align-items:flex-start}
+
+.chk input{width:auto;margin-top:.35rem}
+
+.send{background:var(--pine);color:#fffdf8;border-color:var(--pine);font-weight:600;padding:.65rem 1.5rem;justify-self:start}
+
+
+
+footer{background:var(--forest);border-top:1px solid #264d3e;padding:2.5rem 0 3rem;color:#b8ccc2;font-size:.92rem}
+
+footer a{color:#f3e3c3}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
