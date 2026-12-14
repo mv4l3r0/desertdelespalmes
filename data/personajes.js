@@ -960,4 +960,468 @@ window.PERSONAJES=[
    "en": "He arrived at the end of 1876, drove the reopening of the novitiate (1880) and left the Desert to found a house in Havana. A prominent figure in the re-establishment of the Teresian Carmel in Spain."
   },
   "legado": {
-   "es": "
+   "es": "Fue uno de los primeros «convertidos» por el potencial del Desierto.",
+   "va": "Va ser un dels primers «convertits» pel potencial del Desert.",
+   "en": "He was one of the first to be «won over» by the Desert's potential."
+  },
+  "fuentes": [
+   "Husillos Tamarit, I. (2019). El Desierto de Las Palmas a lo largo del siglo XIX. Revista de Espiritualidad 78, 199–226, p. 215."
+  ],
+  "estado": "con fuente",
+  "ilustracion": true,
+  "imagen": {
+   "src": "assets/img/personajes/padre-manuel-de-santa-teresa-elosegui.jpg",
+   "autor": "",
+   "licencia": "",
+   "alt": {
+    "es": "Ilustración del padre Manuel de Santa Teresa ante un velero en la costa",
+    "va": "Il·lustració del pare Manuel de Santa Teresa davant d'un veler a la costa",
+    "en": "Illustration of Father Manuel de Santa Teresa before a sailing ship on the coast"
+   }
+  }
+ },
+ {
+  "id": "francois-arago",
+  "nombre": {
+   "es": "François Arago",
+   "va": "François Arago",
+   "en": "François Arago"
+  },
+  "fechas": {
+   "es": "1786–1853",
+   "va": "1786–1853",
+   "en": "1786–1853"
+  },
+  "orden": 1807,
+  "categorias": [
+   "Ciencia y Naturaleza"
+  ],
+  "rol": {
+   "es": "Astrónomo y físico francés",
+   "va": "Astrònom i físic francés",
+   "en": "French astronomer and physicist"
+  },
+  "vinculo": {
+   "es": "En su viaje por España (1806–1809), según su obra Historia de mi juventud, se encontró con dos frailes en la cima del monte de San Miguel.",
+   "va": "En el seu viatge per Espanya (1806–1809), segons la seua obra Historia de mi juventud, es va trobar amb dos frares al cim de la muntanya de Sant Miquel.",
+   "en": "On his journey through Spain (1806–1809), according to his work Historia de mi juventud, he met two friars on the summit of Monte San Miguel."
+  },
+  "legado": {
+   "es": "Su paso por el Desierto se vincula a las mediciones geodésicas de la época, por confirmar.",
+   "va": "El seu pas pel Desert es vincula a les mesures geodèsiques de l'època, per confirmar.",
+   "en": "His visit to the Desert is linked to the geodetic measurements of the time, to be confirmed."
+  },
+  "fuentes": [
+   "Husillos Tamarit, I. (2019). El Desierto de Las Palmas a lo largo del siglo XIX. Revista de Espiritualidad 78, 199–226, p. 205, nota 17."
+  ],
+  "estado": "con fuente",
+  "ilustracion": true,
+  "imagen": {
+   "src": "assets/img/personajes/francois-arago-en-el-desierto-de-las-palmas.jpg",
+   "autor": "",
+   "licencia": "",
+   "alt": {
+    "es": "Ilustración de François Arago junto a un instrumento de medición en la cima",
+    "va": "Il·lustració de François Arago al costat d'un instrument de mesura al cim",
+    "en": "Illustration of François Arago beside a surveying instrument on the summit"
+   }
+  }
+ },
+ {
+  "id": "placido-del-pilar",
+  "nombre": {
+   "es": "Padre Plácido María del Pilar (Prats)",
+   "va": "Pare Plácido María del Pilar (Prats)",
+   "en": "Father Plácido María del Pilar (Prats)"
+  },
+  "fechas": {
+   "es": "† siglo XX",
+   "va": "† segle XX",
+   "en": "† 20th century"
+  },
+  "orden": 1934,
+  "categorias": [
+   "Vida Carmelita",
+   "Arte y Cultura"
+  ],
+  "rol": {
+   "es": "Archivero del Desierto y autor",
+   "va": "Arxiver del Desert i autor",
+   "en": "Archivist of the Desert and author"
+  },
+  "vinculo": {
+   "es": "Antes misionero en la India, escribió El Desierto de Las Palmas (Valencia, 1934), una obra que ya apuntaba a mirar el siglo XIX de forma amplia. Es mencionado como siervo de Dios.",
+   "va": "Abans missioner a l'Índia, va escriure El Desierto de Las Palmas (València, 1934), una obra que ja apuntava a mirar el segle XIX de manera àmplia. És mencionat com a servent de Déu.",
+   "en": "A former missionary in India, he wrote El Desierto de Las Palmas (Valencia, 1934), a work that already pointed towards taking a broad view of the 19th century. He is mentioned as a servant of God."
+  },
+  "legado": {
+   "es": "Una de las primeras monografías sobre el Desierto escritas por la propia comunidad.",
+   "va": "Una de les primeres monografies sobre el Desert escrites per la mateixa comunitat.",
+   "en": "One of the first monographs on the Desert written by the community itself."
+  },
+  "fuentes": [
+   "Husillos Tamarit, I. (2019). El Desierto de Las Palmas a lo largo del siglo XIX. Revista de Espiritualidad 78, 199–226, pp. 202–203."
+  ],
+  "estado": "con fuente",
+  "ilustracion": true,
+  "imagen": {
+   "src": "assets/img/personajes/padre-placido-maria-del-pilar-prats.jpg",
+   "autor": "",
+   "licencia": "",
+   "alt": {
+    "es": "Ilustración del padre Plácido María del Pilar (Prats) en un sendero junto al monasterio",
+    "va": "Il·lustració del pare Plácido María del Pilar (Prats) en un sender al costat del monestir",
+    "en": "Illustration of Father Plácido María del Pilar (Prats) on a path beside the monastery"
+   }
+  }
+ },
+ {
+  "id": "jose-maria-mulet-ortiz",
+  "nombre": {
+   "es": "José María Mulet Ortiz",
+   "va": "José María Mulet Ortiz",
+   "en": "José María Mulet Ortiz"
+  },
+  "fechas": {
+   "es": "Nació en 1925",
+   "va": "Va nàixer el 1925",
+   "en": "Born in 1925"
+  },
+  "orden": 1982,
+  "categorias": [
+   "Ciencia y Naturaleza",
+   "Protección y Mecenazgo"
+  ],
+  "rol": {
+   "es": "Farmacéutico y botánico",
+   "va": "Farmacèutic i botànic",
+   "en": "Pharmacist and botanist"
+  },
+  "vinculo": {
+   "es": "Fue vicepresidente de la asociación Amics del Desert, creada para la conservación del paraje, y colaboró con la Cátedra de Botánica de la Facultad de Farmacia de Valencia y con el Jardín Botánico en la conservación de áreas naturales de la provincia de Castellón. En su honor se ha catalogado la especie *Teucrium muletii*.",
+   "va": "Va ser vicepresident de l'associació Amics del Desert, creada per a la conservació del paratge, i va col·laborar amb la Càtedra de Botànica de la Facultat de Farmàcia de València i amb el Jardí Botànic en la conservació d'àrees naturals de la província de Castelló. En el seu honor s'ha catalogat l'espècie *Teucrium muletii*.",
+   "en": "He was vice-president of the association Amics del Desert, created to conserve the area, and worked with the Chair of Botany of the Faculty of Pharmacy in Valencia and the Botanical Garden on conserving natural areas in the province of Castellón. The species *Teucrium muletii* has been named in his honour."
+  },
+  "legado": {
+   "es": "Presidió el Colegio de Farmacéuticos de Castellón (1982–1994), creó el museo de farmacia que lleva su nombre e impulsó la plantación de especies autóctonas en la ciudad. Su familia aportará fotografías y escritos.",
+   "va": "Va presidir el Col·legi de Farmacèutics de Castelló (1982–1994), va crear el museu de farmàcia que du el seu nom i va impulsar la plantació d'espècies autòctones a la ciutat. La seua família aportarà fotografies i escrits.",
+   "en": "He presided over the Castellón Pharmacists' Association (1982–1994), created the pharmacy museum that bears his name and promoted planting native species in the city. His family will contribute photographs and writings."
+  },
+  "fuentes": [
+   "Colegio Oficial de Farmacéuticos de Castellón. Biografía de José María Mulet Ortiz.",
+   "Bellés, S. «Hermanos Mulet Ortiz, José María y Miguel», en Hombres y Mujeres de Castellón (Universitat Jaume I)."
+  ],
+  "estado": "con fuente",
+  "enlaces": [
+   {
+    "titulo": "Biografía en el Colegio de Farmacéuticos",
+    "url": "https://www.farmaceuticos.com/?p=344696"
+   },
+   {
+    "titulo": "Diccionario Biográfico (Real Academia de la Historia)",
+    "url": "https://dbe.rah.es/biografias/37828/jose-maria-mulet-ortiz"
+   }
+  ],
+  "ilustracion": true,
+  "imagen": {
+   "src": "assets/img/personajes/mulet-ortiz.jpg",
+   "autor": "",
+   "licencia": "",
+   "alt": {
+    "es": "Ilustración de José María Mulet Ortiz con bata blanca y la Magdalena de fondo",
+    "va": "Il·lustració de José María Mulet Ortiz amb bata blanca i la Magdalena de fons",
+    "en": "Illustration of José María Mulet Ortiz in a white coat with the Magdalena in the background"
+   }
+  }
+ },
+ {
+  "id": "angelo-secchi",
+  "nombre": {
+   "es": "Angelo Secchi",
+   "va": "Angelo Secchi",
+   "en": "Angelo Secchi"
+  },
+  "fechas": {
+   "es": "1818–1878",
+   "va": "1818–1878",
+   "en": "1818–1878"
+  },
+  "orden": 1860,
+  "categorias": [
+   "Ciencia y Naturaleza"
+  ],
+  "rol": {
+   "es": "Astrónomo jesuita, director del observatorio del Colegio Romano",
+   "va": "Astrònom jesuïta, director de l'observatori del Col·legi Romà",
+   "en": "Jesuit astronomer, director of the Collegio Romano observatory"
+  },
+  "vinculo": {
+   "es": "Eligió el convento carmelita del Desierto para observar el eclipse total de Sol del 18 de julio de 1860, por sugerencia de Antonio Aguilar, director del Real Observatorio de Madrid. Su expedición fotografió la fase de totalidad.",
+   "va": "Va triar el convent carmelita del Desert per a observar l'eclipsi total de Sol del 18 de juliol de 1860, per suggeriment d'Antonio Aguilar, director del Reial Observatori de Madrid. La seua expedició va fotografiar la fase de totalitat.",
+   "en": "He chose the Carmelite convent of the Desert to observe the total solar eclipse of 18 July 1860, at the suggestion of Antonio Aguilar, director of the Royal Observatory of Madrid. His expedition photographed the totality."
+  },
+  "legado": {
+   "es": "Las fotografías lo convencieron de que las protuberancias solares eran fenómenos del propio Sol.",
+   "va": "Les fotografies el van convéncer que les protuberàncies solars eren fenòmens del propi Sol.",
+   "en": "The photographs convinced him that solar prominences were phenomena of the Sun itself."
+  },
+  "fuentes": [
+   "Realdi, M. «Astronomical station for the eclipse of 1860 in Spain». INAF – Observatorio Astronómico de Roma."
+  ],
+  "estado": "con fuente",
+  "enlaces": [
+   {
+    "titulo": "INAF: la estación astronómica del Desierto (1860)",
+    "url": "https://tracieloeterra.inaf.it/index.html@p=922&lang=en.html"
+   }
+  ],
+  "ilustracion": true,
+  "imagen": {
+   "src": "assets/img/personajes/angelo-secchi.jpg",
+   "autor": "",
+   "licencia": "",
+   "alt": {
+    "es": "Ilustración del astrónomo Angelo Secchi en el Desierto de las Palmas",
+    "va": "Il·lustració de l'astrònom Angelo Secchi al Desert de les Palmes",
+    "en": "Illustration of astronomer Angelo Secchi at the Desert de les Palmes"
+   }
+  }
+ },
+ {
+  "id": "jose-montserrat-riutort",
+  "nombre": {
+   "es": "José Montserrat Riutort",
+   "va": "Josep Montserrat Riutort",
+   "en": "José Montserrat Riutort"
+  },
+  "fechas": {
+   "es": "† 1881",
+   "va": "† 1881",
+   "en": "† 1881"
+  },
+  "orden": 1860,
+  "categorias": [
+   "Ciencia y Naturaleza"
+  ],
+  "rol": {
+   "es": "Catedrático de química de la Universitat de València",
+   "va": "Catedràtic de química de la Universitat de València",
+   "en": "Professor of chemistry at the University of Valencia"
+  },
+  "vinculo": {
+   "es": "Fue el autor material de las fotografías de la corona solar durante el eclipse de 1860, tomadas desde la ermita de Nuestra Señora del Carmen del Desierto. Según un reportaje, hizo catorce.",
+   "va": "Va ser l'autor material de les fotografies de la corona solar durant l'eclipsi de 1860, preses des de l'ermita de Nostra Senyora del Carme del Desert. Segons un reportatge, en va fer catorze.",
+   "en": "He took the photographs of the solar corona during the 1860 eclipse from the hermitage of Our Lady of Carmel at the Desert. According to a report, he took fourteen."
+  },
+  "legado": {
+   "es": "El reconocimiento de aquellas fotografías recayó durante mucho tiempo en Secchi.",
+   "va": "El reconeixement d'aquelles fotografies va recaure durant molt de temps en Secchi.",
+   "en": "For a long time the credit for those photographs went to Secchi."
+  },
+  "fuentes": [
+   "El Temps (2002), reportaje sobre Josep Montserrat.",
+   "EFE (31 de julio de 2026), declaraciones de P. Ruiz-Castell sobre los eclipses."
+  ],
+  "estado": "con fuente",
+  "ilustracion": true,
+  "imagen": {
+   "src": "assets/img/personajes/jose-montserrat-riutort.jpg",
+   "autor": "",
+   "licencia": "",
+   "alt": {
+    "es": "Ilustración de José Montserrat Riutort durante la observación del eclipse de 1860",
+    "va": "Il·lustració de Josep Montserrat Riutort durant l'observació de l'eclipsi de 1860",
+    "en": "Illustration of José Montserrat Riutort during the observation of the 1860 eclipse"
+   }
+  }
+ },
+ {
+  "id": "miguel-torrejon-herrero",
+  "nombre": {
+   "es": "Miguel Torrejón Herrero",
+   "va": "Miguel Torrejón Herrero",
+   "en": "Miguel Torrejón Herrero"
+  },
+  "fechas": {
+   "es": "Años 2000",
+   "va": "Anys 2000",
+   "en": "2000s"
+  },
+  "orden": 2004,
+  "categorias": [
+   "Ciencia y Naturaleza"
+  ],
+  "rol": {
+   "es": "Micólogo",
+   "va": "Micòleg",
+   "en": "Mycologist"
+  },
+  "vinculo": {
+   "es": "Es autor de la serie «Contribución al estudio de la flora micológica del Desert de les Palmes (Castelló)», publicada en la Revista Catalana de Micologia. La cuarta entrega (2005) cita 73 especies de hongos.",
+   "va": "És autor de la sèrie «Contribución al estudio de la flora micológica del Desert de les Palmes (Castelló)», publicada en la Revista Catalana de Micologia. El quart lliurament (2005) cita 73 espècies de fongs.",
+   "en": "He is the author of the series «Contribución al estudio de la flora micológica del Desert de les Palmes (Castelló)», published in the Revista Catalana de Micologia. The fourth instalment (2005) lists 73 species of fungi."
+  },
+  "legado": {
+   "es": "Aporta un catálogo de los hongos del paraje.",
+   "va": "Aporta un catàleg dels fongs del paratge.",
+   "en": "It provides a catalogue of the area's fungi."
+  },
+  "fuentes": [
+   "Torrejón, M. (2005). Contribución al estudio de la flora micológica del Desert de les Palmes (Castelló). IV. Revista Catalana de Micologia 27, 99–114."
+  ],
+  "estado": "con fuente",
+  "ilustracion": true,
+  "imagen": {
+   "src": "assets/img/personajes/miguel-torrejon-herrero.jpg",
+   "autor": "",
+   "licencia": "",
+   "alt": {
+    "es": "Ilustración de Miguel Torrejón Herrero estudiando setas en el bosque con lupa y cuaderno",
+    "va": "Il·lustració de Miguel Torrejón Herrero estudiant bolets al bosc amb lupa i quadern",
+    "en": "Illustration of Miguel Torrejón Herrero studying mushrooms in the forest with a magnifying glass and notebook"
+   }
+  }
+ },
+ {
+  "id": "r-rosello-y-colaboradores",
+  "nombre": {
+   "es": "R. Roselló y colaboradores (Universitat de València)",
+   "va": "R. Roselló i col·laboradors (Universitat de València)",
+   "en": "R. Roselló and collaborators (University of Valencia)"
+  },
+  "fechas": {
+   "es": "2015",
+   "va": "2015",
+   "en": "2015"
+  },
+  "orden": 2015,
+  "categorias": [
+   "Ciencia y Naturaleza"
+  ],
+  "rol": {
+   "es": "Botánicos",
+   "va": "Botànics",
+   "en": "Botanists"
+  },
+  "vinculo": {
+   "es": "En un estudio publicado en la revista Nemus proponen un nuevo tipo de «llistonar», un pastizal xerófilo, en el Parque Natural, a partir de investigaciones recientes en la sierra del Desierto.",
+   "va": "En un estudi publicat a la revista Nemus proposen un nou tipus de «llistonar», una pastura xeròfila, al Parc Natural, a partir d'investigacions recents a la serra del Desert.",
+   "en": "In a study published in the journal Nemus they propose a new type of «llistonar», a xerophilous grassland, in the Natural Park, based on recent research in the Desert's mountain range."
+  },
+  "legado": {
+   "es": "Contribución al conocimiento de la vegetación del macizo.",
+   "va": "Contribució al coneixement de la vegetació del massís.",
+   "en": "A contribution to knowledge of the massif's vegetation."
+  },
+  "fuentes": [
+   "Roselló, R., Ferrer-Gallego, P. P., Gómez, J., Laguna, E. y Peris, J. B. (2015). Un nou llistonar per a la província de Castelló. Nemus 5, 9–15."
+  ],
+  "estado": "con fuente",
+  "ilustracion": true,
+  "imagen": {
+   "src": "assets/img/personajes/r-rosello-y-colaboradores-universitat-de-valencia.jpg",
+   "autor": "",
+   "licencia": "",
+   "alt": {
+    "es": "Ilustración de R. Roselló y colaboradores trabajando con muestras y láminas botánicas",
+    "va": "Il·lustració de R. Roselló i col·laboradors treballant amb mostres i làmines botàniques",
+    "en": "Illustration of R. Roselló and collaborators working with specimens and botanical plates"
+   }
+  }
+ },
+ {
+  "id": "fray-juan-de-la-virgen",
+  "nombre": {
+   "es": "Fray Juan de la Virgen",
+   "va": "Fra Juan de la Virgen",
+   "en": "Friar Juan de la Virgen"
+  },
+  "fechas": {
+   "es": "1691",
+   "va": "1691",
+   "en": "1691"
+  },
+  "orden": 1691,
+  "categorias": [
+   "Vida Carmelita"
+  ],
+  "rol": {
+   "es": "Procurador del convento de Valencia",
+   "va": "Procurador del convent de València",
+   "en": "Procurator of the Valencia convent"
+  },
+  "vinculo": {
+   "es": "Según el expediente de BIC, un sacerdote de Cabanes le indicó el lugar, y encabezó la gestión de la compra de la masía de Gavarrell en 1691. También se le atribuye un libro manuscrito con documentos de la fundación (1694–1708), pendiente de contrastar.",
+   "va": "Segons l'expedient de BIC, un sacerdot de Cabanes li va indicar el lloc, i va encapçalar la gestió de la compra de la masia de Gavarrell el 1691. També se li atribueix un llibre manuscrit amb documents de la fundació (1694–1708), pendent de contrastar.",
+   "en": "According to the BIC file, a priest from Cabanes pointed the place out to him, and he led the purchase of the Gavarrell farmhouse in 1691. He is also credited with a manuscript book of foundation documents (1694–1708), still to be checked."
+  },
+  "legado": {
+   "es": "Figura clave de la compra y la fundación.",
+   "va": "Figura clau de la compra i la fundació.",
+   "en": "A key figure in the purchase and foundation."
+  },
+  "fuentes": [
+   "Resolución de 8 de marzo de 2004 (BOE-A-2004-6216), incoación del expediente de BIC del Desierto de las Palmas."
+  ],
+  "estado": "con fuente",
+  "ilustracion": true,
+  "imagen": {
+   "src": "assets/img/personajes/fray-juan-de-la-virgen.jpg",
+   "autor": "",
+   "licencia": "",
+   "alt": {
+    "es": "Ilustración de fray Juan de la Virgen vinculado a la fundación del Desierto",
+    "va": "Il·lustració de fra Juan de la Virgen vinculat a la fundació del Desert",
+    "en": "Illustration of Friar Juan de la Virgen associated with the foundation of the Desert"
+   }
+  }
+ },
+ {
+  "id": "antonio-de-jesus-maria",
+  "nombre": {
+   "es": "Fray Antonio de Jesús María",
+   "va": "Fra Antonio de Jesús María",
+   "en": "Friar Antonio de Jesús María"
+  },
+  "fechas": {
+   "es": "Por precisar",
+   "va": "Per precisar",
+   "en": "To be confirmed"
+  },
+  "orden": 1890,
+  "categorias": [
+   "Vida Carmelita",
+   "Ciencia y Naturaleza"
+  ],
+  "rol": {
+   "es": "Hermano carmelita, estudioso de las hierbas aromáticas",
+   "va": "Germà carmelita, estudiós de les herbes aromàtiques",
+   "en": "Carmelite brother, student of aromatic herbs"
+  },
+  "vinculo": {
+   "es": "Según la guía turística del Ayuntamiento de Benicàssim, es conocido por sus estudios de hierbas aromáticas y por haber creado el Licor Carmelitano.",
+   "va": "Segons la guia turística de l'Ajuntament de Benicàssim, és conegut pels seus estudis d'herbes aromàtiques i per haver creat el Licor Carmelità.",
+   "en": "According to the Benicàssim town council tourist guide, he is known for his studies of aromatic herbs and for having created the Carmelitano liqueur."
+  },
+  "legado": {
+   "es": "El licor se sigue elaborando hoy en Benicàssim.",
+   "va": "El licor se segueix elaborant hui a Benicàssim.",
+   "en": "The liqueur is still made today in Benicàssim."
+  },
+  "fuentes": [
+   "Ayuntamiento de Benicàssim. Guía turística de Benicàssim 2025."
+  ],
+  "estado": "con fuente",
+  "ilustracion": true,
+  "imagen": {
+   "src": "assets/img/personajes/antonio-de-jesus-maria.jpg",
+   "autor": "",
+   "licencia": "",
+   "alt": {
+    "es": "Ilustración de fray Antonio de Jesús María estudiando hierbas aromáticas",
+    "va": "Il·lustració de fra Antonio de Jesús María estudiant herbes aromàtiques",
+    "en": "Illustration of Friar Antonio de Jesús María studying aromatic herbs"
+   }
+  }
+ }
+];
